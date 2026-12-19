@@ -1,0 +1,31 @@
+{
+  "id": "GCF_965638725.1",
+  "name": "King penguin",
+  "defaultRegion": "NC_134949.1:75717703-75727703",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/965/638/725/GCF_965638725.1/GCF_965638725.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/965/638/725/GCF_965638725.1/bbi/GCF_965638725.1_bAptPat1.pri.cur.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/965/638/725/GCF_965638725.1/ixIxx/GCF_965638725.1_bAptPat1.pri.cur.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/965/638/725/GCF_965638725.1/bbi/GCF_965638725.1_bAptPat1.pri.cur.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

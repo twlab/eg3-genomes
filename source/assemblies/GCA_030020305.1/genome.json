@@ -1,0 +1,28 @@
+{
+  "id": "GCA_030020305.1",
+  "name": "African savanna elephant",
+  "defaultRegion": "JASCQS010000001.1:217460028-217470028",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCA/030/020/305/GCA_030020305.1/GCA_030020305.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/030/020/305/GCA_030020305.1/bbi/GCA_030020305.1_mLoxAfr1.hap1.augustus.bb"
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/030/020/305/GCA_030020305.1/bbi/GCA_030020305.1_mLoxAfr1.hap1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

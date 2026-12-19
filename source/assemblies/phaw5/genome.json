@@ -1,0 +1,20 @@
+{
+  "id": "phaw5",
+  "name": "phaw5",
+  "defaultRegion": "phaw_50.000135b:538531-1003670",
+  "twoBitURL": "https://vizhub.wustl.edu/public/phaw5/phaw5.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "gene",
+      "genome": "phaw5",
+      "type": "geneannotation",
+      "options": {
+        "maxRows": 10
+      }
+    }
+  ]
+}

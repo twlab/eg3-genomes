@@ -1,0 +1,25 @@
+{
+  "id": "t2t-chm13-v2.0",
+  "name": "t2t-chm13-v2.0",
+  "defaultRegion": "chr7:27088683-27155782",
+  "twoBitURL": "https://vizhub.wustl.edu/public/t2t-chm13-v2.0/t2t-chm13-v2.0.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "gencodeV35",
+      "genome": "t2t-chm13-v2.0",
+      "type": "geneannotation",
+      "options": {
+        "maxRows": 10
+      }
+    },
+    {
+      "name": "RepeatMaskerV2",
+      "type": "rmskv2",
+      "url": "https://vizhub.wustl.edu/public/t2t-chm13-v2.0/rmsk.bigBed"
+    }
+  ]
+}

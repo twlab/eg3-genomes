@@ -1,0 +1,18 @@
+{
+  "id": "b_chiifu_v3",
+  "name": "b_chiifu_v3",
+  "defaultRegion": "A01:1187814-1197077",
+  "twoBitURL": "https://vizhub.wustl.edu/public/b_chiifu_v3/b_chiifu_v3.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "gene",
+      "genome": "b_chiifu_v3",
+      "type": "geneannotation",
+      "label": "Brapa genes"
+    }
+  ]
+}

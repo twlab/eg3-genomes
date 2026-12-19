@@ -1,0 +1,22 @@
+{
+  "id": "mm9",
+  "name": "mm9",
+  "defaultRegion": "chr6:52115672-52119450",
+  "twoBitURL": "https://vizhub.wustl.edu/public/mm9/mm9.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "mm9",
+      "type": "geneannotation"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/mm9/rmsk16.bb"
+    }
+  ]
+}

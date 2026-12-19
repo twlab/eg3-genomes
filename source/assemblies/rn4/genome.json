@@ -1,0 +1,23 @@
+{
+  "id": "rn4",
+  "name": "rn4",
+  "defaultRegion": "chr1:34702809-34709639",
+  "twoBitURL": "https://vizhub.wustl.edu/public/rn4/rn4.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "rn4",
+      "type": "refbed",
+      "url": "https://vizhub.wustl.edu/public/rn4/rn4.refbed.gz"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/rn4/rn4.bb"
+    }
+  ]
+}

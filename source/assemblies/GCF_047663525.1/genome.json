@@ -1,0 +1,31 @@
+{
+  "id": "GCF_047663525.1",
+  "name": "Mallard",
+  "defaultRegion": "NC_092587.1:69160682-69170682",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/047/663/525/GCF_047663525.1/GCF_047663525.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/047/663/525/GCF_047663525.1/bbi/GCF_047663525.1_IASCAAS_PekinDuck_T2T.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/047/663/525/GCF_047663525.1/ixIxx/GCF_047663525.1_IASCAAS_PekinDuck_T2T.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/047/663/525/GCF_047663525.1/bbi/GCF_047663525.1_IASCAAS_PekinDuck_T2T.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

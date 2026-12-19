@@ -1,0 +1,46 @@
+[
+  {
+    "name": "chr1",
+    "length": 217471166
+  },
+  {
+    "name": "chr2",
+    "length": 181034961
+  },
+  {
+    "name": "chr3",
+    "length": 153873357
+  },
+  {
+    "name": "chr4",
+    "length": 153961319
+  },
+  {
+    "name": "chr5",
+    "length": 164033575
+  },
+  {
+    "name": "chr6",
+    "length": 154486312
+  },
+  {
+    "name": "chr7",
+    "length": 133565930
+  },
+  {
+    "name": "chr8",
+    "length": 147241510
+  },
+  {
+    "name": "chr9",
+    "length": 91218944
+  },
+  {
+    "name": "chr10",
+    "length": 52432566
+  },
+  {
+    "name": "chrM",
+    "length": 17610
+  }
+]

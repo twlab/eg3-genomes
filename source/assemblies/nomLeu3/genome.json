@@ -1,0 +1,23 @@
+{
+  "id": "nomLeu3",
+  "name": "nomLeu3",
+  "defaultRegion": "chr6:52425276-52425961",
+  "twoBitURL": "https://vizhub.wustl.edu/public/nomLeu3/nomLeu3.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "ensGene",
+      "genome": "nomLeu3",
+      "type": "geneannotation",
+      "label": "ensembl genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/nomLeu3/nomLeu3_rmsk.bb"
+    }
+  ]
+}

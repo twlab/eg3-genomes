@@ -1,0 +1,40 @@
+{
+  "id": "Ebola",
+  "name": "Ebola",
+  "defaultRegion": "KM034562.1:0-18957",
+  "twoBitURL": "https://vizhub.wustl.edu/public/virus/Ebola.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "ncbiGene",
+      "genome": "Ebola",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "GC Percentage",
+      "type": "bedgraph",
+      "url": "https://vizhub.wustl.edu/public/virus/ebola_CGpct.bedgraph.sort.gz"
+    },
+    {
+      "name": "Sequence Diversity (Shannon Entropy)",
+      "type": "bedgraph",
+      "options": {
+        "aggregateMethod": "MEAN"
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/ebola/diversity/ebola_entropy.bedgraph.sort.gz"
+    },
+    {
+      "name": "Mutation Alert",
+      "type": "qbed",
+      "options": {
+        "height": 60,
+        "color": "darkgreen"
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/ebola/diversity/ebola_alert.bed.sort.gz"
+    }
+  ]
+}

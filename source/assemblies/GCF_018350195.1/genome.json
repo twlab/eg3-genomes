@@ -1,0 +1,31 @@
+{
+  "id": "GCF_018350195.1",
+  "name": "Tiger",
+  "defaultRegion": "NC_056660.1:79406941-79416941",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/350/195/GCF_018350195.1/GCF_018350195.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/350/195/GCF_018350195.1/bbi/GCF_018350195.1_P.tigris_Pti1_mat1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/350/195/GCF_018350195.1/ixIxx/GCF_018350195.1_P.tigris_Pti1_mat1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/350/195/GCF_018350195.1/bbi/GCF_018350195.1_P.tigris_Pti1_mat1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

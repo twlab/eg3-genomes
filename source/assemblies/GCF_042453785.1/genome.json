@@ -1,0 +1,31 @@
+{
+  "id": "GCF_042453785.1",
+  "name": "Apple",
+  "defaultRegion": "NC_091675.1:18749815-18759815",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/042/453/785/GCF_042453785.1/GCF_042453785.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/042/453/785/GCF_042453785.1/bbi/GCF_042453785.1_GDT2T_hap1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/042/453/785/GCF_042453785.1/ixIxx/GCF_042453785.1_GDT2T_hap1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/042/453/785/GCF_042453785.1/bbi/GCF_042453785.1_GDT2T_hap1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

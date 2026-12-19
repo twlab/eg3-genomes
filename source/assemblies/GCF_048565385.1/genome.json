@@ -1,0 +1,31 @@
+{
+  "id": "GCF_048565385.1",
+  "name": "Bolivian squirrel monkey",
+  "defaultRegion": "NC_133449.1:100670250-100680250",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/048/565/385/GCF_048565385.1/GCF_048565385.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/048/565/385/GCF_048565385.1/bbi/GCF_048565385.1_mSaiBol1.pri.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/048/565/385/GCF_048565385.1/ixIxx/GCF_048565385.1_mSaiBol1.pri.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/048/565/385/GCF_048565385.1/bbi/GCF_048565385.1_mSaiBol1.pri.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

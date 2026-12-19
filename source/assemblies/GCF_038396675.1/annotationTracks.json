@@ -1,0 +1,77 @@
+{
+  "Ruler": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    }
+  ],
+  "Genes": [
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/bbi/GCF_038396675.1_HydraT2T_AEP.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/ixIxx/GCF_038396675.1_HydraT2T_AEP.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/bbi/GCF_038396675.1_HydraT2T_AEP.augustus.bb"
+    }
+  ],
+  "Genome Annotation": [
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/bbi/GCF_038396675.1_HydraT2T_AEP.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "cpgIslandExt",
+      "label": "CpG islands",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/bbi/GCF_038396675.1_HydraT2T_AEP.cpgIslandExt.bb",
+      "options": {
+        "color": "#00865c",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "cpgIslandExtUnmasked",
+      "label": "Unmasked CpG islands",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/bbi/GCF_038396675.1_HydraT2T_AEP.cpgIslandExtUnmasked.bb",
+      "options": {
+        "color": "#127474",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "assembly",
+      "label": "Assembly",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/bbi/GCF_038396675.1_HydraT2T_AEP.assembly.bb",
+      "options": {
+        "color": "#26745a",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "windowMasker",
+      "label": "WindowMasker",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/bbi/GCF_038396675.1_HydraT2T_AEP.windowMasker.bb",
+      "options": {
+        "color": "#776396",
+        "height": 40
+      }
+    }
+  ]
+}

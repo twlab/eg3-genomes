@@ -1,0 +1,31 @@
+{
+  "id": "GCF_002079055.1",
+  "name": "Wild yeast",
+  "defaultRegion": "NC_047490.1:492662-502662",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/002/079/055/GCF_002079055.1/GCF_002079055.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/002/079/055/GCF_002079055.1/bbi/GCF_002079055.1_ASM207905v1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/002/079/055/GCF_002079055.1/ixIxx/GCF_002079055.1_ASM207905v1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/002/079/055/GCF_002079055.1/bbi/GCF_002079055.1_ASM207905v1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

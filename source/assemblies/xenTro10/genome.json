@@ -1,0 +1,28 @@
+{
+  "id": "xenTro10",
+  "name": "xenTro10",
+  "defaultRegion": "chr6:42132108-42175007",
+  "twoBitURL": "https://vizhub.wustl.edu/public/xenTro10/xenTro10.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "xenTro10",
+      "type": "geneannotation"
+    },
+    {
+      "name": "ncbiGene",
+      "genome": "xenTro10",
+      "type": "geneannotation",
+      "label": "ncbi Genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/xenTro10/rmsk16.bb"
+    }
+  ]
+}

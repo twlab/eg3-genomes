@@ -1,0 +1,22 @@
+{
+  "id": "Pfal3D7",
+  "name": "Pfal3D7",
+  "defaultRegion": "chr1:256704-310866",
+  "twoBitURL": "https://vizhub.wustl.edu/public/Pfal3D7/Pfal3D7.2bit",
+  "defaultTracks": [
+    {
+      "name": "PlasmoDBGene",
+      "genome": "Pfal3D7",
+      "type": "geneannotation",
+      "label": "PlasmoDB 9.0 genes",
+      "queryEndpoint": {
+        "name": "PlasmoDB",
+        "endpoint": "https://plasmodb.org/plasmo/app/record/gene/"
+      }
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    }
+  ]
+}

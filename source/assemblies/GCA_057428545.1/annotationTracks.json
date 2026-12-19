@@ -1,0 +1,78 @@
+{
+  "Ruler": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    }
+  ],
+  "Genes": [
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/bbi/GCA_057428545.1_Saanen_maternal_haplotype.augustus.bb"
+    }
+  ],
+  "Genome Annotation": [
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/bbi/GCA_057428545.1_Saanen_maternal_haplotype.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "cpgIslandExt",
+      "label": "CpG islands",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/bbi/GCA_057428545.1_Saanen_maternal_haplotype.cpgIslandExt.bb",
+      "options": {
+        "color": "#00865c",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "cpgIslandExtUnmasked",
+      "label": "Unmasked CpG islands",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/bbi/GCA_057428545.1_Saanen_maternal_haplotype.cpgIslandExtUnmasked.bb",
+      "options": {
+        "color": "#127474",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "assembly",
+      "label": "Assembly",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/bbi/GCA_057428545.1_Saanen_maternal_haplotype.assembly.bb",
+      "options": {
+        "color": "#26745a",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "allGaps",
+      "label": "All gaps",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/bbi/GCA_057428545.1_Saanen_maternal_haplotype.allGaps.bb",
+      "options": {
+        "color": "#b76b30",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "windowMasker",
+      "label": "WindowMasker",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/bbi/GCA_057428545.1_Saanen_maternal_haplotype.windowMasker.bb",
+      "options": {
+        "color": "#776396",
+        "height": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "GCF_904066995.2",
+  "name": "Guppy",
+  "defaultRegion": "NC_088831.1:15429770-15439770",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/904/066/995/GCF_904066995.2/GCF_904066995.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/904/066/995/GCF_904066995.2/bbi/GCF_904066995.2_P_reticulata-male-v2.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/904/066/995/GCF_904066995.2/ixIxx/GCF_904066995.2_P_reticulata-male-v2.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/904/066/995/GCF_904066995.2/bbi/GCF_904066995.2_P_reticulata-male-v2.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

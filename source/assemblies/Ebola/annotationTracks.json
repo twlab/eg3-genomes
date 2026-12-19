@@ -1,0 +1,39 @@
+{
+  "Ruler": [
+    {
+      "type": "ruler",
+      "label": "Ruler",
+      "name": "Ruler"
+    }
+  ],
+  "Genes": [
+    {
+      "name": "ncbiGene",
+      "label": "NCBI genes",
+      "filetype": "geneAnnotation"
+    }
+  ],
+  "Assembly": [
+    {
+      "type": "bedgraph",
+      "name": "GC Percentage",
+      "url": "https://vizhub.wustl.edu/public/virus/ebola_CGpct.bedgraph.sort.gz"
+    }
+  ],
+  "Diversity": [
+    {
+      "type": "bedgraph",
+      "name": "Sequence Diversity (Shannon Entropy)",
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/ebola/diversity/ebola_entropy.bedgraph.sort.gz",
+      "options": {
+        "aggregateMethod": "MEAN",
+        "height": 50
+      }
+    },
+    {
+      "type": "qbed",
+      "name": "Mutation Alert",
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/ebola/diversity/ebola_alert.bed.sort.gz"
+    }
+  ]
+}

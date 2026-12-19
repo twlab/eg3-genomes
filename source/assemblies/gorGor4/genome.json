@@ -1,0 +1,17 @@
+{
+  "id": "gorGor4",
+  "name": "gorGor4",
+  "defaultRegion": "chr6:52425276-52425961",
+  "twoBitURL": "https://vizhub.wustl.edu/public/gorGor4/gorGor4.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/gorGor4/gorGor4.bb"
+    }
+  ]
+}

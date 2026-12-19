@@ -1,0 +1,22 @@
+{
+  "id": "mT2T-Y_v1.0",
+  "name": "mT2T-Y_v1.0",
+  "defaultRegion": "chr7:27053397-27373765",
+  "twoBitURL": "https://vizhub.wustl.edu/public/mT2T-Y_v1.0/renamed_mhaESC_v1.1_with_mT2T-Y_v1.0.250617.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "mhaESC",
+      "type": "refbed",
+      "url": "https://wangcluster.wustl.edu/~juanfmacias/mT2T-Y_v1.0/mhaESC.annotation.v1.1.1.20250623_nameCorrected.refbed.gz"
+    },
+    {
+      "name": "mT2T-Y.repeats",
+      "type": "repeatmasker",
+      "url": "https://wangcluster.wustl.edu/~juanfmacias/mT2T-Y_v1.0/mT2T-Y.rmsk16.bb"
+    }
+  ]
+}

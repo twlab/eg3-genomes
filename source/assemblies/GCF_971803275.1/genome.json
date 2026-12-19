@@ -1,0 +1,31 @@
+{
+  "id": "GCF_971803275.1",
+  "name": "Eurasian blue tit",
+  "defaultRegion": "NC_141701.1:51015152-51025152",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/971/803/275/GCF_971803275.1/GCF_971803275.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/971/803/275/GCF_971803275.1/bbi/GCF_971803275.1_bCyaCae1.hap1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/971/803/275/GCF_971803275.1/ixIxx/GCF_971803275.1_bCyaCae1.hap1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/971/803/275/GCF_971803275.1/bbi/GCF_971803275.1_bCyaCae1.hap1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "GCF_018135715.1",
+  "name": "Monarch butterfly",
+  "defaultRegion": "NC_083559.1:5447808-5457808",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/135/715/GCF_018135715.1/GCF_018135715.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/135/715/GCF_018135715.1/bbi/GCF_018135715.1_MEX_DaPlex.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/135/715/GCF_018135715.1/ixIxx/GCF_018135715.1_MEX_DaPlex.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/135/715/GCF_018135715.1/bbi/GCF_018135715.1_MEX_DaPlex.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

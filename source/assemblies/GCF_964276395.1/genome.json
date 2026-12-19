@@ -1,0 +1,31 @@
+{
+  "id": "GCF_964276395.1",
+  "name": "Three-spined stickleback",
+  "defaultRegion": "NC_135691.1:12052871-12062871",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/964/276/395/GCF_964276395.1/GCF_964276395.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/964/276/395/GCF_964276395.1/bbi/GCF_964276395.1_fGasAcu3.hap1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/964/276/395/GCF_964276395.1/ixIxx/GCF_964276395.1_fGasAcu3.hap1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/964/276/395/GCF_964276395.1/bbi/GCF_964276395.1_fGasAcu3.hap1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

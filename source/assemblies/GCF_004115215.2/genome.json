@@ -1,0 +1,31 @@
+{
+  "id": "GCF_004115215.2",
+  "name": "Platypus",
+  "defaultRegion": "NC_041728.1:62168672-62178672",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/004/115/215/GCF_004115215.2/GCF_004115215.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/004/115/215/GCF_004115215.2/bbi/GCF_004115215.2_mOrnAna1.pri.v4.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/004/115/215/GCF_004115215.2/ixIxx/GCF_004115215.2_mOrnAna1.pri.v4.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/004/115/215/GCF_004115215.2/bbi/GCF_004115215.2_mOrnAna1.pri.v4.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

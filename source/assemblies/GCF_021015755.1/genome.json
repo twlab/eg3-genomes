@@ -1,0 +1,31 @@
+{
+  "id": "GCF_021015755.1",
+  "name": "Shiitake",
+  "defaultRegion": "NW_025764307.1:783363-793363",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/021/015/755/GCF_021015755.1/GCF_021015755.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/021/015/755/GCF_021015755.1/bbi/GCF_021015755.1_Lenedo1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/021/015/755/GCF_021015755.1/ixIxx/GCF_021015755.1_Lenedo1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/021/015/755/GCF_021015755.1/bbi/GCF_021015755.1_Lenedo1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

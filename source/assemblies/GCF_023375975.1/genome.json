@@ -1,0 +1,31 @@
+{
+  "id": "GCF_023375975.1",
+  "name": "Mexican tetra",
+  "defaultRegion": "NC_064408.1:44673278-44683278",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/023/375/975/GCF_023375975.1/GCF_023375975.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/023/375/975/GCF_023375975.1/bbi/GCF_023375975.1_AstMex3_surface.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/023/375/975/GCF_023375975.1/ixIxx/GCF_023375975.1_AstMex3_surface.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/023/375/975/GCF_023375975.1/bbi/GCF_023375975.1_AstMex3_surface.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

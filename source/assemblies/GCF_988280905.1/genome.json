@@ -1,0 +1,31 @@
+{
+  "id": "GCF_988280905.1",
+  "name": "Fathead minnow",
+  "defaultRegion": "NC_142769.1:18000358-18010358",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/988/280/905/GCF_988280905.1/GCF_988280905.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/988/280/905/GCF_988280905.1/bbi/GCF_988280905.1_fPimPro1.hap1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/988/280/905/GCF_988280905.1/ixIxx/GCF_988280905.1_fPimPro1.hap1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/988/280/905/GCF_988280905.1/bbi/GCF_988280905.1_fPimPro1.hap1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

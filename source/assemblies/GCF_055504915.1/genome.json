@@ -1,0 +1,31 @@
+{
+  "id": "GCF_055504915.1",
+  "name": "Sacred lotus",
+  "defaultRegion": "NC_142649.1:72513333-72523333",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/055/504/915/GCF_055504915.1/GCF_055504915.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/055/504/915/GCF_055504915.1/bbi/GCF_055504915.1_China_Antique-T2T.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/055/504/915/GCF_055504915.1/ixIxx/GCF_055504915.1_China_Antique-T2T.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/055/504/915/GCF_055504915.1/bbi/GCF_055504915.1_China_Antique-T2T.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

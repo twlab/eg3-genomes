@@ -1,0 +1,31 @@
+{
+  "id": "GCF_018327825.1",
+  "name": "Vase tunicate",
+  "defaultRegion": "NC_136093.1:6115675-6125675",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/327/825/GCF_018327825.1/GCF_018327825.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/327/825/GCF_018327825.1/bbi/GCF_018327825.1_ASM1832782v2.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/327/825/GCF_018327825.1/ixIxx/GCF_018327825.1_ASM1832782v2.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/327/825/GCF_018327825.1/bbi/GCF_018327825.1_ASM1832782v2.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

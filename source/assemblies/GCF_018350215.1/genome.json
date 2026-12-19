@@ -1,0 +1,31 @@
+{
+  "id": "GCF_018350215.1",
+  "name": "Lion",
+  "defaultRegion": "NC_056679.1:79638194-79648194",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/350/215/GCF_018350215.1/GCF_018350215.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/350/215/GCF_018350215.1/bbi/GCF_018350215.1_P.leo_Ple1_pat1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/350/215/GCF_018350215.1/ixIxx/GCF_018350215.1_P.leo_Ple1_pat1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/018/350/215/GCF_018350215.1/bbi/GCF_018350215.1_P.leo_Ple1_pat1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "danRer7",
+  "name": "danRer7",
+  "defaultRegion": "chr6:52425276-52425961",
+  "twoBitURL": "https://vizhub.wustl.edu/public/danRer7/danRer7.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/danRer7/danRer7.bb"
+    }
+  ]
+}

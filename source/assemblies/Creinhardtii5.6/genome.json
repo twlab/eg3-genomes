@@ -1,0 +1,21 @@
+{
+  "id": "Creinhardtii5.6",
+  "name": "Creinhardtii5.6",
+  "defaultRegion": "chr1:219261-260991",
+  "twoBitURL": "https://vizhub.wustl.edu/public/Creinhardtii506/Creinhardtii506.2bit",
+  "defaultTracks": [
+    {
+      "name": "PhytozomeGene",
+      "genome": "Creinhardtii506",
+      "type": "geneannotation",
+      "queryEndpoint": {
+        "name": "Phytozome",
+        "endpoint": "https://phytozome.jgi.doe.gov/phytomine/portal.do?class=Protein&externalids="
+      }
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    }
+  ]
+}

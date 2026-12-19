@@ -1,0 +1,31 @@
+{
+  "id": "GCF_011762595.2",
+  "name": "Bottlenose dolphin",
+  "defaultRegion": "NC_047034.1:61247626-61257626",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/011/762/595/GCF_011762595.2/GCF_011762595.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/011/762/595/GCF_011762595.2/bbi/GCF_011762595.2_mTurTru1.mat.Y.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/011/762/595/GCF_011762595.2/ixIxx/GCF_011762595.2_mTurTru1.mat.Y.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/011/762/595/GCF_011762595.2/bbi/GCF_011762595.2_mTurTru1.mat.Y.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

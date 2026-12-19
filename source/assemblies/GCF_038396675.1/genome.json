@@ -1,0 +1,31 @@
+{
+  "id": "GCF_038396675.1",
+  "name": "Freshwater hydra",
+  "defaultRegion": "NC_088931.1:28992422-29002422",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/GCF_038396675.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/bbi/GCF_038396675.1_HydraT2T_AEP.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/ixIxx/GCF_038396675.1_HydraT2T_AEP.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/038/396/675/GCF_038396675.1/bbi/GCF_038396675.1_HydraT2T_AEP.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

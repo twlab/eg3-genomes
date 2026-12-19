@@ -1,0 +1,706 @@
+{
+  "id": "genark",
+  "label": "GenArk",
+  "species": [
+    {
+      "name": "African savanna elephant",
+      "scientificName": "Loxodonta africana",
+      "assemblies": [
+        "GCA_030020305.1"
+      ]
+    },
+    {
+      "name": "Tiger",
+      "scientificName": "Panthera tigris",
+      "assemblies": [
+        "GCF_018350195.1"
+      ]
+    },
+    {
+      "name": "Lion",
+      "scientificName": "Panthera leo",
+      "assemblies": [
+        "GCF_018350215.1"
+      ]
+    },
+    {
+      "name": "Polar bear",
+      "scientificName": "Ursus maritimus",
+      "assemblies": [
+        "GCF_017311325.1"
+      ]
+    },
+    {
+      "name": "Harbor seal",
+      "scientificName": "Phoca vitulina",
+      "assemblies": [
+        "GCF_988265205.1"
+      ]
+    },
+    {
+      "name": "Beluga whale",
+      "scientificName": "Delphinapterus leucas",
+      "assemblies": [
+        "GCF_059928025.1"
+      ]
+    },
+    {
+      "name": "Bottlenose dolphin",
+      "scientificName": "Tursiops truncatus",
+      "assemblies": [
+        "GCF_011762595.2"
+      ]
+    },
+    {
+      "name": "Dromedary camel",
+      "scientificName": "Camelus dromedarius",
+      "assemblies": [
+        "GCF_036321535.1"
+      ]
+    },
+    {
+      "name": "Sheep",
+      "scientificName": "Ovis aries",
+      "assemblies": [
+        "GCF_016772045.2"
+      ]
+    },
+    {
+      "name": "Goat",
+      "scientificName": "Capra hircus",
+      "assemblies": [
+        "GCA_057428545.1"
+      ]
+    },
+    {
+      "name": "Alpaca",
+      "scientificName": "Vicugna pacos",
+      "assemblies": [
+        "GCF_048564905.1"
+      ]
+    },
+    {
+      "name": "Svalbard reindeer",
+      "scientificName": "Rangifer tarandus platyrhynchus",
+      "assemblies": [
+        "GCA_949782905.1"
+      ]
+    },
+    {
+      "name": "Sunda pangolin",
+      "scientificName": "Manis javanica",
+      "assemblies": [
+        "GCF_040802235.1"
+      ]
+    },
+    {
+      "name": "Naked mole-rat",
+      "scientificName": "Heterocephalus glaber",
+      "assemblies": [
+        "GCF_053883595.1"
+      ]
+    },
+    {
+      "name": "Prairie vole",
+      "scientificName": "Microtus ochrogaster",
+      "assemblies": [
+        "GCF_984569965.1"
+      ]
+    },
+    {
+      "name": "Ryukyu mouse",
+      "scientificName": "Mus caroli",
+      "assemblies": [
+        "GCF_978045245.1"
+      ]
+    },
+    {
+      "name": "Platypus",
+      "scientificName": "Ornithorhynchus anatinus",
+      "assemblies": [
+        "GCF_004115215.2"
+      ]
+    },
+    {
+      "name": "Short-beaked echidna",
+      "scientificName": "Tachyglossus aculeatus",
+      "assemblies": [
+        "GCF_015852505.1"
+      ]
+    },
+    {
+      "name": "Koala",
+      "scientificName": "Phascolarctos cinereus",
+      "assemblies": [
+        "GCF_003287225.1"
+      ]
+    },
+    {
+      "name": "Tasmanian devil",
+      "scientificName": "Sarcophilus harrisii",
+      "assemblies": [
+        "GCA_048593225.1"
+      ]
+    },
+    {
+      "name": "Bonobo",
+      "scientificName": "Pan paniscus",
+      "assemblies": [
+        "GCF_029289425.2"
+      ]
+    },
+    {
+      "name": "Chimpanzee",
+      "scientificName": "Pan troglodytes",
+      "assemblies": [
+        "GCF_028858775.2"
+      ]
+    },
+    {
+      "name": "Western lowland gorilla",
+      "scientificName": "Gorilla gorilla gorilla",
+      "assemblies": [
+        "GCF_029281585.2"
+      ]
+    },
+    {
+      "name": "Bornean orangutan",
+      "scientificName": "Pongo pygmaeus",
+      "assemblies": [
+        "GCF_028885625.2"
+      ]
+    },
+    {
+      "name": "Sumatran orangutan",
+      "scientificName": "Pongo abelii",
+      "assemblies": [
+        "GCF_028885655.2"
+      ]
+    },
+    {
+      "name": "Siamang",
+      "scientificName": "Symphalangus syndactylus",
+      "assemblies": [
+        "GCF_028878055.3"
+      ]
+    },
+    {
+      "name": "Cynomolgus macaque",
+      "scientificName": "Macaca fascicularis",
+      "assemblies": [
+        "GCF_037993035.2"
+      ]
+    },
+    {
+      "name": "Pig-tailed macaque",
+      "scientificName": "Macaca nemestrina",
+      "assemblies": [
+        "GCF_043159975.1"
+      ]
+    },
+    {
+      "name": "Bolivian squirrel monkey",
+      "scientificName": "Saimiri boliviensis",
+      "assemblies": [
+        "GCF_048565385.1"
+      ]
+    },
+    {
+      "name": "Gelada",
+      "scientificName": "Theropithecus gelada",
+      "assemblies": [
+        "GCF_040869185.1"
+      ]
+    },
+    {
+      "name": "Gray mouse lemur",
+      "scientificName": "Microcebus murinus",
+      "assemblies": [
+        "GCF_040939455.1"
+      ]
+    },
+    {
+      "name": "Common marmoset",
+      "scientificName": "Callithrix jacchus",
+      "assemblies": [
+        "GCF_049354715.1"
+      ]
+    },
+    {
+      "name": "Turkey",
+      "scientificName": "Meleagris gallopavo",
+      "assemblies": [
+        "GCF_905368555.1"
+      ]
+    },
+    {
+      "name": "Mallard",
+      "scientificName": "Anas platyrhynchos",
+      "assemblies": [
+        "GCF_047663525.1"
+      ]
+    },
+    {
+      "name": "Canada goose",
+      "scientificName": "Branta canadensis",
+      "assemblies": [
+        "GCF_965231335.1"
+      ]
+    },
+    {
+      "name": "Rock pigeon",
+      "scientificName": "Columba livia",
+      "assemblies": [
+        "GCF_036013475.1"
+      ]
+    },
+    {
+      "name": "Ostrich",
+      "scientificName": "Struthio camelus",
+      "assemblies": [
+        "GCF_040807025.1"
+      ]
+    },
+    {
+      "name": "Emu",
+      "scientificName": "Dromaius novaehollandiae",
+      "assemblies": [
+        "GCF_036370855.1"
+      ]
+    },
+    {
+      "name": "King penguin",
+      "scientificName": "Aptenodytes patagonicus",
+      "assemblies": [
+        "GCF_965638725.1"
+      ]
+    },
+    {
+      "name": "Eurasian blue tit",
+      "scientificName": "Cyanistes caeruleus",
+      "assemblies": [
+        "GCF_971803275.1"
+      ]
+    },
+    {
+      "name": "Peregrine falcon",
+      "scientificName": "Falco peregrinus",
+      "assemblies": [
+        "GCF_023634155.1"
+      ]
+    },
+    {
+      "name": "Common pheasant",
+      "scientificName": "Phasianus colchicus",
+      "assemblies": [
+        "GCF_987193195.1"
+      ]
+    },
+    {
+      "name": "Burmese python",
+      "scientificName": "Python bivittatus",
+      "assemblies": [
+        "GCF_059951505.1"
+      ]
+    },
+    {
+      "name": "Common garter snake",
+      "scientificName": "Thamnophis sirtalis",
+      "assemblies": [
+        "GCF_051295495.1"
+      ]
+    },
+    {
+      "name": "American alligator",
+      "scientificName": "Alligator mississippiensis",
+      "assemblies": [
+        "GCF_030867095.1"
+      ]
+    },
+    {
+      "name": "Green sea turtle",
+      "scientificName": "Chelonia mydas",
+      "assemblies": [
+        "GCF_015237465.2"
+      ]
+    },
+    {
+      "name": "Leatherback turtle",
+      "scientificName": "Dermochelys coriacea",
+      "assemblies": [
+        "GCF_009764565.3"
+      ]
+    },
+    {
+      "name": "Central bearded dragon",
+      "scientificName": "Pogona vitticeps",
+      "assemblies": [
+        "GCF_051106095.1"
+      ]
+    },
+    {
+      "name": "Common wall lizard",
+      "scientificName": "Podarcis muralis",
+      "assemblies": [
+        "GCF_964188315.1"
+      ]
+    },
+    {
+      "name": "African clawed frog",
+      "scientificName": "Xenopus laevis",
+      "assemblies": [
+        "GCF_017654675.1"
+      ]
+    },
+    {
+      "name": "Common frog",
+      "scientificName": "Rana temporaria",
+      "assemblies": [
+        "GCF_905171775.1"
+      ]
+    },
+    {
+      "name": "Coelacanth",
+      "scientificName": "Latimeria chalumnae",
+      "assemblies": [
+        "GCF_037176945.1"
+      ]
+    },
+    {
+      "name": "Japanese medaka",
+      "scientificName": "Oryzias latipes",
+      "assemblies": [
+        "GCF_053564925.1"
+      ]
+    },
+    {
+      "name": "Rainbow trout",
+      "scientificName": "Oncorhynchus mykiss",
+      "assemblies": [
+        "GCF_057628025.1"
+      ]
+    },
+    {
+      "name": "Atlantic salmon",
+      "scientificName": "Salmo salar",
+      "assemblies": [
+        "GCF_965601325.2"
+      ]
+    },
+    {
+      "name": "Three-spined stickleback",
+      "scientificName": "Gasterosteus aculeatus",
+      "assemblies": [
+        "GCF_964276395.1"
+      ]
+    },
+    {
+      "name": "Fathead minnow",
+      "scientificName": "Pimephales promelas",
+      "assemblies": [
+        "GCF_988280905.1"
+      ]
+    },
+    {
+      "name": "Atlantic cod",
+      "scientificName": "Gadus morhua",
+      "assemblies": [
+        "GCF_902167405.1"
+      ]
+    },
+    {
+      "name": "Common clownfish",
+      "scientificName": "Amphiprion ocellaris",
+      "assemblies": [
+        "GCF_022539595.1"
+      ]
+    },
+    {
+      "name": "Mexican tetra",
+      "scientificName": "Astyanax mexicanus",
+      "assemblies": [
+        "GCF_023375975.1"
+      ]
+    },
+    {
+      "name": "Guppy",
+      "scientificName": "Poecilia reticulata",
+      "assemblies": [
+        "GCF_904066995.2"
+      ]
+    },
+    {
+      "name": "Channel catfish",
+      "scientificName": "Ictalurus punctatus",
+      "assemblies": [
+        "GCF_001660625.3"
+      ]
+    },
+    {
+      "name": "Western honey bee",
+      "scientificName": "Apis mellifera",
+      "assemblies": [
+        "GCF_003254395.2"
+      ]
+    },
+    {
+      "name": "Buff-tailed bumblebee",
+      "scientificName": "Bombus terrestris",
+      "assemblies": [
+        "GCF_910591885.1"
+      ]
+    },
+    {
+      "name": "Silkworm",
+      "scientificName": "Bombyx mori",
+      "assemblies": [
+        "GCF_030269925.1"
+      ]
+    },
+    {
+      "name": "Monarch butterfly",
+      "scientificName": "Danaus plexippus",
+      "assemblies": [
+        "GCF_018135715.1"
+      ]
+    },
+    {
+      "name": "Red flour beetle",
+      "scientificName": "Tribolium castaneum",
+      "assemblies": [
+        "GCF_031307605.1"
+      ]
+    },
+    {
+      "name": "Fruit fly (D. simulans)",
+      "scientificName": "Drosophila simulans",
+      "assemblies": [
+        "GCF_016746395.2"
+      ]
+    },
+    {
+      "name": "Caenorhabditis roundworm",
+      "scientificName": "Caenorhabditis briggsae",
+      "assemblies": [
+        "GCA_029581135.1"
+      ]
+    },
+    {
+      "name": "Water flea",
+      "scientificName": "Daphnia magna",
+      "assemblies": [
+        "GCF_020631705.1"
+      ]
+    },
+    {
+      "name": "Common starfish",
+      "scientificName": "Asterias rubens",
+      "assemblies": [
+        "GCF_902459465.1"
+      ]
+    },
+    {
+      "name": "California two-spot octopus",
+      "scientificName": "Octopus bimaculoides",
+      "assemblies": [
+        "GCF_046866305.1"
+      ]
+    },
+    {
+      "name": "Starlet sea anemone",
+      "scientificName": "Nematostella vectensis",
+      "assemblies": [
+        "GCF_932526225.1"
+      ]
+    },
+    {
+      "name": "Stony coral",
+      "scientificName": "Acropora millepora",
+      "assemblies": [
+        "GCF_013753865.1"
+      ]
+    },
+    {
+      "name": "Freshwater hydra",
+      "scientificName": "Hydra vulgaris",
+      "assemblies": [
+        "GCF_038396675.1"
+      ]
+    },
+    {
+      "name": "Vase tunicate",
+      "scientificName": "Ciona intestinalis",
+      "assemblies": [
+        "GCF_018327825.1"
+      ]
+    },
+    {
+      "name": "Field mustard",
+      "scientificName": "Brassica rapa",
+      "assemblies": [
+        "GCF_000309985.3"
+      ]
+    },
+    {
+      "name": "Maize",
+      "scientificName": "Zea mays",
+      "assemblies": [
+        "GCA_910593975.1"
+      ]
+    },
+    {
+      "name": "Rice",
+      "scientificName": "Oryza sativa Japonica Group",
+      "assemblies": [
+        "GCF_034140825.1"
+      ]
+    },
+    {
+      "name": "Sorghum",
+      "scientificName": "Sorghum bicolor",
+      "assemblies": [
+        "GCF_000003195.3"
+      ]
+    },
+    {
+      "name": "Soybean",
+      "scientificName": "Glycine max",
+      "assemblies": [
+        "GCF_000004515.6"
+      ]
+    },
+    {
+      "name": "Barley",
+      "scientificName": "Hordeum vulgare subsp. vulgare",
+      "assemblies": [
+        "GCF_904849725.1"
+      ]
+    },
+    {
+      "name": "Tomato",
+      "scientificName": "Solanum lycopersicum",
+      "assemblies": [
+        "GCF_036512215.1"
+      ]
+    },
+    {
+      "name": "Grapevine",
+      "scientificName": "Vitis vinifera",
+      "assemblies": [
+        "GCF_030704535.1"
+      ]
+    },
+    {
+      "name": "Apple",
+      "scientificName": "Malus domestica",
+      "assemblies": [
+        "GCF_042453785.1"
+      ]
+    },
+    {
+      "name": "Tea",
+      "scientificName": "Camellia sinensis",
+      "assemblies": [
+        "GCF_055761805.1"
+      ]
+    },
+    {
+      "name": "Cacao",
+      "scientificName": "Theobroma cacao",
+      "assemblies": [
+        "GCF_053813885.1"
+      ]
+    },
+    {
+      "name": "Arabica coffee",
+      "scientificName": "Coffea arabica",
+      "assemblies": [
+        "GCF_036785885.1"
+      ]
+    },
+    {
+      "name": "Sacred lotus",
+      "scientificName": "Nelumbo nucifera",
+      "assemblies": [
+        "GCF_055504915.1"
+      ]
+    },
+    {
+      "name": "Spreading earthmoss",
+      "scientificName": "Physcomitrium patens",
+      "assemblies": [
+        "GCF_059467195.1"
+      ]
+    },
+    {
+      "name": "Common liverwort",
+      "scientificName": "Marchantia polymorpha subsp. ruderalis",
+      "assemblies": [
+        "GCA_039105155.1"
+      ]
+    },
+    {
+      "name": "Green alga",
+      "scientificName": "Chlamydomonas reinhardtii",
+      "assemblies": [
+        "GCA_026108075.1"
+      ]
+    },
+    {
+      "name": "Fission yeast",
+      "scientificName": "Schizosaccharomyces pombe",
+      "assemblies": [
+        "GCA_041683915.1"
+      ]
+    },
+    {
+      "name": "Milk yeast",
+      "scientificName": "Kluyveromyces lactis",
+      "assemblies": [
+        "GCA_002151565.1"
+      ]
+    },
+    {
+      "name": "Red bread mold",
+      "scientificName": "Neurospora crassa OR74A",
+      "assemblies": [
+        "GCF_000182925.2"
+      ]
+    },
+    {
+      "name": "Wild yeast",
+      "scientificName": "Saccharomyces paradoxus",
+      "assemblies": [
+        "GCF_002079055.1"
+      ]
+    },
+    {
+      "name": "Koji mold",
+      "scientificName": "Aspergillus oryzae",
+      "assemblies": [
+        "GCA_043290115.1"
+      ]
+    },
+    {
+      "name": "Button mushroom",
+      "scientificName": "Agaricus bisporus var. bisporus H97",
+      "assemblies": [
+        "GCA_000300575.2"
+      ]
+    },
+    {
+      "name": "Shiitake",
+      "scientificName": "Lentinula edodes",
+      "assemblies": [
+        "GCF_021015755.1"
+      ]
+    },
+    {
+      "name": "Oyster mushroom",
+      "scientificName": "Pleurotus ostreatus",
+      "assemblies": [
+        "GCF_014466165.1"
+      ]
+    }
+  ]
+}

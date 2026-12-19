@@ -1,0 +1,26 @@
+{
+  "id": "t2t-chm13-v1.1",
+  "name": "t2t-chm13-v1.1",
+  "defaultRegion": "chr7:27203153-27363337",
+  "twoBitURL": "https://vizhub.wustl.edu/public/t2t-chm13-v1.1/t2t-chm13-v1.1.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "genes",
+      "genome": "t2t-chm13-v1.1",
+      "type": "geneannotation",
+      "label": "genes from CAT and Liftoff",
+      "options": {
+        "maxRows": 10
+      }
+    },
+    {
+      "name": "RepeatMaskerV2",
+      "type": "rmskv2",
+      "url": "https://vizhub.wustl.edu/public/t2t-chm13-v1.1/rmsk.bigBed"
+    }
+  ]
+}

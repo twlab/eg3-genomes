@@ -1,0 +1,31 @@
+{
+  "id": "GCF_040939455.1",
+  "name": "Gray mouse lemur",
+  "defaultRegion": "NC_134104.1:55072122-55082122",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/939/455/GCF_040939455.1/GCF_040939455.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/939/455/GCF_040939455.1/bbi/GCF_040939455.1_M.murinus_Inina_mat1.0.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/939/455/GCF_040939455.1/ixIxx/GCF_040939455.1_M.murinus_Inina_mat1.0.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/939/455/GCF_040939455.1/bbi/GCF_040939455.1_M.murinus_Inina_mat1.0.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

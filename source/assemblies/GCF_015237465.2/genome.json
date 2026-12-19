@@ -1,0 +1,31 @@
+{
+  "id": "GCF_015237465.2",
+  "name": "Green sea turtle",
+  "defaultRegion": "NC_057849.1:116088494-116098494",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/015/237/465/GCF_015237465.2/GCF_015237465.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/015/237/465/GCF_015237465.2/bbi/GCF_015237465.2_rCheMyd1.pri.v2.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/015/237/465/GCF_015237465.2/ixIxx/GCF_015237465.2_rCheMyd1.pri.v2.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/015/237/465/GCF_015237465.2/bbi/GCF_015237465.2_rCheMyd1.pri.v2.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

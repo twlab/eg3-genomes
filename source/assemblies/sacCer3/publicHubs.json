@@ -1,0 +1,14 @@
+{
+  "publicHubList": [
+    {
+      "collection": "3D structures",
+      "name": "3D structures from Nature 465, 363–367 (2010)",
+      "numTracks": 1,
+      "oldHubFormat": false,
+      "url": "https://target.wustl.edu/dli/tmp/2010_nature_yeast_3d.json"
+    }
+  ],
+  "publicHubData": {
+    "3D structures": "3D stucure data collection"
+  }
+}

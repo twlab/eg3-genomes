@@ -1,0 +1,31 @@
+{
+  "id": "GCF_984569965.1",
+  "name": "Prairie vole",
+  "defaultRegion": "NC_143601.1:48714619-48724619",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/984/569/965/GCF_984569965.1/GCF_984569965.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/984/569/965/GCF_984569965.1/bbi/GCF_984569965.1_mMicOch_UCD_v1_hap1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/984/569/965/GCF_984569965.1/ixIxx/GCF_984569965.1_mMicOch_UCD_v1_hap1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/984/569/965/GCF_984569965.1/bbi/GCF_984569965.1_mMicOch_UCD_v1_hap1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

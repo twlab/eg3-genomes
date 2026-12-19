@@ -1,0 +1,5586 @@
+[
+  {
+    "name": "OX460343.1",
+    "length": 157939627
+  },
+  {
+    "name": "OX459937.2",
+    "length": 119307341
+  },
+  {
+    "name": "OX459938.2",
+    "length": 115506516
+  },
+  {
+    "name": "OX459939.2",
+    "length": 110078205
+  },
+  {
+    "name": "OX459940.2",
+    "length": 105125459
+  },
+  {
+    "name": "OX459941.2",
+    "length": 104941937
+  },
+  {
+    "name": "OX459942.2",
+    "length": 100756395
+  },
+  {
+    "name": "OX459943.2",
+    "length": 96265937
+  },
+  {
+    "name": "OX459944.2",
+    "length": 84793696
+  },
+  {
+    "name": "OX459945.2",
+    "length": 81875150
+  },
+  {
+    "name": "OX459946.2",
+    "length": 80885817
+  },
+  {
+    "name": "OX459947.2",
+    "length": 80779119
+  },
+  {
+    "name": "OX459948.2",
+    "length": 79906619
+  },
+  {
+    "name": "OX459949.2",
+    "length": 77928580
+  },
+  {
+    "name": "OX459950.2",
+    "length": 72516349
+  },
+  {
+    "name": "OX459951.2",
+    "length": 69829200
+  },
+  {
+    "name": "OX459952.2",
+    "length": 68291959
+  },
+  {
+    "name": "OX459953.2",
+    "length": 64994276
+  },
+  {
+    "name": "OX459954.2",
+    "length": 64899544
+  },
+  {
+    "name": "OX459955.2",
+    "length": 64280635
+  },
+  {
+    "name": "OX459956.2",
+    "length": 64257667
+  },
+  {
+    "name": "OX459957.2",
+    "length": 63333654
+  },
+  {
+    "name": "OX460344.1",
+    "length": 63043870
+  },
+  {
+    "name": "OX459958.2",
+    "length": 62337200
+  },
+  {
+    "name": "OX459959.2",
+    "length": 61963291
+  },
+  {
+    "name": "OX459960.2",
+    "length": 60620000
+  },
+  {
+    "name": "OX459961.2",
+    "length": 57572274
+  },
+  {
+    "name": "OX459962.2",
+    "length": 57345563
+  },
+  {
+    "name": "OX459963.2",
+    "length": 57310967
+  },
+  {
+    "name": "OX459964.2",
+    "length": 54324357
+  },
+  {
+    "name": "OX459965.2",
+    "length": 53525494
+  },
+  {
+    "name": "OX459966.2",
+    "length": 51540474
+  },
+  {
+    "name": "OX459967.2",
+    "length": 51533908
+  },
+  {
+    "name": "OX459968.2",
+    "length": 48971474
+  },
+  {
+    "name": "OX459969.2",
+    "length": 43443462
+  },
+  {
+    "name": "OX460345.1",
+    "length": 42893607
+  },
+  {
+    "name": "CATKSN020000973.1",
+    "length": 1901814
+  },
+  {
+    "name": "CATKSN020000994.1",
+    "length": 1884481
+  },
+  {
+    "name": "CATKSN020001005.1",
+    "length": 1859171
+  },
+  {
+    "name": "CATKSN020001026.1",
+    "length": 1818970
+  },
+  {
+    "name": "CATKSN020001086.1",
+    "length": 1694218
+  },
+  {
+    "name": "CATKSN020001107.1",
+    "length": 1641000
+  },
+  {
+    "name": "CATKSN020001118.1",
+    "length": 1626921
+  },
+  {
+    "name": "CATKSN020001139.1",
+    "length": 1615000
+  },
+  {
+    "name": "CATKSN020001150.1",
+    "length": 1591946
+  },
+  {
+    "name": "CATKSN020001161.1",
+    "length": 1580025
+  },
+  {
+    "name": "CATKSN020001202.1",
+    "length": 1536371
+  },
+  {
+    "name": "CATKSN020001213.1",
+    "length": 1504201
+  },
+  {
+    "name": "CATKSN020001224.1",
+    "length": 1494354
+  },
+  {
+    "name": "CATKSN020001265.1",
+    "length": 1483571
+  },
+  {
+    "name": "CATKSN020001276.1",
+    "length": 1482666
+  },
+  {
+    "name": "CATKSN020001287.1",
+    "length": 1477948
+  },
+  {
+    "name": "CATKSN020001308.1",
+    "length": 1466750
+  },
+  {
+    "name": "CATKSN020001319.1",
+    "length": 1462000
+  },
+  {
+    "name": "CATKSN020000011.1",
+    "length": 1374627
+  },
+  {
+    "name": "CATKSN020000022.1",
+    "length": 1361291
+  },
+  {
+    "name": "CATKSN020000073.1",
+    "length": 1311772
+  },
+  {
+    "name": "CATKSN020000084.1",
+    "length": 1305837
+  },
+  {
+    "name": "CATKSN020000095.1",
+    "length": 1275304
+  },
+  {
+    "name": "CATKSN020000106.1",
+    "length": 1263169
+  },
+  {
+    "name": "CATKSN020000116.1",
+    "length": 1250247
+  },
+  {
+    "name": "CATKSN020000137.1",
+    "length": 1239427
+  },
+  {
+    "name": "CATKSN020000158.1",
+    "length": 1228432
+  },
+  {
+    "name": "CATKSN020000169.1",
+    "length": 1209000
+  },
+  {
+    "name": "CATKSN020000199.1",
+    "length": 1196051
+  },
+  {
+    "name": "CATKSN020000210.1",
+    "length": 1183913
+  },
+  {
+    "name": "CATKSN020000230.1",
+    "length": 1168092
+  },
+  {
+    "name": "CATKSN020000299.1",
+    "length": 1027371
+  },
+  {
+    "name": "CATKSN020000327.1",
+    "length": 1005605
+  },
+  {
+    "name": "CATKSN020000348.1",
+    "length": 994668
+  },
+  {
+    "name": "CATKSN020000368.1",
+    "length": 986606
+  },
+  {
+    "name": "CATKSN020000397.1",
+    "length": 973809
+  },
+  {
+    "name": "CATKSN020000408.1",
+    "length": 967000
+  },
+  {
+    "name": "CATKSN020000429.1",
+    "length": 956528
+  },
+  {
+    "name": "CATKSN020000440.1",
+    "length": 947641
+  },
+  {
+    "name": "CATKSN020000461.1",
+    "length": 937683
+  },
+  {
+    "name": "CATKSN020000482.1",
+    "length": 935000
+  },
+  {
+    "name": "CATKSN020000493.1",
+    "length": 928473
+  },
+  {
+    "name": "CATKSN020000524.1",
+    "length": 915716
+  },
+  {
+    "name": "CATKSN020000532.1",
+    "length": 912315
+  },
+  {
+    "name": "CATKSN020000533.1",
+    "length": 901627
+  },
+  {
+    "name": "CATKSN020000534.1",
+    "length": 892285
+  },
+  {
+    "name": "CATKSN020000535.1",
+    "length": 890330
+  },
+  {
+    "name": "CATKSN020000536.1",
+    "length": 887282
+  },
+  {
+    "name": "CATKSN020000537.1",
+    "length": 881804
+  },
+  {
+    "name": "CATKSN020000538.1",
+    "length": 867759
+  },
+  {
+    "name": "CATKSN020000539.1",
+    "length": 866000
+  },
+  {
+    "name": "CATKSN020000540.1",
+    "length": 865478
+  },
+  {
+    "name": "CATKSN020000541.1",
+    "length": 863371
+  },
+  {
+    "name": "CATKSN020000542.1",
+    "length": 858922
+  },
+  {
+    "name": "CATKSN020000543.1",
+    "length": 853520
+  },
+  {
+    "name": "CATKSN020000544.1",
+    "length": 849063
+  },
+  {
+    "name": "CATKSN020000545.1",
+    "length": 843000
+  },
+  {
+    "name": "CATKSN020000546.1",
+    "length": 843000
+  },
+  {
+    "name": "CATKSN020000547.1",
+    "length": 838000
+  },
+  {
+    "name": "CATKSN020000548.1",
+    "length": 830148
+  },
+  {
+    "name": "CATKSN020000549.1",
+    "length": 829877
+  },
+  {
+    "name": "CATKSN020000550.1",
+    "length": 828434
+  },
+  {
+    "name": "CATKSN020000551.1",
+    "length": 827111
+  },
+  {
+    "name": "CATKSN020000552.1",
+    "length": 820722
+  },
+  {
+    "name": "CATKSN020000553.1",
+    "length": 820058
+  },
+  {
+    "name": "CATKSN020000554.1",
+    "length": 814774
+  },
+  {
+    "name": "CATKSN020000555.1",
+    "length": 813138
+  },
+  {
+    "name": "CATKSN020000556.1",
+    "length": 812765
+  },
+  {
+    "name": "CATKSN020000557.1",
+    "length": 810008
+  },
+  {
+    "name": "CATKSN020000558.1",
+    "length": 809683
+  },
+  {
+    "name": "CATKSN020000559.1",
+    "length": 807412
+  },
+  {
+    "name": "CATKSN020000560.1",
+    "length": 791590
+  },
+  {
+    "name": "CATKSN020000561.1",
+    "length": 791000
+  },
+  {
+    "name": "CATKSN020000562.1",
+    "length": 787863
+  },
+  {
+    "name": "CATKSN020000563.1",
+    "length": 779627
+  },
+  {
+    "name": "CATKSN020000564.1",
+    "length": 779136
+  },
+  {
+    "name": "CATKSN020000565.1",
+    "length": 771635
+  },
+  {
+    "name": "CATKSN020000566.1",
+    "length": 764395
+  },
+  {
+    "name": "CATKSN020000567.1",
+    "length": 762915
+  },
+  {
+    "name": "CATKSN020000568.1",
+    "length": 761182
+  },
+  {
+    "name": "CATKSN020000569.1",
+    "length": 757653
+  },
+  {
+    "name": "CATKSN020000570.1",
+    "length": 756690
+  },
+  {
+    "name": "CATKSN020000571.1",
+    "length": 753178
+  },
+  {
+    "name": "CATKSN020000572.1",
+    "length": 751000
+  },
+  {
+    "name": "CATKSN020000573.1",
+    "length": 745489
+  },
+  {
+    "name": "CATKSN020000574.1",
+    "length": 741059
+  },
+  {
+    "name": "CATKSN020000575.1",
+    "length": 736187
+  },
+  {
+    "name": "CATKSN020000576.1",
+    "length": 729591
+  },
+  {
+    "name": "CATKSN020000577.1",
+    "length": 725482
+  },
+  {
+    "name": "CATKSN020000578.1",
+    "length": 724332
+  },
+  {
+    "name": "CATKSN020000579.1",
+    "length": 713549
+  },
+  {
+    "name": "CATKSN020000580.1",
+    "length": 712141
+  },
+  {
+    "name": "CATKSN020000581.1",
+    "length": 704000
+  },
+  {
+    "name": "CATKSN020000582.1",
+    "length": 703651
+  },
+  {
+    "name": "CATKSN020000583.1",
+    "length": 698976
+  },
+  {
+    "name": "CATKSN020000584.1",
+    "length": 687276
+  },
+  {
+    "name": "CATKSN020000585.1",
+    "length": 673867
+  },
+  {
+    "name": "CATKSN020000586.1",
+    "length": 670000
+  },
+  {
+    "name": "CATKSN020000587.1",
+    "length": 665977
+  },
+  {
+    "name": "CATKSN020000588.1",
+    "length": 662383
+  },
+  {
+    "name": "CATKSN020000589.1",
+    "length": 656340
+  },
+  {
+    "name": "CATKSN020000590.1",
+    "length": 653529
+  },
+  {
+    "name": "CATKSN020000591.1",
+    "length": 651356
+  },
+  {
+    "name": "CATKSN020000592.1",
+    "length": 650087
+  },
+  {
+    "name": "CATKSN020000593.1",
+    "length": 649020
+  },
+  {
+    "name": "CATKSN020000594.1",
+    "length": 644010
+  },
+  {
+    "name": "CATKSN020000595.1",
+    "length": 638477
+  },
+  {
+    "name": "CATKSN020000596.1",
+    "length": 628215
+  },
+  {
+    "name": "CATKSN020000597.1",
+    "length": 617356
+  },
+  {
+    "name": "CATKSN020000598.1",
+    "length": 617034
+  },
+  {
+    "name": "CATKSN020000599.1",
+    "length": 615944
+  },
+  {
+    "name": "CATKSN020000600.1",
+    "length": 612333
+  },
+  {
+    "name": "CATKSN020000601.1",
+    "length": 611706
+  },
+  {
+    "name": "CATKSN020000602.1",
+    "length": 607000
+  },
+  {
+    "name": "CATKSN020000603.1",
+    "length": 605889
+  },
+  {
+    "name": "CATKSN020000604.1",
+    "length": 590160
+  },
+  {
+    "name": "CATKSN020000605.1",
+    "length": 583160
+  },
+  {
+    "name": "CATKSN020000606.1",
+    "length": 583000
+  },
+  {
+    "name": "CATKSN020000607.1",
+    "length": 577000
+  },
+  {
+    "name": "CATKSN020000608.1",
+    "length": 572577
+  },
+  {
+    "name": "CATKSN020000609.1",
+    "length": 570770
+  },
+  {
+    "name": "CATKSN020000610.1",
+    "length": 569000
+  },
+  {
+    "name": "CATKSN020000611.1",
+    "length": 566729
+  },
+  {
+    "name": "CATKSN020000612.1",
+    "length": 563072
+  },
+  {
+    "name": "CATKSN020000613.1",
+    "length": 562000
+  },
+  {
+    "name": "CATKSN020000614.1",
+    "length": 560542
+  },
+  {
+    "name": "CATKSN020000615.1",
+    "length": 560160
+  },
+  {
+    "name": "CATKSN020000616.1",
+    "length": 558553
+  },
+  {
+    "name": "CATKSN020000617.1",
+    "length": 553000
+  },
+  {
+    "name": "CATKSN020000618.1",
+    "length": 545900
+  },
+  {
+    "name": "CATKSN020000619.1",
+    "length": 545097
+  },
+  {
+    "name": "CATKSN020000620.1",
+    "length": 544700
+  },
+  {
+    "name": "CATKSN020000621.1",
+    "length": 538304
+  },
+  {
+    "name": "CATKSN020000622.1",
+    "length": 535000
+  },
+  {
+    "name": "CATKSN020000623.1",
+    "length": 530578
+  },
+  {
+    "name": "CATKSN020000624.1",
+    "length": 530436
+  },
+  {
+    "name": "CATKSN020000625.1",
+    "length": 529000
+  },
+  {
+    "name": "CATKSN020000626.1",
+    "length": 528839
+  },
+  {
+    "name": "CATKSN020000627.1",
+    "length": 527884
+  },
+  {
+    "name": "CATKSN020000628.1",
+    "length": 526264
+  },
+  {
+    "name": "CATKSN020000629.1",
+    "length": 518486
+  },
+  {
+    "name": "CATKSN020000630.1",
+    "length": 518109
+  },
+  {
+    "name": "CATKSN020000631.1",
+    "length": 515958
+  },
+  {
+    "name": "CATKSN020000632.1",
+    "length": 510795
+  },
+  {
+    "name": "CATKSN020000633.1",
+    "length": 499968
+  },
+  {
+    "name": "CATKSN020000634.1",
+    "length": 498896
+  },
+  {
+    "name": "CATKSN020000635.1",
+    "length": 498171
+  },
+  {
+    "name": "CATKSN020000636.1",
+    "length": 496753
+  },
+  {
+    "name": "CATKSN020000637.1",
+    "length": 496339
+  },
+  {
+    "name": "CATKSN020000638.1",
+    "length": 493236
+  },
+  {
+    "name": "CATKSN020000639.1",
+    "length": 490878
+  },
+  {
+    "name": "CATKSN020000640.1",
+    "length": 490457
+  },
+  {
+    "name": "CATKSN020000641.1",
+    "length": 489150
+  },
+  {
+    "name": "CATKSN020000642.1",
+    "length": 486006
+  },
+  {
+    "name": "CATKSN020000643.1",
+    "length": 483997
+  },
+  {
+    "name": "CATKSN020000644.1",
+    "length": 476000
+  },
+  {
+    "name": "CATKSN020000645.1",
+    "length": 475000
+  },
+  {
+    "name": "CATKSN020000646.1",
+    "length": 473369
+  },
+  {
+    "name": "CATKSN020000647.1",
+    "length": 472916
+  },
+  {
+    "name": "CATKSN020000648.1",
+    "length": 470000
+  },
+  {
+    "name": "CATKSN020000649.1",
+    "length": 469838
+  },
+  {
+    "name": "CATKSN020000650.1",
+    "length": 465258
+  },
+  {
+    "name": "CATKSN020000651.1",
+    "length": 464298
+  },
+  {
+    "name": "CATKSN020000652.1",
+    "length": 463822
+  },
+  {
+    "name": "CATKSN020000653.1",
+    "length": 459963
+  },
+  {
+    "name": "CATKSN020000654.1",
+    "length": 456000
+  },
+  {
+    "name": "CATKSN020000655.1",
+    "length": 454067
+  },
+  {
+    "name": "CATKSN020000656.1",
+    "length": 449347
+  },
+  {
+    "name": "CATKSN020000657.1",
+    "length": 448526
+  },
+  {
+    "name": "CATKSN020000658.1",
+    "length": 447035
+  },
+  {
+    "name": "CATKSN020000659.1",
+    "length": 445238
+  },
+  {
+    "name": "CATKSN020000660.1",
+    "length": 439930
+  },
+  {
+    "name": "CATKSN020000661.1",
+    "length": 434487
+  },
+  {
+    "name": "CATKSN020000662.1",
+    "length": 434276
+  },
+  {
+    "name": "CATKSN020000663.1",
+    "length": 429264
+  },
+  {
+    "name": "CATKSN020000664.1",
+    "length": 429000
+  },
+  {
+    "name": "CATKSN020000665.1",
+    "length": 428740
+  },
+  {
+    "name": "CATKSN020000666.1",
+    "length": 428329
+  },
+  {
+    "name": "CATKSN020000667.1",
+    "length": 422000
+  },
+  {
+    "name": "CATKSN020000668.1",
+    "length": 421662
+  },
+  {
+    "name": "CATKSN020000669.1",
+    "length": 419000
+  },
+  {
+    "name": "CATKSN020000670.1",
+    "length": 417552
+  },
+  {
+    "name": "CATKSN020000671.1",
+    "length": 416776
+  },
+  {
+    "name": "CATKSN020000672.1",
+    "length": 416000
+  },
+  {
+    "name": "CATKSN020000673.1",
+    "length": 415217
+  },
+  {
+    "name": "CATKSN020000674.1",
+    "length": 414000
+  },
+  {
+    "name": "CATKSN020000675.1",
+    "length": 413924
+  },
+  {
+    "name": "CATKSN020000676.1",
+    "length": 407034
+  },
+  {
+    "name": "CATKSN020000677.1",
+    "length": 403758
+  },
+  {
+    "name": "CATKSN020000678.1",
+    "length": 403021
+  },
+  {
+    "name": "CATKSN020000679.1",
+    "length": 401387
+  },
+  {
+    "name": "CATKSN020000680.1",
+    "length": 401058
+  },
+  {
+    "name": "CATKSN020000681.1",
+    "length": 396631
+  },
+  {
+    "name": "CATKSN020000682.1",
+    "length": 395480
+  },
+  {
+    "name": "CATKSN020000683.1",
+    "length": 393510
+  },
+  {
+    "name": "CATKSN020000684.1",
+    "length": 393064
+  },
+  {
+    "name": "CATKSN020000685.1",
+    "length": 392000
+  },
+  {
+    "name": "CATKSN020000686.1",
+    "length": 385000
+  },
+  {
+    "name": "CATKSN020000687.1",
+    "length": 383708
+  },
+  {
+    "name": "CATKSN020000688.1",
+    "length": 382614
+  },
+  {
+    "name": "CATKSN020000689.1",
+    "length": 382363
+  },
+  {
+    "name": "CATKSN020000690.1",
+    "length": 380133
+  },
+  {
+    "name": "CATKSN020000691.1",
+    "length": 378000
+  },
+  {
+    "name": "CATKSN020000692.1",
+    "length": 377857
+  },
+  {
+    "name": "CATKSN020000693.1",
+    "length": 377380
+  },
+  {
+    "name": "CATKSN020000694.1",
+    "length": 377045
+  },
+  {
+    "name": "CATKSN020000695.1",
+    "length": 375293
+  },
+  {
+    "name": "CATKSN020000696.1",
+    "length": 374602
+  },
+  {
+    "name": "CATKSN020000697.1",
+    "length": 374011
+  },
+  {
+    "name": "CATKSN020000698.1",
+    "length": 371842
+  },
+  {
+    "name": "CATKSN020000699.1",
+    "length": 371612
+  },
+  {
+    "name": "CATKSN020000700.1",
+    "length": 369574
+  },
+  {
+    "name": "CATKSN020000701.1",
+    "length": 369000
+  },
+  {
+    "name": "CATKSN020000702.1",
+    "length": 368133
+  },
+  {
+    "name": "CATKSN020000703.1",
+    "length": 368000
+  },
+  {
+    "name": "CATKSN020000704.1",
+    "length": 366859
+  },
+  {
+    "name": "CATKSN020000705.1",
+    "length": 365000
+  },
+  {
+    "name": "CATKSN020000706.1",
+    "length": 364209
+  },
+  {
+    "name": "CATKSN020000707.1",
+    "length": 361580
+  },
+  {
+    "name": "CATKSN020000708.1",
+    "length": 355193
+  },
+  {
+    "name": "CATKSN020000709.1",
+    "length": 355000
+  },
+  {
+    "name": "CATKSN020000710.1",
+    "length": 352609
+  },
+  {
+    "name": "CATKSN020000711.1",
+    "length": 351000
+  },
+  {
+    "name": "CATKSN020000712.1",
+    "length": 350101
+  },
+  {
+    "name": "CATKSN020000713.1",
+    "length": 350000
+  },
+  {
+    "name": "CATKSN020000714.1",
+    "length": 349497
+  },
+  {
+    "name": "CATKSN020000715.1",
+    "length": 349045
+  },
+  {
+    "name": "CATKSN020000716.1",
+    "length": 348871
+  },
+  {
+    "name": "CATKSN020000717.1",
+    "length": 346905
+  },
+  {
+    "name": "CATKSN020000718.1",
+    "length": 344000
+  },
+  {
+    "name": "CATKSN020000719.1",
+    "length": 343000
+  },
+  {
+    "name": "CATKSN020000720.1",
+    "length": 341146
+  },
+  {
+    "name": "CATKSN020000721.1",
+    "length": 340527
+  },
+  {
+    "name": "CATKSN020000722.1",
+    "length": 339844
+  },
+  {
+    "name": "CATKSN020000723.1",
+    "length": 339578
+  },
+  {
+    "name": "CATKSN020000724.1",
+    "length": 339439
+  },
+  {
+    "name": "CATKSN020000725.1",
+    "length": 339385
+  },
+  {
+    "name": "CATKSN020000726.1",
+    "length": 338726
+  },
+  {
+    "name": "CATKSN020000727.1",
+    "length": 338384
+  },
+  {
+    "name": "CATKSN020000728.1",
+    "length": 338337
+  },
+  {
+    "name": "CATKSN020000729.1",
+    "length": 337909
+  },
+  {
+    "name": "CATKSN020000730.1",
+    "length": 337675
+  },
+  {
+    "name": "CATKSN020000731.1",
+    "length": 337336
+  },
+  {
+    "name": "CATKSN020000732.1",
+    "length": 335444
+  },
+  {
+    "name": "CATKSN020000733.1",
+    "length": 335105
+  },
+  {
+    "name": "CATKSN020000734.1",
+    "length": 334272
+  },
+  {
+    "name": "CATKSN020000735.1",
+    "length": 334024
+  },
+  {
+    "name": "CATKSN020000736.1",
+    "length": 333189
+  },
+  {
+    "name": "CATKSN020000737.1",
+    "length": 333161
+  },
+  {
+    "name": "CATKSN020000738.1",
+    "length": 332308
+  },
+  {
+    "name": "CATKSN020000739.1",
+    "length": 331000
+  },
+  {
+    "name": "CATKSN020000740.1",
+    "length": 330909
+  },
+  {
+    "name": "CATKSN020000741.1",
+    "length": 330582
+  },
+  {
+    "name": "CATKSN020000742.1",
+    "length": 330474
+  },
+  {
+    "name": "CATKSN020000743.1",
+    "length": 330351
+  },
+  {
+    "name": "CATKSN020000744.1",
+    "length": 328973
+  },
+  {
+    "name": "CATKSN020000745.1",
+    "length": 328287
+  },
+  {
+    "name": "CATKSN020000746.1",
+    "length": 327469
+  },
+  {
+    "name": "CATKSN020000747.1",
+    "length": 325806
+  },
+  {
+    "name": "CATKSN020000748.1",
+    "length": 325198
+  },
+  {
+    "name": "CATKSN020000749.1",
+    "length": 325014
+  },
+  {
+    "name": "CATKSN020000750.1",
+    "length": 324249
+  },
+  {
+    "name": "CATKSN020000751.1",
+    "length": 322000
+  },
+  {
+    "name": "CATKSN020000752.1",
+    "length": 321396
+  },
+  {
+    "name": "CATKSN020000753.1",
+    "length": 320092
+  },
+  {
+    "name": "CATKSN020000754.1",
+    "length": 317436
+  },
+  {
+    "name": "CATKSN020000755.1",
+    "length": 315760
+  },
+  {
+    "name": "CATKSN020000756.1",
+    "length": 315040
+  },
+  {
+    "name": "CATKSN020000757.1",
+    "length": 315022
+  },
+  {
+    "name": "CATKSN020000758.1",
+    "length": 314909
+  },
+  {
+    "name": "CATKSN020000759.1",
+    "length": 313330
+  },
+  {
+    "name": "CATKSN020000760.1",
+    "length": 312917
+  },
+  {
+    "name": "CATKSN020000761.1",
+    "length": 310346
+  },
+  {
+    "name": "CATKSN020000762.1",
+    "length": 307844
+  },
+  {
+    "name": "CATKSN020000763.1",
+    "length": 307372
+  },
+  {
+    "name": "CATKSN020000764.1",
+    "length": 306300
+  },
+  {
+    "name": "CATKSN020000765.1",
+    "length": 305417
+  },
+  {
+    "name": "CATKSN020000766.1",
+    "length": 304968
+  },
+  {
+    "name": "CATKSN020000767.1",
+    "length": 302075
+  },
+  {
+    "name": "CATKSN020000768.1",
+    "length": 302000
+  },
+  {
+    "name": "CATKSN020000769.1",
+    "length": 300265
+  },
+  {
+    "name": "CATKSN020000770.1",
+    "length": 297049
+  },
+  {
+    "name": "CATKSN020000771.1",
+    "length": 296769
+  },
+  {
+    "name": "CATKSN020000772.1",
+    "length": 291852
+  },
+  {
+    "name": "CATKSN020000773.1",
+    "length": 291848
+  },
+  {
+    "name": "CATKSN020000774.1",
+    "length": 287083
+  },
+  {
+    "name": "CATKSN020000775.1",
+    "length": 287000
+  },
+  {
+    "name": "CATKSN020000776.1",
+    "length": 285972
+  },
+  {
+    "name": "CATKSN020000777.1",
+    "length": 283570
+  },
+  {
+    "name": "CATKSN020000778.1",
+    "length": 283473
+  },
+  {
+    "name": "CATKSN020000779.1",
+    "length": 283155
+  },
+  {
+    "name": "CATKSN020000780.1",
+    "length": 283024
+  },
+  {
+    "name": "CATKSN020000781.1",
+    "length": 283000
+  },
+  {
+    "name": "CATKSN020000782.1",
+    "length": 281452
+  },
+  {
+    "name": "CATKSN020000783.1",
+    "length": 274746
+  },
+  {
+    "name": "CATKSN020000784.1",
+    "length": 273060
+  },
+  {
+    "name": "CATKSN020000785.1",
+    "length": 271168
+  },
+  {
+    "name": "CATKSN020000786.1",
+    "length": 269782
+  },
+  {
+    "name": "CATKSN020000787.1",
+    "length": 269454
+  },
+  {
+    "name": "CATKSN020000788.1",
+    "length": 269448
+  },
+  {
+    "name": "CATKSN020000789.1",
+    "length": 268695
+  },
+  {
+    "name": "CATKSN020000790.1",
+    "length": 268623
+  },
+  {
+    "name": "CATKSN020000791.1",
+    "length": 268339
+  },
+  {
+    "name": "CATKSN020000792.1",
+    "length": 267429
+  },
+  {
+    "name": "CATKSN020000793.1",
+    "length": 266911
+  },
+  {
+    "name": "CATKSN020000794.1",
+    "length": 266396
+  },
+  {
+    "name": "CATKSN020000795.1",
+    "length": 265460
+  },
+  {
+    "name": "CATKSN020000796.1",
+    "length": 265345
+  },
+  {
+    "name": "CATKSN020000797.1",
+    "length": 265000
+  },
+  {
+    "name": "CATKSN020000798.1",
+    "length": 263235
+  },
+  {
+    "name": "CATKSN020000799.1",
+    "length": 262000
+  },
+  {
+    "name": "CATKSN020000800.1",
+    "length": 261000
+  },
+  {
+    "name": "CATKSN020000801.1",
+    "length": 259908
+  },
+  {
+    "name": "CATKSN020000802.1",
+    "length": 259004
+  },
+  {
+    "name": "CATKSN020000803.1",
+    "length": 258000
+  },
+  {
+    "name": "CATKSN020000804.1",
+    "length": 257298
+  },
+  {
+    "name": "CATKSN020000805.1",
+    "length": 257000
+  },
+  {
+    "name": "CATKSN020000806.1",
+    "length": 256000
+  },
+  {
+    "name": "CATKSN020000807.1",
+    "length": 255850
+  },
+  {
+    "name": "CATKSN020000808.1",
+    "length": 253826
+  },
+  {
+    "name": "CATKSN020000809.1",
+    "length": 249344
+  },
+  {
+    "name": "CATKSN020000810.1",
+    "length": 249312
+  },
+  {
+    "name": "CATKSN020000811.1",
+    "length": 248808
+  },
+  {
+    "name": "CATKSN020000812.1",
+    "length": 247960
+  },
+  {
+    "name": "CATKSN020000813.1",
+    "length": 247722
+  },
+  {
+    "name": "CATKSN020000814.1",
+    "length": 246604
+  },
+  {
+    "name": "CATKSN020000815.1",
+    "length": 245415
+  },
+  {
+    "name": "CATKSN020000816.1",
+    "length": 245000
+  },
+  {
+    "name": "CATKSN020000817.1",
+    "length": 245000
+  },
+  {
+    "name": "CATKSN020000818.1",
+    "length": 244995
+  },
+  {
+    "name": "CATKSN020000819.1",
+    "length": 244324
+  },
+  {
+    "name": "CATKSN020000820.1",
+    "length": 243990
+  },
+  {
+    "name": "CATKSN020000821.1",
+    "length": 243512
+  },
+  {
+    "name": "CATKSN020000822.1",
+    "length": 243476
+  },
+  {
+    "name": "CATKSN020000823.1",
+    "length": 241235
+  },
+  {
+    "name": "CATKSN020000824.1",
+    "length": 238000
+  },
+  {
+    "name": "CATKSN020000825.1",
+    "length": 237419
+  },
+  {
+    "name": "CATKSN020000826.1",
+    "length": 236212
+  },
+  {
+    "name": "CATKSN020000827.1",
+    "length": 235574
+  },
+  {
+    "name": "CATKSN020000828.1",
+    "length": 234538
+  },
+  {
+    "name": "CATKSN020000829.1",
+    "length": 234232
+  },
+  {
+    "name": "CATKSN020000830.1",
+    "length": 232093
+  },
+  {
+    "name": "CATKSN020000831.1",
+    "length": 232000
+  },
+  {
+    "name": "CATKSN020000832.1",
+    "length": 231296
+  },
+  {
+    "name": "CATKSN020000833.1",
+    "length": 231000
+  },
+  {
+    "name": "CATKSN020000834.1",
+    "length": 230398
+  },
+  {
+    "name": "CATKSN020000835.1",
+    "length": 230214
+  },
+  {
+    "name": "CATKSN020000836.1",
+    "length": 229720
+  },
+  {
+    "name": "CATKSN020000837.1",
+    "length": 228750
+  },
+  {
+    "name": "CATKSN020000838.1",
+    "length": 228372
+  },
+  {
+    "name": "CATKSN020000839.1",
+    "length": 227833
+  },
+  {
+    "name": "CATKSN020000840.1",
+    "length": 225000
+  },
+  {
+    "name": "CATKSN020000841.1",
+    "length": 224868
+  },
+  {
+    "name": "CATKSN020000842.1",
+    "length": 224695
+  },
+  {
+    "name": "CATKSN020000843.1",
+    "length": 224210
+  },
+  {
+    "name": "CATKSN020000844.1",
+    "length": 223644
+  },
+  {
+    "name": "CATKSN020000845.1",
+    "length": 223000
+  },
+  {
+    "name": "CATKSN020000846.1",
+    "length": 222215
+  },
+  {
+    "name": "CATKSN020000847.1",
+    "length": 222000
+  },
+  {
+    "name": "CATKSN020000848.1",
+    "length": 221731
+  },
+  {
+    "name": "CATKSN020000849.1",
+    "length": 221442
+  },
+  {
+    "name": "CATKSN020000850.1",
+    "length": 221004
+  },
+  {
+    "name": "CATKSN020000851.1",
+    "length": 221000
+  },
+  {
+    "name": "CATKSN020000852.1",
+    "length": 220485
+  },
+  {
+    "name": "CATKSN020000853.1",
+    "length": 220027
+  },
+  {
+    "name": "CATKSN020000854.1",
+    "length": 219893
+  },
+  {
+    "name": "CATKSN020000855.1",
+    "length": 219391
+  },
+  {
+    "name": "CATKSN020000856.1",
+    "length": 219129
+  },
+  {
+    "name": "CATKSN020000857.1",
+    "length": 219000
+  },
+  {
+    "name": "CATKSN020000858.1",
+    "length": 218753
+  },
+  {
+    "name": "CATKSN020000859.1",
+    "length": 217241
+  },
+  {
+    "name": "CATKSN020000860.1",
+    "length": 216513
+  },
+  {
+    "name": "CATKSN020000861.1",
+    "length": 216000
+  },
+  {
+    "name": "CATKSN020000862.1",
+    "length": 213783
+  },
+  {
+    "name": "CATKSN020000863.1",
+    "length": 213679
+  },
+  {
+    "name": "CATKSN020000864.1",
+    "length": 210753
+  },
+  {
+    "name": "CATKSN020000865.1",
+    "length": 210000
+  },
+  {
+    "name": "CATKSN020000866.1",
+    "length": 209241
+  },
+  {
+    "name": "CATKSN020000867.1",
+    "length": 209208
+  },
+  {
+    "name": "CATKSN020000868.1",
+    "length": 208518
+  },
+  {
+    "name": "CATKSN020000869.1",
+    "length": 208388
+  },
+  {
+    "name": "CATKSN020000870.1",
+    "length": 208331
+  },
+  {
+    "name": "CATKSN020000871.1",
+    "length": 208134
+  },
+  {
+    "name": "CATKSN020000872.1",
+    "length": 207000
+  },
+  {
+    "name": "CATKSN020000873.1",
+    "length": 207000
+  },
+  {
+    "name": "CATKSN020000874.1",
+    "length": 206913
+  },
+  {
+    "name": "CATKSN020000875.1",
+    "length": 206000
+  },
+  {
+    "name": "CATKSN020000876.1",
+    "length": 204298
+  },
+  {
+    "name": "CATKSN020000877.1",
+    "length": 204000
+  },
+  {
+    "name": "CATKSN020000878.1",
+    "length": 203663
+  },
+  {
+    "name": "CATKSN020000879.1",
+    "length": 203000
+  },
+  {
+    "name": "CATKSN020000880.1",
+    "length": 202754
+  },
+  {
+    "name": "CATKSN020000881.1",
+    "length": 200731
+  },
+  {
+    "name": "CATKSN020000882.1",
+    "length": 200688
+  },
+  {
+    "name": "CATKSN020000883.1",
+    "length": 200626
+  },
+  {
+    "name": "CATKSN020000884.1",
+    "length": 200342
+  },
+  {
+    "name": "CATKSN020000885.1",
+    "length": 198272
+  },
+  {
+    "name": "CATKSN020000886.1",
+    "length": 197984
+  },
+  {
+    "name": "CATKSN020000887.1",
+    "length": 197766
+  },
+  {
+    "name": "CATKSN020000888.1",
+    "length": 197688
+  },
+  {
+    "name": "CATKSN020000889.1",
+    "length": 197620
+  },
+  {
+    "name": "CATKSN020000890.1",
+    "length": 197244
+  },
+  {
+    "name": "CATKSN020000891.1",
+    "length": 197235
+  },
+  {
+    "name": "CATKSN020000892.1",
+    "length": 197133
+  },
+  {
+    "name": "CATKSN020000893.1",
+    "length": 196803
+  },
+  {
+    "name": "CATKSN020000894.1",
+    "length": 196289
+  },
+  {
+    "name": "CATKSN020000895.1",
+    "length": 195958
+  },
+  {
+    "name": "CATKSN020000896.1",
+    "length": 195424
+  },
+  {
+    "name": "CATKSN020000897.1",
+    "length": 195187
+  },
+  {
+    "name": "CATKSN020000898.1",
+    "length": 194652
+  },
+  {
+    "name": "CATKSN020000899.1",
+    "length": 194503
+  },
+  {
+    "name": "CATKSN020000900.1",
+    "length": 193380
+  },
+  {
+    "name": "CATKSN020000901.1",
+    "length": 193097
+  },
+  {
+    "name": "CATKSN020000902.1",
+    "length": 193078
+  },
+  {
+    "name": "CATKSN020000903.1",
+    "length": 192930
+  },
+  {
+    "name": "CATKSN020000904.1",
+    "length": 192920
+  },
+  {
+    "name": "CATKSN020000905.1",
+    "length": 192747
+  },
+  {
+    "name": "CATKSN020000906.1",
+    "length": 192516
+  },
+  {
+    "name": "CATKSN020000907.1",
+    "length": 189744
+  },
+  {
+    "name": "CATKSN020000908.1",
+    "length": 188000
+  },
+  {
+    "name": "CATKSN020000909.1",
+    "length": 187707
+  },
+  {
+    "name": "CATKSN020000910.1",
+    "length": 187235
+  },
+  {
+    "name": "CATKSN020000911.1",
+    "length": 187000
+  },
+  {
+    "name": "CATKSN020000912.1",
+    "length": 185190
+  },
+  {
+    "name": "CATKSN020000913.1",
+    "length": 184745
+  },
+  {
+    "name": "CATKSN020000914.1",
+    "length": 184536
+  },
+  {
+    "name": "CATKSN020000915.1",
+    "length": 184420
+  },
+  {
+    "name": "CATKSN020000916.1",
+    "length": 184000
+  },
+  {
+    "name": "CATKSN020000917.1",
+    "length": 183243
+  },
+  {
+    "name": "CATKSN020000918.1",
+    "length": 183000
+  },
+  {
+    "name": "CATKSN020000919.1",
+    "length": 182655
+  },
+  {
+    "name": "CATKSN020000920.1",
+    "length": 182270
+  },
+  {
+    "name": "CATKSN020000921.1",
+    "length": 181095
+  },
+  {
+    "name": "CATKSN020000922.1",
+    "length": 180114
+  },
+  {
+    "name": "CATKSN020000923.1",
+    "length": 179918
+  },
+  {
+    "name": "CATKSN020000924.1",
+    "length": 179253
+  },
+  {
+    "name": "CATKSN020000925.1",
+    "length": 179000
+  },
+  {
+    "name": "CATKSN020000926.1",
+    "length": 178810
+  },
+  {
+    "name": "CATKSN020000927.1",
+    "length": 178205
+  },
+  {
+    "name": "CATKSN020000928.1",
+    "length": 178000
+  },
+  {
+    "name": "CATKSN020000929.1",
+    "length": 177797
+  },
+  {
+    "name": "CATKSN020000930.1",
+    "length": 177526
+  },
+  {
+    "name": "CATKSN020000931.1",
+    "length": 177509
+  },
+  {
+    "name": "CATKSN020000932.1",
+    "length": 176508
+  },
+  {
+    "name": "CATKSN020000933.1",
+    "length": 175962
+  },
+  {
+    "name": "CATKSN020000934.1",
+    "length": 175727
+  },
+  {
+    "name": "CATKSN020000935.1",
+    "length": 175039
+  },
+  {
+    "name": "CATKSN020000936.1",
+    "length": 175000
+  },
+  {
+    "name": "CATKSN020000937.1",
+    "length": 175000
+  },
+  {
+    "name": "CATKSN020000938.1",
+    "length": 174131
+  },
+  {
+    "name": "CATKSN020000939.1",
+    "length": 173941
+  },
+  {
+    "name": "CATKSN020000940.1",
+    "length": 173692
+  },
+  {
+    "name": "CATKSN020000941.1",
+    "length": 172596
+  },
+  {
+    "name": "CATKSN020000942.1",
+    "length": 172430
+  },
+  {
+    "name": "CATKSN020000943.1",
+    "length": 172023
+  },
+  {
+    "name": "CATKSN020000944.1",
+    "length": 171829
+  },
+  {
+    "name": "CATKSN020000945.1",
+    "length": 170316
+  },
+  {
+    "name": "CATKSN020000946.1",
+    "length": 169781
+  },
+  {
+    "name": "CATKSN020000947.1",
+    "length": 169551
+  },
+  {
+    "name": "CATKSN020000948.1",
+    "length": 169417
+  },
+  {
+    "name": "CATKSN020000949.1",
+    "length": 168256
+  },
+  {
+    "name": "CATKSN020000950.1",
+    "length": 167954
+  },
+  {
+    "name": "CATKSN020000951.1",
+    "length": 167341
+  },
+  {
+    "name": "CATKSN020000952.1",
+    "length": 167230
+  },
+  {
+    "name": "CATKSN020000953.1",
+    "length": 167000
+  },
+  {
+    "name": "CATKSN020000954.1",
+    "length": 166975
+  },
+  {
+    "name": "CATKSN020000955.1",
+    "length": 166000
+  },
+  {
+    "name": "CATKSN020000956.1",
+    "length": 166000
+  },
+  {
+    "name": "CATKSN020000957.1",
+    "length": 165301
+  },
+  {
+    "name": "CATKSN020000958.1",
+    "length": 163009
+  },
+  {
+    "name": "CATKSN020000959.1",
+    "length": 163000
+  },
+  {
+    "name": "CATKSN020000960.1",
+    "length": 160954
+  },
+  {
+    "name": "CATKSN020000961.1",
+    "length": 160770
+  },
+  {
+    "name": "CATKSN020000962.1",
+    "length": 160632
+  },
+  {
+    "name": "CATKSN020000963.1",
+    "length": 159036
+  },
+  {
+    "name": "CATKSN020000964.1",
+    "length": 158525
+  },
+  {
+    "name": "CATKSN020000965.1",
+    "length": 158475
+  },
+  {
+    "name": "CATKSN020000966.1",
+    "length": 158287
+  },
+  {
+    "name": "CATKSN020000967.1",
+    "length": 157908
+  },
+  {
+    "name": "CATKSN020000968.1",
+    "length": 157121
+  },
+  {
+    "name": "CATKSN020000969.1",
+    "length": 157059
+  },
+  {
+    "name": "CATKSN020000970.1",
+    "length": 156732
+  },
+  {
+    "name": "CATKSN020000971.1",
+    "length": 156473
+  },
+  {
+    "name": "CATKSN020000972.1",
+    "length": 156348
+  },
+  {
+    "name": "CATKSN020000974.1",
+    "length": 156293
+  },
+  {
+    "name": "CATKSN020000975.1",
+    "length": 155984
+  },
+  {
+    "name": "CATKSN020000976.1",
+    "length": 155956
+  },
+  {
+    "name": "CATKSN020000977.1",
+    "length": 155477
+  },
+  {
+    "name": "CATKSN020000978.1",
+    "length": 154142
+  },
+  {
+    "name": "CATKSN020000979.1",
+    "length": 154089
+  },
+  {
+    "name": "CATKSN020000980.1",
+    "length": 153879
+  },
+  {
+    "name": "CATKSN020000981.1",
+    "length": 153525
+  },
+  {
+    "name": "CATKSN020000982.1",
+    "length": 153177
+  },
+  {
+    "name": "CATKSN020000983.1",
+    "length": 153040
+  },
+  {
+    "name": "CATKSN020000984.1",
+    "length": 153000
+  },
+  {
+    "name": "CATKSN020000985.1",
+    "length": 152383
+  },
+  {
+    "name": "CATKSN020000986.1",
+    "length": 152159
+  },
+  {
+    "name": "CATKSN020000987.1",
+    "length": 151814
+  },
+  {
+    "name": "CATKSN020000988.1",
+    "length": 151549
+  },
+  {
+    "name": "CATKSN020000989.1",
+    "length": 151048
+  },
+  {
+    "name": "CATKSN020000990.1",
+    "length": 149000
+  },
+  {
+    "name": "CATKSN020000991.1",
+    "length": 149000
+  },
+  {
+    "name": "CATKSN020000992.1",
+    "length": 148986
+  },
+  {
+    "name": "CATKSN020000993.1",
+    "length": 148709
+  },
+  {
+    "name": "CATKSN020000995.1",
+    "length": 148594
+  },
+  {
+    "name": "CATKSN020000996.1",
+    "length": 148000
+  },
+  {
+    "name": "CATKSN020000997.1",
+    "length": 147040
+  },
+  {
+    "name": "CATKSN020000998.1",
+    "length": 146018
+  },
+  {
+    "name": "CATKSN020000999.1",
+    "length": 145518
+  },
+  {
+    "name": "CATKSN020001000.1",
+    "length": 144439
+  },
+  {
+    "name": "CATKSN020001001.1",
+    "length": 144000
+  },
+  {
+    "name": "CATKSN020001002.1",
+    "length": 143167
+  },
+  {
+    "name": "CATKSN020001003.1",
+    "length": 143000
+  },
+  {
+    "name": "CATKSN020001004.1",
+    "length": 143000
+  },
+  {
+    "name": "CATKSN020001006.1",
+    "length": 142959
+  },
+  {
+    "name": "CATKSN020001007.1",
+    "length": 142702
+  },
+  {
+    "name": "CATKSN020001008.1",
+    "length": 142418
+  },
+  {
+    "name": "CATKSN020001009.1",
+    "length": 142000
+  },
+  {
+    "name": "CATKSN020001010.1",
+    "length": 142000
+  },
+  {
+    "name": "CATKSN020001011.1",
+    "length": 141817
+  },
+  {
+    "name": "CATKSN020001012.1",
+    "length": 141302
+  },
+  {
+    "name": "CATKSN020001013.1",
+    "length": 141000
+  },
+  {
+    "name": "CATKSN020001014.1",
+    "length": 141000
+  },
+  {
+    "name": "CATKSN020001015.1",
+    "length": 140250
+  },
+  {
+    "name": "CATKSN020001016.1",
+    "length": 140000
+  },
+  {
+    "name": "CATKSN020001017.1",
+    "length": 139853
+  },
+  {
+    "name": "CATKSN020001018.1",
+    "length": 139833
+  },
+  {
+    "name": "CATKSN020001019.1",
+    "length": 139414
+  },
+  {
+    "name": "CATKSN020001020.1",
+    "length": 139187
+  },
+  {
+    "name": "CATKSN020001021.1",
+    "length": 138404
+  },
+  {
+    "name": "CATKSN020001022.1",
+    "length": 138212
+  },
+  {
+    "name": "CATKSN020001023.1",
+    "length": 138000
+  },
+  {
+    "name": "CATKSN020001024.1",
+    "length": 137473
+  },
+  {
+    "name": "CATKSN020001025.1",
+    "length": 136206
+  },
+  {
+    "name": "CATKSN020001027.1",
+    "length": 135474
+  },
+  {
+    "name": "CATKSN020001028.1",
+    "length": 135405
+  },
+  {
+    "name": "CATKSN020001029.1",
+    "length": 135000
+  },
+  {
+    "name": "CATKSN020001030.1",
+    "length": 134493
+  },
+  {
+    "name": "CATKSN020001031.1",
+    "length": 134000
+  },
+  {
+    "name": "CATKSN020001032.1",
+    "length": 133794
+  },
+  {
+    "name": "CATKSN020001033.1",
+    "length": 133534
+  },
+  {
+    "name": "CATKSN020001034.1",
+    "length": 132489
+  },
+  {
+    "name": "CATKSN020001035.1",
+    "length": 131731
+  },
+  {
+    "name": "CATKSN020001036.1",
+    "length": 131677
+  },
+  {
+    "name": "CATKSN020001037.1",
+    "length": 131660
+  },
+  {
+    "name": "CATKSN020001038.1",
+    "length": 130965
+  },
+  {
+    "name": "CATKSN020001039.1",
+    "length": 129844
+  },
+  {
+    "name": "CATKSN020001040.1",
+    "length": 129804
+  },
+  {
+    "name": "CATKSN020001041.1",
+    "length": 129000
+  },
+  {
+    "name": "CATKSN020001042.1",
+    "length": 128923
+  },
+  {
+    "name": "CATKSN020001043.1",
+    "length": 128913
+  },
+  {
+    "name": "CATKSN020001044.1",
+    "length": 128571
+  },
+  {
+    "name": "CATKSN020001045.1",
+    "length": 127454
+  },
+  {
+    "name": "CATKSN020001046.1",
+    "length": 127403
+  },
+  {
+    "name": "CATKSN020001047.1",
+    "length": 127332
+  },
+  {
+    "name": "CATKSN020001048.1",
+    "length": 126397
+  },
+  {
+    "name": "CATKSN020001049.1",
+    "length": 126079
+  },
+  {
+    "name": "CATKSN020001050.1",
+    "length": 126000
+  },
+  {
+    "name": "CATKSN020001051.1",
+    "length": 125801
+  },
+  {
+    "name": "CATKSN020001052.1",
+    "length": 125664
+  },
+  {
+    "name": "CATKSN020001053.1",
+    "length": 125429
+  },
+  {
+    "name": "CATKSN020001054.1",
+    "length": 125276
+  },
+  {
+    "name": "CATKSN020001055.1",
+    "length": 124000
+  },
+  {
+    "name": "CATKSN020001056.1",
+    "length": 124000
+  },
+  {
+    "name": "CATKSN020001057.1",
+    "length": 124000
+  },
+  {
+    "name": "CATKSN020001058.1",
+    "length": 123462
+  },
+  {
+    "name": "CATKSN020001059.1",
+    "length": 123073
+  },
+  {
+    "name": "CATKSN020001060.1",
+    "length": 122927
+  },
+  {
+    "name": "CATKSN020001061.1",
+    "length": 122777
+  },
+  {
+    "name": "CATKSN020001062.1",
+    "length": 122417
+  },
+  {
+    "name": "CATKSN020001063.1",
+    "length": 122213
+  },
+  {
+    "name": "CATKSN020001064.1",
+    "length": 122168
+  },
+  {
+    "name": "CATKSN020001065.1",
+    "length": 122092
+  },
+  {
+    "name": "CATKSN020001066.1",
+    "length": 121653
+  },
+  {
+    "name": "CATKSN020001067.1",
+    "length": 121204
+  },
+  {
+    "name": "CATKSN020001068.1",
+    "length": 121000
+  },
+  {
+    "name": "CATKSN020001069.1",
+    "length": 120835
+  },
+  {
+    "name": "CATKSN020001070.1",
+    "length": 120000
+  },
+  {
+    "name": "CATKSN020001071.1",
+    "length": 119920
+  },
+  {
+    "name": "CATKSN020001072.1",
+    "length": 119886
+  },
+  {
+    "name": "CATKSN020001073.1",
+    "length": 119852
+  },
+  {
+    "name": "CATKSN020001074.1",
+    "length": 119261
+  },
+  {
+    "name": "CATKSN020001075.1",
+    "length": 119018
+  },
+  {
+    "name": "CATKSN020001076.1",
+    "length": 118599
+  },
+  {
+    "name": "CATKSN020001077.1",
+    "length": 118274
+  },
+  {
+    "name": "CATKSN020001078.1",
+    "length": 118000
+  },
+  {
+    "name": "CATKSN020001079.1",
+    "length": 117458
+  },
+  {
+    "name": "CATKSN020001080.1",
+    "length": 117000
+  },
+  {
+    "name": "CATKSN020001081.1",
+    "length": 117000
+  },
+  {
+    "name": "CATKSN020001082.1",
+    "length": 116958
+  },
+  {
+    "name": "CATKSN020001083.1",
+    "length": 116905
+  },
+  {
+    "name": "CATKSN020001084.1",
+    "length": 116696
+  },
+  {
+    "name": "CATKSN020001085.1",
+    "length": 116349
+  },
+  {
+    "name": "CATKSN020001087.1",
+    "length": 116104
+  },
+  {
+    "name": "CATKSN020001088.1",
+    "length": 116000
+  },
+  {
+    "name": "CATKSN020001089.1",
+    "length": 115580
+  },
+  {
+    "name": "CATKSN020001090.1",
+    "length": 115110
+  },
+  {
+    "name": "CATKSN020001091.1",
+    "length": 114990
+  },
+  {
+    "name": "CATKSN020001092.1",
+    "length": 114583
+  },
+  {
+    "name": "CATKSN020001093.1",
+    "length": 114047
+  },
+  {
+    "name": "CATKSN020001094.1",
+    "length": 113887
+  },
+  {
+    "name": "CATKSN020001095.1",
+    "length": 113840
+  },
+  {
+    "name": "CATKSN020001096.1",
+    "length": 113773
+  },
+  {
+    "name": "CATKSN020001097.1",
+    "length": 113477
+  },
+  {
+    "name": "CATKSN020001098.1",
+    "length": 112768
+  },
+  {
+    "name": "CATKSN020001099.1",
+    "length": 112629
+  },
+  {
+    "name": "CATKSN020001100.1",
+    "length": 112357
+  },
+  {
+    "name": "CATKSN020001101.1",
+    "length": 112266
+  },
+  {
+    "name": "CATKSN020001102.1",
+    "length": 111737
+  },
+  {
+    "name": "CATKSN020001103.1",
+    "length": 111508
+  },
+  {
+    "name": "CATKSN020001104.1",
+    "length": 111426
+  },
+  {
+    "name": "CATKSN020001105.1",
+    "length": 110788
+  },
+  {
+    "name": "CATKSN020001106.1",
+    "length": 110686
+  },
+  {
+    "name": "CATKSN020001108.1",
+    "length": 110556
+  },
+  {
+    "name": "CATKSN020001109.1",
+    "length": 110183
+  },
+  {
+    "name": "CATKSN020001110.1",
+    "length": 109000
+  },
+  {
+    "name": "CATKSN020001111.1",
+    "length": 108963
+  },
+  {
+    "name": "CATKSN020001112.1",
+    "length": 108839
+  },
+  {
+    "name": "CATKSN020001113.1",
+    "length": 108725
+  },
+  {
+    "name": "CATKSN020001114.1",
+    "length": 108540
+  },
+  {
+    "name": "CATKSN020001115.1",
+    "length": 108334
+  },
+  {
+    "name": "CATKSN020001116.1",
+    "length": 108135
+  },
+  {
+    "name": "CATKSN020001117.1",
+    "length": 108120
+  },
+  {
+    "name": "CATKSN020001119.1",
+    "length": 108000
+  },
+  {
+    "name": "CATKSN020001120.1",
+    "length": 108000
+  },
+  {
+    "name": "CATKSN020001121.1",
+    "length": 107748
+  },
+  {
+    "name": "CATKSN020001122.1",
+    "length": 107379
+  },
+  {
+    "name": "CATKSN020001123.1",
+    "length": 107041
+  },
+  {
+    "name": "CATKSN020001124.1",
+    "length": 107000
+  },
+  {
+    "name": "CATKSN020001125.1",
+    "length": 107000
+  },
+  {
+    "name": "CATKSN020001126.1",
+    "length": 106964
+  },
+  {
+    "name": "CATKSN020001127.1",
+    "length": 106874
+  },
+  {
+    "name": "CATKSN020001128.1",
+    "length": 106606
+  },
+  {
+    "name": "CATKSN020001129.1",
+    "length": 106401
+  },
+  {
+    "name": "CATKSN020001130.1",
+    "length": 106348
+  },
+  {
+    "name": "CATKSN020001131.1",
+    "length": 105428
+  },
+  {
+    "name": "CATKSN020001132.1",
+    "length": 105326
+  },
+  {
+    "name": "CATKSN020001133.1",
+    "length": 105310
+  },
+  {
+    "name": "CATKSN020001134.1",
+    "length": 105257
+  },
+  {
+    "name": "CATKSN020001135.1",
+    "length": 105032
+  },
+  {
+    "name": "CATKSN020001136.1",
+    "length": 105000
+  },
+  {
+    "name": "CATKSN020001137.1",
+    "length": 104861
+  },
+  {
+    "name": "CATKSN020001138.1",
+    "length": 104858
+  },
+  {
+    "name": "CATKSN020001140.1",
+    "length": 104563
+  },
+  {
+    "name": "CATKSN020001141.1",
+    "length": 103813
+  },
+  {
+    "name": "CATKSN020001142.1",
+    "length": 103478
+  },
+  {
+    "name": "CATKSN020001143.1",
+    "length": 103000
+  },
+  {
+    "name": "CATKSN020001144.1",
+    "length": 102097
+  },
+  {
+    "name": "CATKSN020001145.1",
+    "length": 102000
+  },
+  {
+    "name": "CATKSN020001146.1",
+    "length": 101438
+  },
+  {
+    "name": "CATKSN020001147.1",
+    "length": 101343
+  },
+  {
+    "name": "CATKSN020001148.1",
+    "length": 101259
+  },
+  {
+    "name": "CATKSN020001149.1",
+    "length": 101254
+  },
+  {
+    "name": "CATKSN020001151.1",
+    "length": 100880
+  },
+  {
+    "name": "CATKSN020001152.1",
+    "length": 100749
+  },
+  {
+    "name": "CATKSN020001153.1",
+    "length": 100495
+  },
+  {
+    "name": "CATKSN020001154.1",
+    "length": 100217
+  },
+  {
+    "name": "CATKSN020001155.1",
+    "length": 100000
+  },
+  {
+    "name": "CATKSN020001156.1",
+    "length": 99815
+  },
+  {
+    "name": "CATKSN020001157.1",
+    "length": 99000
+  },
+  {
+    "name": "CATKSN020001158.1",
+    "length": 98796
+  },
+  {
+    "name": "CATKSN020001159.1",
+    "length": 98484
+  },
+  {
+    "name": "CATKSN020001160.1",
+    "length": 98408
+  },
+  {
+    "name": "CATKSN020001162.1",
+    "length": 97971
+  },
+  {
+    "name": "CATKSN020001163.1",
+    "length": 97568
+  },
+  {
+    "name": "CATKSN020001164.1",
+    "length": 96820
+  },
+  {
+    "name": "CATKSN020001165.1",
+    "length": 96320
+  },
+  {
+    "name": "CATKSN020001166.1",
+    "length": 96308
+  },
+  {
+    "name": "CATKSN020001167.1",
+    "length": 96244
+  },
+  {
+    "name": "CATKSN020001168.1",
+    "length": 96000
+  },
+  {
+    "name": "CATKSN020001169.1",
+    "length": 96000
+  },
+  {
+    "name": "CATKSN020001170.1",
+    "length": 95662
+  },
+  {
+    "name": "CATKSN020001171.1",
+    "length": 95586
+  },
+  {
+    "name": "CATKSN020001172.1",
+    "length": 95478
+  },
+  {
+    "name": "CATKSN020001173.1",
+    "length": 95031
+  },
+  {
+    "name": "CATKSN020001174.1",
+    "length": 94233
+  },
+  {
+    "name": "CATKSN020001175.1",
+    "length": 94015
+  },
+  {
+    "name": "CATKSN020001176.1",
+    "length": 94000
+  },
+  {
+    "name": "CATKSN020001177.1",
+    "length": 94000
+  },
+  {
+    "name": "CATKSN020001178.1",
+    "length": 93854
+  },
+  {
+    "name": "CATKSN020001179.1",
+    "length": 93781
+  },
+  {
+    "name": "CATKSN020001180.1",
+    "length": 93720
+  },
+  {
+    "name": "CATKSN020001181.1",
+    "length": 93608
+  },
+  {
+    "name": "CATKSN020001182.1",
+    "length": 93599
+  },
+  {
+    "name": "CATKSN020001183.1",
+    "length": 92000
+  },
+  {
+    "name": "CATKSN020001184.1",
+    "length": 91709
+  },
+  {
+    "name": "CATKSN020001185.1",
+    "length": 90852
+  },
+  {
+    "name": "CATKSN020001186.1",
+    "length": 90579
+  },
+  {
+    "name": "CATKSN020001187.1",
+    "length": 89800
+  },
+  {
+    "name": "CATKSN020001188.1",
+    "length": 89598
+  },
+  {
+    "name": "CATKSN020001189.1",
+    "length": 89000
+  },
+  {
+    "name": "CATKSN020001190.1",
+    "length": 89000
+  },
+  {
+    "name": "CATKSN020001191.1",
+    "length": 89000
+  },
+  {
+    "name": "CATKSN020001192.1",
+    "length": 88828
+  },
+  {
+    "name": "CATKSN020001193.1",
+    "length": 88217
+  },
+  {
+    "name": "CATKSN020001194.1",
+    "length": 88000
+  },
+  {
+    "name": "CATKSN020001195.1",
+    "length": 88000
+  },
+  {
+    "name": "CATKSN020001196.1",
+    "length": 87238
+  },
+  {
+    "name": "CATKSN020001197.1",
+    "length": 87170
+  },
+  {
+    "name": "CATKSN020001198.1",
+    "length": 87003
+  },
+  {
+    "name": "CATKSN020001199.1",
+    "length": 86288
+  },
+  {
+    "name": "CATKSN020001200.1",
+    "length": 86219
+  },
+  {
+    "name": "CATKSN020001201.1",
+    "length": 86098
+  },
+  {
+    "name": "CATKSN020001203.1",
+    "length": 85828
+  },
+  {
+    "name": "CATKSN020001204.1",
+    "length": 85177
+  },
+  {
+    "name": "CATKSN020001205.1",
+    "length": 85000
+  },
+  {
+    "name": "CATKSN020001206.1",
+    "length": 83694
+  },
+  {
+    "name": "CATKSN020001207.1",
+    "length": 83555
+  },
+  {
+    "name": "CATKSN020001208.1",
+    "length": 83443
+  },
+  {
+    "name": "CATKSN020001209.1",
+    "length": 83361
+  },
+  {
+    "name": "CATKSN020001210.1",
+    "length": 83172
+  },
+  {
+    "name": "CATKSN020001211.1",
+    "length": 82097
+  },
+  {
+    "name": "CATKSN020001212.1",
+    "length": 82000
+  },
+  {
+    "name": "CATKSN020001214.1",
+    "length": 81768
+  },
+  {
+    "name": "CATKSN020001215.1",
+    "length": 81756
+  },
+  {
+    "name": "CATKSN020001216.1",
+    "length": 81705
+  },
+  {
+    "name": "CATKSN020001217.1",
+    "length": 81000
+  },
+  {
+    "name": "CATKSN020001218.1",
+    "length": 81000
+  },
+  {
+    "name": "CATKSN020001219.1",
+    "length": 81000
+  },
+  {
+    "name": "CATKSN020001220.1",
+    "length": 80977
+  },
+  {
+    "name": "CATKSN020001221.1",
+    "length": 80929
+  },
+  {
+    "name": "CATKSN020001222.1",
+    "length": 80922
+  },
+  {
+    "name": "CATKSN020001223.1",
+    "length": 80853
+  },
+  {
+    "name": "CATKSN020001225.1",
+    "length": 80765
+  },
+  {
+    "name": "CATKSN020001226.1",
+    "length": 80453
+  },
+  {
+    "name": "CATKSN020001227.1",
+    "length": 80267
+  },
+  {
+    "name": "CATKSN020001228.1",
+    "length": 80150
+  },
+  {
+    "name": "CATKSN020001229.1",
+    "length": 80000
+  },
+  {
+    "name": "CATKSN020001230.1",
+    "length": 79892
+  },
+  {
+    "name": "CATKSN020001231.1",
+    "length": 79745
+  },
+  {
+    "name": "CATKSN020001232.1",
+    "length": 79598
+  },
+  {
+    "name": "CATKSN020001233.1",
+    "length": 79169
+  },
+  {
+    "name": "CATKSN020001234.1",
+    "length": 79019
+  },
+  {
+    "name": "CATKSN020001235.1",
+    "length": 79000
+  },
+  {
+    "name": "CATKSN020001236.1",
+    "length": 78750
+  },
+  {
+    "name": "CATKSN020001237.1",
+    "length": 78195
+  },
+  {
+    "name": "CATKSN020001238.1",
+    "length": 78096
+  },
+  {
+    "name": "CATKSN020001239.1",
+    "length": 78000
+  },
+  {
+    "name": "CATKSN020001240.1",
+    "length": 78000
+  },
+  {
+    "name": "CATKSN020001241.1",
+    "length": 77887
+  },
+  {
+    "name": "CATKSN020001242.1",
+    "length": 77744
+  },
+  {
+    "name": "CATKSN020001243.1",
+    "length": 77166
+  },
+  {
+    "name": "CATKSN020001244.1",
+    "length": 77000
+  },
+  {
+    "name": "CATKSN020001245.1",
+    "length": 77000
+  },
+  {
+    "name": "CATKSN020001246.1",
+    "length": 76984
+  },
+  {
+    "name": "CATKSN020001247.1",
+    "length": 76837
+  },
+  {
+    "name": "CATKSN020001248.1",
+    "length": 76774
+  },
+  {
+    "name": "CATKSN020001249.1",
+    "length": 76582
+  },
+  {
+    "name": "CATKSN020001250.1",
+    "length": 76343
+  },
+  {
+    "name": "CATKSN020001251.1",
+    "length": 76266
+  },
+  {
+    "name": "CATKSN020001252.1",
+    "length": 76230
+  },
+  {
+    "name": "CATKSN020001253.1",
+    "length": 76149
+  },
+  {
+    "name": "CATKSN020001254.1",
+    "length": 76000
+  },
+  {
+    "name": "CATKSN020001255.1",
+    "length": 76000
+  },
+  {
+    "name": "CATKSN020001256.1",
+    "length": 76000
+  },
+  {
+    "name": "CATKSN020001257.1",
+    "length": 75999
+  },
+  {
+    "name": "CATKSN020001258.1",
+    "length": 75971
+  },
+  {
+    "name": "CATKSN020001259.1",
+    "length": 75705
+  },
+  {
+    "name": "CATKSN020001260.1",
+    "length": 75023
+  },
+  {
+    "name": "CATKSN020001261.1",
+    "length": 74982
+  },
+  {
+    "name": "CATKSN020001262.1",
+    "length": 74913
+  },
+  {
+    "name": "CATKSN020001263.1",
+    "length": 73000
+  },
+  {
+    "name": "CATKSN020001264.1",
+    "length": 73000
+  },
+  {
+    "name": "CATKSN020001266.1",
+    "length": 72211
+  },
+  {
+    "name": "CATKSN020001267.1",
+    "length": 72000
+  },
+  {
+    "name": "CATKSN020001268.1",
+    "length": 71225
+  },
+  {
+    "name": "CATKSN020001269.1",
+    "length": 71078
+  },
+  {
+    "name": "CATKSN020001270.1",
+    "length": 71000
+  },
+  {
+    "name": "CATKSN020001271.1",
+    "length": 71000
+  },
+  {
+    "name": "CATKSN020001272.1",
+    "length": 70928
+  },
+  {
+    "name": "CATKSN020001273.1",
+    "length": 70504
+  },
+  {
+    "name": "CATKSN020001274.1",
+    "length": 70259
+  },
+  {
+    "name": "CATKSN020001275.1",
+    "length": 70183
+  },
+  {
+    "name": "CATKSN020001277.1",
+    "length": 70000
+  },
+  {
+    "name": "CATKSN020001278.1",
+    "length": 70000
+  },
+  {
+    "name": "CATKSN020001279.1",
+    "length": 69604
+  },
+  {
+    "name": "CATKSN020001280.1",
+    "length": 69439
+  },
+  {
+    "name": "CATKSN020001281.1",
+    "length": 69391
+  },
+  {
+    "name": "CATKSN020001282.1",
+    "length": 69208
+  },
+  {
+    "name": "CATKSN020001283.1",
+    "length": 69201
+  },
+  {
+    "name": "CATKSN020001284.1",
+    "length": 69187
+  },
+  {
+    "name": "CATKSN020001285.1",
+    "length": 68949
+  },
+  {
+    "name": "CATKSN020001286.1",
+    "length": 68720
+  },
+  {
+    "name": "CATKSN020001288.1",
+    "length": 68528
+  },
+  {
+    "name": "CATKSN020001289.1",
+    "length": 68527
+  },
+  {
+    "name": "CATKSN020001290.1",
+    "length": 68502
+  },
+  {
+    "name": "CATKSN020001291.1",
+    "length": 68189
+  },
+  {
+    "name": "CATKSN020001292.1",
+    "length": 68110
+  },
+  {
+    "name": "CATKSN020001293.1",
+    "length": 68092
+  },
+  {
+    "name": "CATKSN020001294.1",
+    "length": 68074
+  },
+  {
+    "name": "CATKSN020001295.1",
+    "length": 68046
+  },
+  {
+    "name": "CATKSN020001296.1",
+    "length": 67964
+  },
+  {
+    "name": "CATKSN020001297.1",
+    "length": 67946
+  },
+  {
+    "name": "CATKSN020001298.1",
+    "length": 67860
+  },
+  {
+    "name": "CATKSN020001299.1",
+    "length": 67236
+  },
+  {
+    "name": "CATKSN020001300.1",
+    "length": 67121
+  },
+  {
+    "name": "CATKSN020001301.1",
+    "length": 67000
+  },
+  {
+    "name": "CATKSN020001302.1",
+    "length": 66989
+  },
+  {
+    "name": "CATKSN020001303.1",
+    "length": 66515
+  },
+  {
+    "name": "CATKSN020001304.1",
+    "length": 66375
+  },
+  {
+    "name": "CATKSN020001305.1",
+    "length": 66179
+  },
+  {
+    "name": "CATKSN020001306.1",
+    "length": 66000
+  },
+  {
+    "name": "CATKSN020001307.1",
+    "length": 66000
+  },
+  {
+    "name": "CATKSN020001309.1",
+    "length": 66000
+  },
+  {
+    "name": "CATKSN020001310.1",
+    "length": 65619
+  },
+  {
+    "name": "CATKSN020001311.1",
+    "length": 65541
+  },
+  {
+    "name": "CATKSN020001312.1",
+    "length": 65520
+  },
+  {
+    "name": "CATKSN020001313.1",
+    "length": 65444
+  },
+  {
+    "name": "CATKSN020001314.1",
+    "length": 65326
+  },
+  {
+    "name": "CATKSN020001315.1",
+    "length": 65312
+  },
+  {
+    "name": "CATKSN020001316.1",
+    "length": 65277
+  },
+  {
+    "name": "CATKSN020001317.1",
+    "length": 65041
+  },
+  {
+    "name": "CATKSN020001318.1",
+    "length": 64737
+  },
+  {
+    "name": "CATKSN020001320.1",
+    "length": 64620
+  },
+  {
+    "name": "CATKSN020001321.1",
+    "length": 64385
+  },
+  {
+    "name": "CATKSN020001322.1",
+    "length": 64350
+  },
+  {
+    "name": "CATKSN020001323.1",
+    "length": 64296
+  },
+  {
+    "name": "CATKSN020001324.1",
+    "length": 64118
+  },
+  {
+    "name": "CATKSN020001325.1",
+    "length": 64064
+  },
+  {
+    "name": "CATKSN020001326.1",
+    "length": 63696
+  },
+  {
+    "name": "CATKSN020001327.1",
+    "length": 63600
+  },
+  {
+    "name": "CATKSN020001328.1",
+    "length": 63575
+  },
+  {
+    "name": "CATKSN020001329.1",
+    "length": 63285
+  },
+  {
+    "name": "CATKSN020001330.1",
+    "length": 63255
+  },
+  {
+    "name": "CATKSN020001331.1",
+    "length": 63218
+  },
+  {
+    "name": "CATKSN020001332.1",
+    "length": 63129
+  },
+  {
+    "name": "CATKSN020001333.1",
+    "length": 63129
+  },
+  {
+    "name": "CATKSN020001334.1",
+    "length": 63000
+  },
+  {
+    "name": "CATKSN020001335.1",
+    "length": 63000
+  },
+  {
+    "name": "CATKSN020001336.1",
+    "length": 62790
+  },
+  {
+    "name": "CATKSN020001337.1",
+    "length": 62000
+  },
+  {
+    "name": "CATKSN020001338.1",
+    "length": 61759
+  },
+  {
+    "name": "CATKSN020001339.1",
+    "length": 61613
+  },
+  {
+    "name": "CATKSN020001340.1",
+    "length": 61518
+  },
+  {
+    "name": "CATKSN020001341.1",
+    "length": 61194
+  },
+  {
+    "name": "CATKSN020001342.1",
+    "length": 61048
+  },
+  {
+    "name": "CATKSN020001343.1",
+    "length": 60997
+  },
+  {
+    "name": "CATKSN020001344.1",
+    "length": 60972
+  },
+  {
+    "name": "CATKSN020001345.1",
+    "length": 60905
+  },
+  {
+    "name": "CATKSN020001346.1",
+    "length": 60744
+  },
+  {
+    "name": "CATKSN020001347.1",
+    "length": 60551
+  },
+  {
+    "name": "CATKSN020001348.1",
+    "length": 60201
+  },
+  {
+    "name": "CATKSN020001349.1",
+    "length": 60129
+  },
+  {
+    "name": "CATKSN020001350.1",
+    "length": 60065
+  },
+  {
+    "name": "CATKSN020001351.1",
+    "length": 60000
+  },
+  {
+    "name": "CATKSN020001352.1",
+    "length": 60000
+  },
+  {
+    "name": "CATKSN020001353.1",
+    "length": 60000
+  },
+  {
+    "name": "CATKSN020001354.1",
+    "length": 60000
+  },
+  {
+    "name": "CATKSN020001355.1",
+    "length": 60000
+  },
+  {
+    "name": "CATKSN020001356.1",
+    "length": 59782
+  },
+  {
+    "name": "CATKSN020001357.1",
+    "length": 59598
+  },
+  {
+    "name": "CATKSN020001358.1",
+    "length": 59138
+  },
+  {
+    "name": "CATKSN020001359.1",
+    "length": 58947
+  },
+  {
+    "name": "CATKSN020000001.1",
+    "length": 58851
+  },
+  {
+    "name": "CATKSN020000002.1",
+    "length": 58821
+  },
+  {
+    "name": "CATKSN020000003.1",
+    "length": 58681
+  },
+  {
+    "name": "CATKSN020000004.1",
+    "length": 58646
+  },
+  {
+    "name": "CATKSN020000005.1",
+    "length": 58047
+  },
+  {
+    "name": "CATKSN020000006.1",
+    "length": 57932
+  },
+  {
+    "name": "CATKSN020000007.1",
+    "length": 57826
+  },
+  {
+    "name": "CATKSN020000008.1",
+    "length": 57754
+  },
+  {
+    "name": "CATKSN020000009.1",
+    "length": 57589
+  },
+  {
+    "name": "CATKSN020000010.1",
+    "length": 57550
+  },
+  {
+    "name": "CATKSN020000012.1",
+    "length": 57378
+  },
+  {
+    "name": "CATKSN020000013.1",
+    "length": 57318
+  },
+  {
+    "name": "CATKSN020000014.1",
+    "length": 57044
+  },
+  {
+    "name": "CATKSN020000015.1",
+    "length": 57000
+  },
+  {
+    "name": "CATKSN020000016.1",
+    "length": 57000
+  },
+  {
+    "name": "CATKSN020000017.1",
+    "length": 56934
+  },
+  {
+    "name": "CATKSN020000018.1",
+    "length": 56773
+  },
+  {
+    "name": "CATKSN020000019.1",
+    "length": 56727
+  },
+  {
+    "name": "CATKSN020000020.1",
+    "length": 56385
+  },
+  {
+    "name": "CATKSN020000021.1",
+    "length": 56232
+  },
+  {
+    "name": "CATKSN020000023.1",
+    "length": 56049
+  },
+  {
+    "name": "CATKSN020000024.1",
+    "length": 56005
+  },
+  {
+    "name": "CATKSN020000025.1",
+    "length": 55759
+  },
+  {
+    "name": "CATKSN020000026.1",
+    "length": 55742
+  },
+  {
+    "name": "CATKSN020000027.1",
+    "length": 55711
+  },
+  {
+    "name": "CATKSN020000028.1",
+    "length": 55670
+  },
+  {
+    "name": "CATKSN020000029.1",
+    "length": 55516
+  },
+  {
+    "name": "CATKSN020000030.1",
+    "length": 55506
+  },
+  {
+    "name": "CATKSN020000031.1",
+    "length": 55492
+  },
+  {
+    "name": "CATKSN020000032.1",
+    "length": 55035
+  },
+  {
+    "name": "CATKSN020000033.1",
+    "length": 55000
+  },
+  {
+    "name": "CATKSN020000034.1",
+    "length": 55000
+  },
+  {
+    "name": "CATKSN020000035.1",
+    "length": 54648
+  },
+  {
+    "name": "CATKSN020000036.1",
+    "length": 54387
+  },
+  {
+    "name": "CATKSN020000037.1",
+    "length": 54137
+  },
+  {
+    "name": "CATKSN020000038.1",
+    "length": 54104
+  },
+  {
+    "name": "CATKSN020000039.1",
+    "length": 54094
+  },
+  {
+    "name": "CATKSN020000040.1",
+    "length": 54000
+  },
+  {
+    "name": "CATKSN020000041.1",
+    "length": 54000
+  },
+  {
+    "name": "CATKSN020000042.1",
+    "length": 54000
+  },
+  {
+    "name": "CATKSN020000043.1",
+    "length": 53490
+  },
+  {
+    "name": "CATKSN020000044.1",
+    "length": 53290
+  },
+  {
+    "name": "CATKSN020000045.1",
+    "length": 53273
+  },
+  {
+    "name": "CATKSN020000046.1",
+    "length": 53000
+  },
+  {
+    "name": "CATKSN020000047.1",
+    "length": 53000
+  },
+  {
+    "name": "CATKSN020000048.1",
+    "length": 52867
+  },
+  {
+    "name": "CATKSN020000049.1",
+    "length": 52689
+  },
+  {
+    "name": "CATKSN020000050.1",
+    "length": 52631
+  },
+  {
+    "name": "CATKSN020000051.1",
+    "length": 52352
+  },
+  {
+    "name": "CATKSN020000052.1",
+    "length": 52289
+  },
+  {
+    "name": "CATKSN020000053.1",
+    "length": 52000
+  },
+  {
+    "name": "CATKSN020000054.1",
+    "length": 52000
+  },
+  {
+    "name": "CATKSN020000055.1",
+    "length": 52000
+  },
+  {
+    "name": "CATKSN020000056.1",
+    "length": 52000
+  },
+  {
+    "name": "CATKSN020000057.1",
+    "length": 52000
+  },
+  {
+    "name": "CATKSN020000058.1",
+    "length": 52000
+  },
+  {
+    "name": "CATKSN020000059.1",
+    "length": 52000
+  },
+  {
+    "name": "CATKSN020000060.1",
+    "length": 52000
+  },
+  {
+    "name": "CATKSN020000061.1",
+    "length": 52000
+  },
+  {
+    "name": "CATKSN020000062.1",
+    "length": 51934
+  },
+  {
+    "name": "CATKSN020000063.1",
+    "length": 51881
+  },
+  {
+    "name": "CATKSN020000064.1",
+    "length": 51718
+  },
+  {
+    "name": "CATKSN020000065.1",
+    "length": 51703
+  },
+  {
+    "name": "CATKSN020000066.1",
+    "length": 51583
+  },
+  {
+    "name": "CATKSN020000067.1",
+    "length": 51557
+  },
+  {
+    "name": "CATKSN020000068.1",
+    "length": 51453
+  },
+  {
+    "name": "CATKSN020000069.1",
+    "length": 51386
+  },
+  {
+    "name": "CATKSN020000070.1",
+    "length": 51105
+  },
+  {
+    "name": "CATKSN020000071.1",
+    "length": 51072
+  },
+  {
+    "name": "CATKSN020000072.1",
+    "length": 51000
+  },
+  {
+    "name": "CATKSN020000074.1",
+    "length": 50535
+  },
+  {
+    "name": "CATKSN020000075.1",
+    "length": 50366
+  },
+  {
+    "name": "CATKSN020000076.1",
+    "length": 50110
+  },
+  {
+    "name": "CATKSN020000077.1",
+    "length": 49700
+  },
+  {
+    "name": "CATKSN020000078.1",
+    "length": 49601
+  },
+  {
+    "name": "CATKSN020000079.1",
+    "length": 49564
+  },
+  {
+    "name": "CATKSN020000080.1",
+    "length": 49527
+  },
+  {
+    "name": "CATKSN020000081.1",
+    "length": 49522
+  },
+  {
+    "name": "CATKSN020000082.1",
+    "length": 49177
+  },
+  {
+    "name": "CATKSN020000083.1",
+    "length": 49000
+  },
+  {
+    "name": "CATKSN020000085.1",
+    "length": 48826
+  },
+  {
+    "name": "CATKSN020000086.1",
+    "length": 48818
+  },
+  {
+    "name": "CATKSN020000087.1",
+    "length": 48689
+  },
+  {
+    "name": "CATKSN020000088.1",
+    "length": 48380
+  },
+  {
+    "name": "CATKSN020000089.1",
+    "length": 48159
+  },
+  {
+    "name": "CATKSN020000090.1",
+    "length": 47886
+  },
+  {
+    "name": "CATKSN020000091.1",
+    "length": 47748
+  },
+  {
+    "name": "CATKSN020000092.1",
+    "length": 47258
+  },
+  {
+    "name": "CATKSN020000093.1",
+    "length": 47190
+  },
+  {
+    "name": "CATKSN020000094.1",
+    "length": 46161
+  },
+  {
+    "name": "CATKSN020000096.1",
+    "length": 45985
+  },
+  {
+    "name": "CATKSN020000097.1",
+    "length": 45967
+  },
+  {
+    "name": "CATKSN020000098.1",
+    "length": 45666
+  },
+  {
+    "name": "CATKSN020000099.1",
+    "length": 45658
+  },
+  {
+    "name": "CATKSN020000100.1",
+    "length": 45459
+  },
+  {
+    "name": "CATKSN020000101.1",
+    "length": 45108
+  },
+  {
+    "name": "CATKSN020000102.1",
+    "length": 45035
+  },
+  {
+    "name": "CATKSN020000103.1",
+    "length": 44991
+  },
+  {
+    "name": "CATKSN020000104.1",
+    "length": 44978
+  },
+  {
+    "name": "CATKSN020000105.1",
+    "length": 44615
+  },
+  {
+    "name": "CATKSN020000107.1",
+    "length": 44600
+  },
+  {
+    "name": "CATKSN020000108.1",
+    "length": 44368
+  },
+  {
+    "name": "CATKSN020000109.1",
+    "length": 44202
+  },
+  {
+    "name": "CATKSN020000110.1",
+    "length": 43859
+  },
+  {
+    "name": "CATKSN020000111.1",
+    "length": 43778
+  },
+  {
+    "name": "CATKSN020000112.1",
+    "length": 43777
+  },
+  {
+    "name": "CATKSN020000113.1",
+    "length": 43576
+  },
+  {
+    "name": "CATKSN020000114.1",
+    "length": 43558
+  },
+  {
+    "name": "CATKSN020000115.1",
+    "length": 43432
+  },
+  {
+    "name": "CATKSN020000117.1",
+    "length": 43043
+  },
+  {
+    "name": "CATKSN020000118.1",
+    "length": 43000
+  },
+  {
+    "name": "CATKSN020000119.1",
+    "length": 42968
+  },
+  {
+    "name": "CATKSN020000120.1",
+    "length": 42951
+  },
+  {
+    "name": "CATKSN020000121.1",
+    "length": 42882
+  },
+  {
+    "name": "CATKSN020000122.1",
+    "length": 42803
+  },
+  {
+    "name": "CATKSN020000123.1",
+    "length": 42631
+  },
+  {
+    "name": "CATKSN020000124.1",
+    "length": 42593
+  },
+  {
+    "name": "CATKSN020000125.1",
+    "length": 42534
+  },
+  {
+    "name": "CATKSN020000126.1",
+    "length": 42352
+  },
+  {
+    "name": "CATKSN020000127.1",
+    "length": 42264
+  },
+  {
+    "name": "CATKSN020000128.1",
+    "length": 42262
+  },
+  {
+    "name": "CATKSN020000129.1",
+    "length": 42199
+  },
+  {
+    "name": "CATKSN020000130.1",
+    "length": 42176
+  },
+  {
+    "name": "CATKSN020000131.1",
+    "length": 42166
+  },
+  {
+    "name": "CATKSN020000132.1",
+    "length": 42074
+  },
+  {
+    "name": "CATKSN020000133.1",
+    "length": 41828
+  },
+  {
+    "name": "CATKSN020000134.1",
+    "length": 41811
+  },
+  {
+    "name": "CATKSN020000135.1",
+    "length": 41798
+  },
+  {
+    "name": "CATKSN020000136.1",
+    "length": 41727
+  },
+  {
+    "name": "CATKSN020000138.1",
+    "length": 41639
+  },
+  {
+    "name": "CATKSN020000139.1",
+    "length": 41486
+  },
+  {
+    "name": "CATKSN020000140.1",
+    "length": 41396
+  },
+  {
+    "name": "CATKSN020000141.1",
+    "length": 41375
+  },
+  {
+    "name": "CATKSN020000142.1",
+    "length": 41215
+  },
+  {
+    "name": "CATKSN020000143.1",
+    "length": 41111
+  },
+  {
+    "name": "CATKSN020000144.1",
+    "length": 41012
+  },
+  {
+    "name": "CATKSN020000145.1",
+    "length": 40960
+  },
+  {
+    "name": "CATKSN020000146.1",
+    "length": 40960
+  },
+  {
+    "name": "CATKSN020000147.1",
+    "length": 40945
+  },
+  {
+    "name": "CATKSN020000148.1",
+    "length": 40677
+  },
+  {
+    "name": "CATKSN020000149.1",
+    "length": 40578
+  },
+  {
+    "name": "CATKSN020000150.1",
+    "length": 40457
+  },
+  {
+    "name": "CATKSN020000151.1",
+    "length": 40405
+  },
+  {
+    "name": "CATKSN020000152.1",
+    "length": 40249
+  },
+  {
+    "name": "CATKSN020000153.1",
+    "length": 40199
+  },
+  {
+    "name": "CATKSN020000154.1",
+    "length": 40130
+  },
+  {
+    "name": "CATKSN020000155.1",
+    "length": 40127
+  },
+  {
+    "name": "CATKSN020000156.1",
+    "length": 40000
+  },
+  {
+    "name": "CATKSN020000157.1",
+    "length": 40000
+  },
+  {
+    "name": "CATKSN020000159.1",
+    "length": 39856
+  },
+  {
+    "name": "CATKSN020000160.1",
+    "length": 39849
+  },
+  {
+    "name": "CATKSN020000161.1",
+    "length": 39750
+  },
+  {
+    "name": "CATKSN020000162.1",
+    "length": 39699
+  },
+  {
+    "name": "CATKSN020000163.1",
+    "length": 39666
+  },
+  {
+    "name": "CATKSN020000164.1",
+    "length": 39539
+  },
+  {
+    "name": "CATKSN020000165.1",
+    "length": 39518
+  },
+  {
+    "name": "CATKSN020000166.1",
+    "length": 39344
+  },
+  {
+    "name": "CATKSN020000167.1",
+    "length": 39169
+  },
+  {
+    "name": "CATKSN020000168.1",
+    "length": 39054
+  },
+  {
+    "name": "CATKSN020000170.1",
+    "length": 39000
+  },
+  {
+    "name": "CATKSN020000171.1",
+    "length": 38985
+  },
+  {
+    "name": "CATKSN020000172.1",
+    "length": 38921
+  },
+  {
+    "name": "CATKSN020000173.1",
+    "length": 38907
+  },
+  {
+    "name": "CATKSN020000174.1",
+    "length": 38826
+  },
+  {
+    "name": "CATKSN020000175.1",
+    "length": 38708
+  },
+  {
+    "name": "CATKSN020000176.1",
+    "length": 38622
+  },
+  {
+    "name": "CATKSN020000177.1",
+    "length": 38568
+  },
+  {
+    "name": "CATKSN020000178.1",
+    "length": 38378
+  },
+  {
+    "name": "CATKSN020000179.1",
+    "length": 38179
+  },
+  {
+    "name": "CATKSN020000180.1",
+    "length": 38167
+  },
+  {
+    "name": "CATKSN020000181.1",
+    "length": 38116
+  },
+  {
+    "name": "CATKSN020000182.1",
+    "length": 37965
+  },
+  {
+    "name": "CATKSN020000183.1",
+    "length": 37952
+  },
+  {
+    "name": "CATKSN020000184.1",
+    "length": 37839
+  },
+  {
+    "name": "CATKSN020000185.1",
+    "length": 37658
+  },
+  {
+    "name": "CATKSN020000186.1",
+    "length": 37634
+  },
+  {
+    "name": "CATKSN020000187.1",
+    "length": 37621
+  },
+  {
+    "name": "CATKSN020000188.1",
+    "length": 37549
+  },
+  {
+    "name": "CATKSN020000189.1",
+    "length": 37336
+  },
+  {
+    "name": "CATKSN020000190.1",
+    "length": 37193
+  },
+  {
+    "name": "CATKSN020000191.1",
+    "length": 37179
+  },
+  {
+    "name": "CATKSN020000192.1",
+    "length": 37073
+  },
+  {
+    "name": "CATKSN020000193.1",
+    "length": 37063
+  },
+  {
+    "name": "CATKSN020000194.1",
+    "length": 36935
+  },
+  {
+    "name": "CATKSN020000195.1",
+    "length": 36817
+  },
+  {
+    "name": "CATKSN020000196.1",
+    "length": 36815
+  },
+  {
+    "name": "CATKSN020000197.1",
+    "length": 36810
+  },
+  {
+    "name": "CATKSN020000198.1",
+    "length": 36768
+  },
+  {
+    "name": "CATKSN020000200.1",
+    "length": 36741
+  },
+  {
+    "name": "CATKSN020000201.1",
+    "length": 36669
+  },
+  {
+    "name": "CATKSN020000202.1",
+    "length": 36511
+  },
+  {
+    "name": "CATKSN020000203.1",
+    "length": 36338
+  },
+  {
+    "name": "CATKSN020000204.1",
+    "length": 36332
+  },
+  {
+    "name": "CATKSN020000205.1",
+    "length": 36270
+  },
+  {
+    "name": "CATKSN020000206.1",
+    "length": 36228
+  },
+  {
+    "name": "CATKSN020000207.1",
+    "length": 36122
+  },
+  {
+    "name": "CATKSN020000208.1",
+    "length": 36047
+  },
+  {
+    "name": "CATKSN020000209.1",
+    "length": 36000
+  },
+  {
+    "name": "CATKSN020000211.1",
+    "length": 35883
+  },
+  {
+    "name": "CATKSN020000212.1",
+    "length": 35873
+  },
+  {
+    "name": "CATKSN020000213.1",
+    "length": 35784
+  },
+  {
+    "name": "CATKSN020000214.1",
+    "length": 35783
+  },
+  {
+    "name": "CATKSN020000215.1",
+    "length": 35764
+  },
+  {
+    "name": "CATKSN020000216.1",
+    "length": 35687
+  },
+  {
+    "name": "CATKSN020000217.1",
+    "length": 35589
+  },
+  {
+    "name": "CATKSN020000218.1",
+    "length": 35570
+  },
+  {
+    "name": "CATKSN020000219.1",
+    "length": 35563
+  },
+  {
+    "name": "CATKSN020000220.1",
+    "length": 35540
+  },
+  {
+    "name": "CATKSN020000221.1",
+    "length": 35460
+  },
+  {
+    "name": "CATKSN020000222.1",
+    "length": 35449
+  },
+  {
+    "name": "CATKSN020000223.1",
+    "length": 35403
+  },
+  {
+    "name": "CATKSN020000224.1",
+    "length": 35289
+  },
+  {
+    "name": "CATKSN020000225.1",
+    "length": 35271
+  },
+  {
+    "name": "CATKSN020000226.1",
+    "length": 35017
+  },
+  {
+    "name": "CATKSN020000227.1",
+    "length": 34960
+  },
+  {
+    "name": "CATKSN020000228.1",
+    "length": 34897
+  },
+  {
+    "name": "CATKSN020000229.1",
+    "length": 34888
+  },
+  {
+    "name": "CATKSN020000231.1",
+    "length": 34842
+  },
+  {
+    "name": "CATKSN020000232.1",
+    "length": 34739
+  },
+  {
+    "name": "CATKSN020000233.1",
+    "length": 34619
+  },
+  {
+    "name": "CATKSN020000234.1",
+    "length": 34612
+  },
+  {
+    "name": "CATKSN020000235.1",
+    "length": 34604
+  },
+  {
+    "name": "CATKSN020000236.1",
+    "length": 34377
+  },
+  {
+    "name": "CATKSN020000237.1",
+    "length": 34376
+  },
+  {
+    "name": "CATKSN020000238.1",
+    "length": 34372
+  },
+  {
+    "name": "CATKSN020000239.1",
+    "length": 33963
+  },
+  {
+    "name": "CATKSN020000240.1",
+    "length": 33706
+  },
+  {
+    "name": "CATKSN020000241.1",
+    "length": 33534
+  },
+  {
+    "name": "CATKSN020000242.1",
+    "length": 33529
+  },
+  {
+    "name": "CATKSN020000243.1",
+    "length": 33485
+  },
+  {
+    "name": "CATKSN020000244.1",
+    "length": 33477
+  },
+  {
+    "name": "CATKSN020000245.1",
+    "length": 33416
+  },
+  {
+    "name": "CATKSN020000246.1",
+    "length": 33274
+  },
+  {
+    "name": "CATKSN020000247.1",
+    "length": 33159
+  },
+  {
+    "name": "CATKSN020000248.1",
+    "length": 33010
+  },
+  {
+    "name": "CATKSN020000249.1",
+    "length": 32918
+  },
+  {
+    "name": "CATKSN020000250.1",
+    "length": 32734
+  },
+  {
+    "name": "CATKSN020000251.1",
+    "length": 32734
+  },
+  {
+    "name": "CATKSN020000252.1",
+    "length": 32726
+  },
+  {
+    "name": "CATKSN020000253.1",
+    "length": 32699
+  },
+  {
+    "name": "CATKSN020000254.1",
+    "length": 32626
+  },
+  {
+    "name": "CATKSN020000255.1",
+    "length": 32588
+  },
+  {
+    "name": "CATKSN020000256.1",
+    "length": 32570
+  },
+  {
+    "name": "CATKSN020000257.1",
+    "length": 32510
+  },
+  {
+    "name": "CATKSN020000258.1",
+    "length": 32508
+  },
+  {
+    "name": "CATKSN020000259.1",
+    "length": 32407
+  },
+  {
+    "name": "CATKSN020000260.1",
+    "length": 32373
+  },
+  {
+    "name": "CATKSN020000261.1",
+    "length": 32357
+  },
+  {
+    "name": "CATKSN020000262.1",
+    "length": 32293
+  },
+  {
+    "name": "CATKSN020000263.1",
+    "length": 32293
+  },
+  {
+    "name": "CATKSN020000264.1",
+    "length": 32252
+  },
+  {
+    "name": "CATKSN020000265.1",
+    "length": 32210
+  },
+  {
+    "name": "CATKSN020000266.1",
+    "length": 32153
+  },
+  {
+    "name": "CATKSN020000267.1",
+    "length": 32131
+  },
+  {
+    "name": "CATKSN020000268.1",
+    "length": 32000
+  },
+  {
+    "name": "CATKSN020000269.1",
+    "length": 31867
+  },
+  {
+    "name": "CATKSN020000270.1",
+    "length": 31795
+  },
+  {
+    "name": "CATKSN020000271.1",
+    "length": 31684
+  },
+  {
+    "name": "CATKSN020000272.1",
+    "length": 31554
+  },
+  {
+    "name": "CATKSN020000273.1",
+    "length": 31534
+  },
+  {
+    "name": "CATKSN020000274.1",
+    "length": 31527
+  },
+  {
+    "name": "CATKSN020000275.1",
+    "length": 31489
+  },
+  {
+    "name": "CATKSN020000276.1",
+    "length": 31467
+  },
+  {
+    "name": "CATKSN020000277.1",
+    "length": 31443
+  },
+  {
+    "name": "CATKSN020000278.1",
+    "length": 31352
+  },
+  {
+    "name": "CATKSN020000279.1",
+    "length": 31338
+  },
+  {
+    "name": "CATKSN020000280.1",
+    "length": 31335
+  },
+  {
+    "name": "CATKSN020000281.1",
+    "length": 31306
+  },
+  {
+    "name": "CATKSN020000282.1",
+    "length": 30988
+  },
+  {
+    "name": "CATKSN020000283.1",
+    "length": 30965
+  },
+  {
+    "name": "CATKSN020000284.1",
+    "length": 30805
+  },
+  {
+    "name": "CATKSN020000285.1",
+    "length": 30786
+  },
+  {
+    "name": "CATKSN020000286.1",
+    "length": 30655
+  },
+  {
+    "name": "CATKSN020000287.1",
+    "length": 30497
+  },
+  {
+    "name": "CATKSN020000288.1",
+    "length": 30455
+  },
+  {
+    "name": "CATKSN020000289.1",
+    "length": 30397
+  },
+  {
+    "name": "CATKSN020000290.1",
+    "length": 30291
+  },
+  {
+    "name": "CATKSN020000291.1",
+    "length": 30220
+  },
+  {
+    "name": "CATKSN020000292.1",
+    "length": 30073
+  },
+  {
+    "name": "CATKSN020000293.1",
+    "length": 30030
+  },
+  {
+    "name": "CATKSN020000294.1",
+    "length": 30000
+  },
+  {
+    "name": "CATKSN020000295.1",
+    "length": 29984
+  },
+  {
+    "name": "CATKSN020000296.1",
+    "length": 29853
+  },
+  {
+    "name": "CATKSN020000297.1",
+    "length": 29805
+  },
+  {
+    "name": "CATKSN020000298.1",
+    "length": 29778
+  },
+  {
+    "name": "CATKSN020000300.1",
+    "length": 29778
+  },
+  {
+    "name": "CATKSN020000301.1",
+    "length": 29730
+  },
+  {
+    "name": "CATKSN020000302.1",
+    "length": 29647
+  },
+  {
+    "name": "CATKSN020000303.1",
+    "length": 29468
+  },
+  {
+    "name": "CATKSN020000304.1",
+    "length": 29339
+  },
+  {
+    "name": "CATKSN020000305.1",
+    "length": 29285
+  },
+  {
+    "name": "CATKSN020000306.1",
+    "length": 29239
+  },
+  {
+    "name": "CATKSN020000307.1",
+    "length": 28945
+  },
+  {
+    "name": "CATKSN020000308.1",
+    "length": 28927
+  },
+  {
+    "name": "CATKSN020000309.1",
+    "length": 28897
+  },
+  {
+    "name": "CATKSN020000310.1",
+    "length": 28795
+  },
+  {
+    "name": "CATKSN020000311.1",
+    "length": 28792
+  },
+  {
+    "name": "CATKSN020000312.1",
+    "length": 28764
+  },
+  {
+    "name": "CATKSN020000313.1",
+    "length": 28755
+  },
+  {
+    "name": "CATKSN020000314.1",
+    "length": 28652
+  },
+  {
+    "name": "CATKSN020000315.1",
+    "length": 28342
+  },
+  {
+    "name": "CATKSN020000316.1",
+    "length": 28309
+  },
+  {
+    "name": "CATKSN020000317.1",
+    "length": 28217
+  },
+  {
+    "name": "CATKSN020000318.1",
+    "length": 28169
+  },
+  {
+    "name": "CATKSN020000319.1",
+    "length": 28128
+  },
+  {
+    "name": "CATKSN020000320.1",
+    "length": 28126
+  },
+  {
+    "name": "CATKSN020000321.1",
+    "length": 28126
+  },
+  {
+    "name": "CATKSN020000322.1",
+    "length": 28080
+  },
+  {
+    "name": "CATKSN020000323.1",
+    "length": 28077
+  },
+  {
+    "name": "CATKSN020000324.1",
+    "length": 27942
+  },
+  {
+    "name": "CATKSN020000325.1",
+    "length": 27878
+  },
+  {
+    "name": "CATKSN020000326.1",
+    "length": 27773
+  },
+  {
+    "name": "CATKSN020000328.1",
+    "length": 27757
+  },
+  {
+    "name": "CATKSN020000329.1",
+    "length": 27750
+  },
+  {
+    "name": "CATKSN020000330.1",
+    "length": 27749
+  },
+  {
+    "name": "CATKSN020000331.1",
+    "length": 27723
+  },
+  {
+    "name": "CATKSN020000332.1",
+    "length": 27712
+  },
+  {
+    "name": "CATKSN020000333.1",
+    "length": 27699
+  },
+  {
+    "name": "CATKSN020000334.1",
+    "length": 27636
+  },
+  {
+    "name": "CATKSN020000335.1",
+    "length": 27526
+  },
+  {
+    "name": "CATKSN020000336.1",
+    "length": 27522
+  },
+  {
+    "name": "CATKSN020000337.1",
+    "length": 27514
+  },
+  {
+    "name": "CATKSN020000338.1",
+    "length": 27343
+  },
+  {
+    "name": "CATKSN020000339.1",
+    "length": 27310
+  },
+  {
+    "name": "CATKSN020000340.1",
+    "length": 27309
+  },
+  {
+    "name": "CATKSN020000341.1",
+    "length": 27278
+  },
+  {
+    "name": "CATKSN020000342.1",
+    "length": 27187
+  },
+  {
+    "name": "CATKSN020000343.1",
+    "length": 26959
+  },
+  {
+    "name": "CATKSN020000344.1",
+    "length": 26849
+  },
+  {
+    "name": "CATKSN020000345.1",
+    "length": 26805
+  },
+  {
+    "name": "CATKSN020000346.1",
+    "length": 26781
+  },
+  {
+    "name": "CATKSN020000347.1",
+    "length": 26767
+  },
+  {
+    "name": "CATKSN020000349.1",
+    "length": 26676
+  },
+  {
+    "name": "CATKSN020000350.1",
+    "length": 26638
+  },
+  {
+    "name": "CATKSN020000351.1",
+    "length": 26533
+  },
+  {
+    "name": "CATKSN020000352.1",
+    "length": 26471
+  },
+  {
+    "name": "CATKSN020000353.1",
+    "length": 26395
+  },
+  {
+    "name": "CATKSN020000354.1",
+    "length": 26389
+  },
+  {
+    "name": "CATKSN020000355.1",
+    "length": 26361
+  },
+  {
+    "name": "CATKSN020000356.1",
+    "length": 26358
+  },
+  {
+    "name": "CATKSN020000357.1",
+    "length": 26314
+  },
+  {
+    "name": "CATKSN020000358.1",
+    "length": 26271
+  },
+  {
+    "name": "CATKSN020000359.1",
+    "length": 26000
+  },
+  {
+    "name": "CATKSN020000360.1",
+    "length": 25759
+  },
+  {
+    "name": "CATKSN020000361.1",
+    "length": 25758
+  },
+  {
+    "name": "CATKSN020000362.1",
+    "length": 25649
+  },
+  {
+    "name": "CATKSN020000363.1",
+    "length": 25648
+  },
+  {
+    "name": "CATKSN020000364.1",
+    "length": 25544
+  },
+  {
+    "name": "CATKSN020000365.1",
+    "length": 25529
+  },
+  {
+    "name": "CATKSN020000366.1",
+    "length": 25449
+  },
+  {
+    "name": "CATKSN020000367.1",
+    "length": 25406
+  },
+  {
+    "name": "CATKSN020000369.1",
+    "length": 25404
+  },
+  {
+    "name": "CATKSN020000370.1",
+    "length": 25304
+  },
+  {
+    "name": "CATKSN020000371.1",
+    "length": 24937
+  },
+  {
+    "name": "CATKSN020000372.1",
+    "length": 24907
+  },
+  {
+    "name": "CATKSN020000373.1",
+    "length": 24890
+  },
+  {
+    "name": "CATKSN020000374.1",
+    "length": 24865
+  },
+  {
+    "name": "CATKSN020000375.1",
+    "length": 24632
+  },
+  {
+    "name": "CATKSN020000376.1",
+    "length": 24474
+  },
+  {
+    "name": "CATKSN020000377.1",
+    "length": 24433
+  },
+  {
+    "name": "CATKSN020000378.1",
+    "length": 24365
+  },
+  {
+    "name": "CATKSN020000379.1",
+    "length": 24337
+  },
+  {
+    "name": "CATKSN020000380.1",
+    "length": 24267
+  },
+  {
+    "name": "CATKSN020000381.1",
+    "length": 24199
+  },
+  {
+    "name": "CATKSN020000382.1",
+    "length": 24086
+  },
+  {
+    "name": "CATKSN020000383.1",
+    "length": 24014
+  },
+  {
+    "name": "CATKSN020000384.1",
+    "length": 24009
+  },
+  {
+    "name": "CATKSN020000385.1",
+    "length": 23990
+  },
+  {
+    "name": "CATKSN020000386.1",
+    "length": 23967
+  },
+  {
+    "name": "CATKSN020000387.1",
+    "length": 23927
+  },
+  {
+    "name": "CATKSN020000388.1",
+    "length": 23821
+  },
+  {
+    "name": "CATKSN020000389.1",
+    "length": 23743
+  },
+  {
+    "name": "CATKSN020000390.1",
+    "length": 23557
+  },
+  {
+    "name": "CATKSN020000391.1",
+    "length": 23543
+  },
+  {
+    "name": "CATKSN020000392.1",
+    "length": 23494
+  },
+  {
+    "name": "CATKSN020000393.1",
+    "length": 23358
+  },
+  {
+    "name": "CATKSN020000394.1",
+    "length": 23341
+  },
+  {
+    "name": "CATKSN020000395.1",
+    "length": 23191
+  },
+  {
+    "name": "CATKSN020000396.1",
+    "length": 23126
+  },
+  {
+    "name": "CATKSN020000398.1",
+    "length": 23000
+  },
+  {
+    "name": "CATKSN020000399.1",
+    "length": 23000
+  },
+  {
+    "name": "CATKSN020000400.1",
+    "length": 22956
+  },
+  {
+    "name": "CATKSN020000401.1",
+    "length": 22692
+  },
+  {
+    "name": "CATKSN020000402.1",
+    "length": 22517
+  },
+  {
+    "name": "CATKSN020000403.1",
+    "length": 22462
+  },
+  {
+    "name": "CATKSN020000404.1",
+    "length": 22392
+  },
+  {
+    "name": "CATKSN020000405.1",
+    "length": 22314
+  },
+  {
+    "name": "CATKSN020000406.1",
+    "length": 22309
+  },
+  {
+    "name": "CATKSN020000407.1",
+    "length": 22242
+  },
+  {
+    "name": "CATKSN020000409.1",
+    "length": 22083
+  },
+  {
+    "name": "CATKSN020000410.1",
+    "length": 22072
+  },
+  {
+    "name": "CATKSN020000411.1",
+    "length": 22054
+  },
+  {
+    "name": "CATKSN020000412.1",
+    "length": 22016
+  },
+  {
+    "name": "CATKSN020000413.1",
+    "length": 21989
+  },
+  {
+    "name": "CATKSN020000414.1",
+    "length": 21983
+  },
+  {
+    "name": "CATKSN020000415.1",
+    "length": 21748
+  },
+  {
+    "name": "CATKSN020000416.1",
+    "length": 21703
+  },
+  {
+    "name": "CATKSN020000417.1",
+    "length": 21547
+  },
+  {
+    "name": "CATKSN020000418.1",
+    "length": 21539
+  },
+  {
+    "name": "CATKSN020000419.1",
+    "length": 21523
+  },
+  {
+    "name": "CATKSN020000420.1",
+    "length": 21473
+  },
+  {
+    "name": "CATKSN020000421.1",
+    "length": 21235
+  },
+  {
+    "name": "CATKSN020000422.1",
+    "length": 21181
+  },
+  {
+    "name": "CATKSN020000423.1",
+    "length": 21145
+  },
+  {
+    "name": "CATKSN020000424.1",
+    "length": 21084
+  },
+  {
+    "name": "CATKSN020000425.1",
+    "length": 20845
+  },
+  {
+    "name": "CATKSN020000426.1",
+    "length": 20602
+  },
+  {
+    "name": "CATKSN020000427.1",
+    "length": 20429
+  },
+  {
+    "name": "CATKSN020000428.1",
+    "length": 20410
+  },
+  {
+    "name": "CATKSN020000430.1",
+    "length": 20310
+  },
+  {
+    "name": "CATKSN020000431.1",
+    "length": 20308
+  },
+  {
+    "name": "CATKSN020000432.1",
+    "length": 20304
+  },
+  {
+    "name": "CATKSN020000433.1",
+    "length": 20237
+  },
+  {
+    "name": "CATKSN020000434.1",
+    "length": 20216
+  },
+  {
+    "name": "CATKSN020000435.1",
+    "length": 20204
+  },
+  {
+    "name": "CATKSN020000436.1",
+    "length": 20103
+  },
+  {
+    "name": "CATKSN020000437.1",
+    "length": 20103
+  },
+  {
+    "name": "CATKSN020000438.1",
+    "length": 19998
+  },
+  {
+    "name": "CATKSN020000439.1",
+    "length": 19991
+  },
+  {
+    "name": "CATKSN020000441.1",
+    "length": 19779
+  },
+  {
+    "name": "CATKSN020000442.1",
+    "length": 19737
+  },
+  {
+    "name": "CATKSN020000443.1",
+    "length": 19662
+  },
+  {
+    "name": "CATKSN020000444.1",
+    "length": 19650
+  },
+  {
+    "name": "CATKSN020000445.1",
+    "length": 19649
+  },
+  {
+    "name": "CATKSN020000446.1",
+    "length": 19559
+  },
+  {
+    "name": "CATKSN020000447.1",
+    "length": 19415
+  },
+  {
+    "name": "CATKSN020000448.1",
+    "length": 19135
+  },
+  {
+    "name": "CATKSN020000449.1",
+    "length": 19089
+  },
+  {
+    "name": "CATKSN020000450.1",
+    "length": 18810
+  },
+  {
+    "name": "CATKSN020000451.1",
+    "length": 18768
+  },
+  {
+    "name": "CATKSN020000452.1",
+    "length": 18707
+  },
+  {
+    "name": "CATKSN020000453.1",
+    "length": 18487
+  },
+  {
+    "name": "CATKSN020000454.1",
+    "length": 18478
+  },
+  {
+    "name": "CATKSN020000455.1",
+    "length": 18339
+  },
+  {
+    "name": "CATKSN020000456.1",
+    "length": 18211
+  },
+  {
+    "name": "CATKSN020000457.1",
+    "length": 18175
+  },
+  {
+    "name": "CATKSN020000458.1",
+    "length": 18106
+  },
+  {
+    "name": "CATKSN020000459.1",
+    "length": 18089
+  },
+  {
+    "name": "CATKSN020000460.1",
+    "length": 18000
+  },
+  {
+    "name": "CATKSN020000462.1",
+    "length": 18000
+  },
+  {
+    "name": "CATKSN020000463.1",
+    "length": 17833
+  },
+  {
+    "name": "CATKSN020000464.1",
+    "length": 17675
+  },
+  {
+    "name": "CATKSN020000465.1",
+    "length": 17368
+  },
+  {
+    "name": "CATKSN020000466.1",
+    "length": 17311
+  },
+  {
+    "name": "CATKSN020000467.1",
+    "length": 17080
+  },
+  {
+    "name": "CATKSN020000468.1",
+    "length": 17060
+  },
+  {
+    "name": "CATKSN020000469.1",
+    "length": 17026
+  },
+  {
+    "name": "CATKSN020000470.1",
+    "length": 17000
+  },
+  {
+    "name": "CATKSN020000471.1",
+    "length": 16961
+  },
+  {
+    "name": "CATKSN020000472.1",
+    "length": 16941
+  },
+  {
+    "name": "CATKSN020000473.1",
+    "length": 16671
+  },
+  {
+    "name": "CATKSN020000474.1",
+    "length": 16609
+  },
+  {
+    "name": "CATKSN020000475.1",
+    "length": 16504
+  },
+  {
+    "name": "CATKSN020000476.1",
+    "length": 16490
+  },
+  {
+    "name": "CATKSN020000477.1",
+    "length": 16439
+  },
+  {
+    "name": "CATKSN020000478.1",
+    "length": 16382
+  },
+  {
+    "name": "OX460346.1",
+    "length": 16362
+  },
+  {
+    "name": "CATKSN020000479.1",
+    "length": 16342
+  },
+  {
+    "name": "CATKSN020000480.1",
+    "length": 16315
+  },
+  {
+    "name": "CATKSN020000481.1",
+    "length": 16269
+  },
+  {
+    "name": "CATKSN020000483.1",
+    "length": 16087
+  },
+  {
+    "name": "CATKSN020000484.1",
+    "length": 15955
+  },
+  {
+    "name": "CATKSN020000485.1",
+    "length": 15932
+  },
+  {
+    "name": "CATKSN020000486.1",
+    "length": 15932
+  },
+  {
+    "name": "CATKSN020000487.1",
+    "length": 15921
+  },
+  {
+    "name": "CATKSN020000488.1",
+    "length": 15790
+  },
+  {
+    "name": "CATKSN020000489.1",
+    "length": 15713
+  },
+  {
+    "name": "CATKSN020000490.1",
+    "length": 15606
+  },
+  {
+    "name": "CATKSN020000491.1",
+    "length": 15195
+  },
+  {
+    "name": "CATKSN020000492.1",
+    "length": 15194
+  },
+  {
+    "name": "CATKSN020000494.1",
+    "length": 15000
+  },
+  {
+    "name": "CATKSN020000495.1",
+    "length": 14922
+  },
+  {
+    "name": "CATKSN020000496.1",
+    "length": 14892
+  },
+  {
+    "name": "CATKSN020000497.1",
+    "length": 14887
+  },
+  {
+    "name": "CATKSN020000498.1",
+    "length": 14734
+  },
+  {
+    "name": "CATKSN020000499.1",
+    "length": 14653
+  },
+  {
+    "name": "CATKSN020000500.1",
+    "length": 14572
+  },
+  {
+    "name": "CATKSN020000501.1",
+    "length": 14531
+  },
+  {
+    "name": "CATKSN020000502.1",
+    "length": 14369
+  },
+  {
+    "name": "CATKSN020000503.1",
+    "length": 14153
+  },
+  {
+    "name": "CATKSN020000504.1",
+    "length": 14126
+  },
+  {
+    "name": "CATKSN020000505.1",
+    "length": 13971
+  },
+  {
+    "name": "CATKSN020000506.1",
+    "length": 13837
+  },
+  {
+    "name": "CATKSN020000507.1",
+    "length": 13837
+  },
+  {
+    "name": "CATKSN020000508.1",
+    "length": 13653
+  },
+  {
+    "name": "CATKSN020000509.1",
+    "length": 13629
+  },
+  {
+    "name": "CATKSN020000510.1",
+    "length": 13619
+  },
+  {
+    "name": "CATKSN020000511.1",
+    "length": 13524
+  },
+  {
+    "name": "CATKSN020000512.1",
+    "length": 13298
+  },
+  {
+    "name": "CATKSN020000513.1",
+    "length": 13000
+  },
+  {
+    "name": "CATKSN020000514.1",
+    "length": 13000
+  },
+  {
+    "name": "CATKSN020000515.1",
+    "length": 12436
+  },
+  {
+    "name": "CATKSN020000516.1",
+    "length": 12403
+  },
+  {
+    "name": "CATKSN020000517.1",
+    "length": 12119
+  },
+  {
+    "name": "CATKSN020000518.1",
+    "length": 12000
+  },
+  {
+    "name": "CATKSN020000519.1",
+    "length": 12000
+  },
+  {
+    "name": "CATKSN020000520.1",
+    "length": 12000
+  },
+  {
+    "name": "CATKSN020000521.1",
+    "length": 11853
+  },
+  {
+    "name": "CATKSN020000522.1",
+    "length": 11662
+  },
+  {
+    "name": "CATKSN020000523.1",
+    "length": 11000
+  },
+  {
+    "name": "CATKSN020000525.1",
+    "length": 10947
+  },
+  {
+    "name": "CATKSN020000526.1",
+    "length": 10932
+  },
+  {
+    "name": "CATKSN020000527.1",
+    "length": 10838
+  },
+  {
+    "name": "CATKSN020000528.1",
+    "length": 9782
+  },
+  {
+    "name": "CATKSN020000529.1",
+    "length": 7000
+  },
+  {
+    "name": "CATKSN020000530.1",
+    "length": 2000
+  },
+  {
+    "name": "CATKSN020000531.1",
+    "length": 1000
+  }
+]

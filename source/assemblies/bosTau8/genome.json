@@ -1,0 +1,22 @@
+{
+  "id": "bosTau8",
+  "name": "bosTau8",
+  "defaultRegion": "chr4:69394240-69396207",
+  "twoBitURL": "https://vizhub.wustl.edu/public/bosTau8/bosTau8.2bit",
+  "defaultTracks": [
+    {
+      "name": "refGene",
+      "genome": "bosTau8",
+      "type": "geneannotation"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/bosTau8/rmsk16.bb"
+    }
+  ]
+}

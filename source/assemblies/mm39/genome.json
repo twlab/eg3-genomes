@@ -1,0 +1,27 @@
+{
+  "id": "mm39",
+  "name": "mm39",
+  "defaultRegion": "chr6:52127921-52139724",
+  "twoBitURL": "https://vizhub.wustl.edu/public/mm39/mm39.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "mm39",
+      "type": "geneannotation"
+    },
+    {
+      "name": "gencodeCompVM28",
+      "genome": "mm39",
+      "type": "geneannotation"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/mm39/rmsk16.bb"
+    }
+  ]
+}

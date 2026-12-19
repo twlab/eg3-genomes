@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "defaultHubId": "default",
+  "hubs": [
+    "default",
+    "t2t-pedigree",
+    "genark"
+  ]
+}

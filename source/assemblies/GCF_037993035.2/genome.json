@@ -1,0 +1,31 @@
+{
+  "id": "GCF_037993035.2",
+  "name": "Cynomolgus macaque",
+  "defaultRegion": "NC_088375.1:78040854-78050854",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/037/993/035/GCF_037993035.2/GCF_037993035.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/037/993/035/GCF_037993035.2/bbi/GCF_037993035.2_T2T-MFA8v1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/037/993/035/GCF_037993035.2/ixIxx/GCF_037993035.2_T2T-MFA8v1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/037/993/035/GCF_037993035.2/bbi/GCF_037993035.2_T2T-MFA8v1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

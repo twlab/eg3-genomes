@@ -1,0 +1,21 @@
+{
+  "id": "t2t-pedigree",
+  "label": "T2T Pedigree",
+  "species": [
+    {
+      "name": "Human",
+      "logoUrl": "https://vizhub.wustl.edu/public/images/Human.png",
+      "assemblies": [
+        "PAN010Mat",
+        "PAN010Pat",
+        "PAN011Mat",
+        "PAN011Pat",
+        "PAN027Mat",
+        "PAN027Pat",
+        "PAN028Mat",
+        "PAN028Pat"
+      ],
+      "color": "white"
+    }
+  ]
+}

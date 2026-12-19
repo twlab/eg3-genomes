@@ -1,0 +1,4338 @@
+[
+  {
+    "name": "JASCQS010000001.1",
+    "length": 652380084
+  },
+  {
+    "name": "JASCQS010000002.1",
+    "length": 240064746
+  },
+  {
+    "name": "JASCQS010000003.1",
+    "length": 163099629
+  },
+  {
+    "name": "JASCQS010000004.1",
+    "length": 141165633
+  },
+  {
+    "name": "JASCQS010000005.1",
+    "length": 135388028
+  },
+  {
+    "name": "JASCQS010000006.1",
+    "length": 134258276
+  },
+  {
+    "name": "JASCQS010000007.1",
+    "length": 124190474
+  },
+  {
+    "name": "JASCQS010000008.1",
+    "length": 123319788
+  },
+  {
+    "name": "JASCQS010000009.1",
+    "length": 116142568
+  },
+  {
+    "name": "JASCQS010000010.1",
+    "length": 109995201
+  },
+  {
+    "name": "JASCQS010000011.1",
+    "length": 107830740
+  },
+  {
+    "name": "JASCQS010000012.1",
+    "length": 96857765
+  },
+  {
+    "name": "JASCQS010000013.1",
+    "length": 92868312
+  },
+  {
+    "name": "JASCQS010000014.1",
+    "length": 87305407
+  },
+  {
+    "name": "JASCQS010000015.1",
+    "length": 86286046
+  },
+  {
+    "name": "JASCQS010000016.1",
+    "length": 83363150
+  },
+  {
+    "name": "JASCQS010000017.1",
+    "length": 82958451
+  },
+  {
+    "name": "JASCQS010000018.1",
+    "length": 82383736
+  },
+  {
+    "name": "JASCQS010000019.1",
+    "length": 80861584
+  },
+  {
+    "name": "JASCQS010000020.1",
+    "length": 80727289
+  },
+  {
+    "name": "JASCQS010000021.1",
+    "length": 80049918
+  },
+  {
+    "name": "JASCQS010000022.1",
+    "length": 77083045
+  },
+  {
+    "name": "JASCQS010000023.1",
+    "length": 64981527
+  },
+  {
+    "name": "JASCQS010000024.1",
+    "length": 64678781
+  },
+  {
+    "name": "JASCQS010000025.1",
+    "length": 48282291
+  },
+  {
+    "name": "JASCQS010000026.1",
+    "length": 36840154
+  },
+  {
+    "name": "JASCQS010000027.1",
+    "length": 7675113
+  },
+  {
+    "name": "JASCQS010000028.1",
+    "length": 6848956
+  },
+  {
+    "name": "JASCQS010000029.1",
+    "length": 6634648
+  },
+  {
+    "name": "JASCQS010000030.1",
+    "length": 5333947
+  },
+  {
+    "name": "JASCQS010000031.1",
+    "length": 5049671
+  },
+  {
+    "name": "JASCQS010000032.1",
+    "length": 4938253
+  },
+  {
+    "name": "JASCQS010000033.1",
+    "length": 4666264
+  },
+  {
+    "name": "JASCQS010000034.1",
+    "length": 4638974
+  },
+  {
+    "name": "JASCQS010000035.1",
+    "length": 4335084
+  },
+  {
+    "name": "JASCQS010000036.1",
+    "length": 4041571
+  },
+  {
+    "name": "JASCQS010000037.1",
+    "length": 3847760
+  },
+  {
+    "name": "JASCQS010000038.1",
+    "length": 3577107
+  },
+  {
+    "name": "JASCQS010000039.1",
+    "length": 3563668
+  },
+  {
+    "name": "JASCQS010000040.1",
+    "length": 3556095
+  },
+  {
+    "name": "JASCQS010000041.1",
+    "length": 3542487
+  },
+  {
+    "name": "JASCQS010000042.1",
+    "length": 3520755
+  },
+  {
+    "name": "JASCQS010000043.1",
+    "length": 3518035
+  },
+  {
+    "name": "JASCQS010000044.1",
+    "length": 3496313
+  },
+  {
+    "name": "JASCQS010000045.1",
+    "length": 3418690
+  },
+  {
+    "name": "JASCQS010000046.1",
+    "length": 3343604
+  },
+  {
+    "name": "JASCQS010000047.1",
+    "length": 3306661
+  },
+  {
+    "name": "JASCQS010000048.1",
+    "length": 3182072
+  },
+  {
+    "name": "JASCQS010000049.1",
+    "length": 2892475
+  },
+  {
+    "name": "JASCQS010000050.1",
+    "length": 2892270
+  },
+  {
+    "name": "JASCQS010000051.1",
+    "length": 2853700
+  },
+  {
+    "name": "JASCQS010000052.1",
+    "length": 2775299
+  },
+  {
+    "name": "JASCQS010000053.1",
+    "length": 2704360
+  },
+  {
+    "name": "JASCQS010000054.1",
+    "length": 2570111
+  },
+  {
+    "name": "JASCQS010000055.1",
+    "length": 2504051
+  },
+  {
+    "name": "JASCQS010000056.1",
+    "length": 2496901
+  },
+  {
+    "name": "JASCQS010000057.1",
+    "length": 2383070
+  },
+  {
+    "name": "JASCQS010000058.1",
+    "length": 2192852
+  },
+  {
+    "name": "JASCQS010000059.1",
+    "length": 2058664
+  },
+  {
+    "name": "JASCQS010000060.1",
+    "length": 2018172
+  },
+  {
+    "name": "JASCQS010000061.1",
+    "length": 1929594
+  },
+  {
+    "name": "JASCQS010000062.1",
+    "length": 1878876
+  },
+  {
+    "name": "JASCQS010000063.1",
+    "length": 1856316
+  },
+  {
+    "name": "JASCQS010000064.1",
+    "length": 1854657
+  },
+  {
+    "name": "JASCQS010000065.1",
+    "length": 1801121
+  },
+  {
+    "name": "JASCQS010000066.1",
+    "length": 1780479
+  },
+  {
+    "name": "JASCQS010000067.1",
+    "length": 1716657
+  },
+  {
+    "name": "JASCQS010000068.1",
+    "length": 1693013
+  },
+  {
+    "name": "JASCQS010000069.1",
+    "length": 1692347
+  },
+  {
+    "name": "JASCQS010000070.1",
+    "length": 1593906
+  },
+  {
+    "name": "JASCQS010000071.1",
+    "length": 1577427
+  },
+  {
+    "name": "JASCQS010000072.1",
+    "length": 1533624
+  },
+  {
+    "name": "JASCQS010000073.1",
+    "length": 1532651
+  },
+  {
+    "name": "JASCQS010000074.1",
+    "length": 1451053
+  },
+  {
+    "name": "JASCQS010000075.1",
+    "length": 1447869
+  },
+  {
+    "name": "JASCQS010000076.1",
+    "length": 1402503
+  },
+  {
+    "name": "JASCQS010000077.1",
+    "length": 1399056
+  },
+  {
+    "name": "JASCQS010000078.1",
+    "length": 1398965
+  },
+  {
+    "name": "JASCQS010000079.1",
+    "length": 1342471
+  },
+  {
+    "name": "JASCQS010000080.1",
+    "length": 1341867
+  },
+  {
+    "name": "JASCQS010000081.1",
+    "length": 1300699
+  },
+  {
+    "name": "JASCQS010000082.1",
+    "length": 1299604
+  },
+  {
+    "name": "JASCQS010000083.1",
+    "length": 1298531
+  },
+  {
+    "name": "JASCQS010000084.1",
+    "length": 1288525
+  },
+  {
+    "name": "JASCQS010000085.1",
+    "length": 1274800
+  },
+  {
+    "name": "JASCQS010000086.1",
+    "length": 1266414
+  },
+  {
+    "name": "JASCQS010000087.1",
+    "length": 1255617
+  },
+  {
+    "name": "JASCQS010000088.1",
+    "length": 1253643
+  },
+  {
+    "name": "JASCQS010000089.1",
+    "length": 1211602
+  },
+  {
+    "name": "JASCQS010000090.1",
+    "length": 1207209
+  },
+  {
+    "name": "JASCQS010000091.1",
+    "length": 1192154
+  },
+  {
+    "name": "JASCQS010000092.1",
+    "length": 1190695
+  },
+  {
+    "name": "JASCQS010000093.1",
+    "length": 1185628
+  },
+  {
+    "name": "JASCQS010000094.1",
+    "length": 1159054
+  },
+  {
+    "name": "JASCQS010000095.1",
+    "length": 1127780
+  },
+  {
+    "name": "JASCQS010000096.1",
+    "length": 1125797
+  },
+  {
+    "name": "JASCQS010000097.1",
+    "length": 1080844
+  },
+  {
+    "name": "JASCQS010000098.1",
+    "length": 1072362
+  },
+  {
+    "name": "JASCQS010000099.1",
+    "length": 1066566
+  },
+  {
+    "name": "JASCQS010000100.1",
+    "length": 1052457
+  },
+  {
+    "name": "JASCQS010000101.1",
+    "length": 1040115
+  },
+  {
+    "name": "JASCQS010000102.1",
+    "length": 1030042
+  },
+  {
+    "name": "JASCQS010000103.1",
+    "length": 1029695
+  },
+  {
+    "name": "JASCQS010000104.1",
+    "length": 1023393
+  },
+  {
+    "name": "JASCQS010000105.1",
+    "length": 1012240
+  },
+  {
+    "name": "JASCQS010000106.1",
+    "length": 1007165
+  },
+  {
+    "name": "JASCQS010000107.1",
+    "length": 991025
+  },
+  {
+    "name": "JASCQS010000108.1",
+    "length": 990795
+  },
+  {
+    "name": "JASCQS010000109.1",
+    "length": 990139
+  },
+  {
+    "name": "JASCQS010000110.1",
+    "length": 988146
+  },
+  {
+    "name": "JASCQS010000111.1",
+    "length": 950539
+  },
+  {
+    "name": "JASCQS010000112.1",
+    "length": 949728
+  },
+  {
+    "name": "JASCQS010000113.1",
+    "length": 946696
+  },
+  {
+    "name": "JASCQS010000114.1",
+    "length": 941309
+  },
+  {
+    "name": "JASCQS010000115.1",
+    "length": 935886
+  },
+  {
+    "name": "JASCQS010000116.1",
+    "length": 934649
+  },
+  {
+    "name": "JASCQS010000117.1",
+    "length": 924002
+  },
+  {
+    "name": "JASCQS010000118.1",
+    "length": 915236
+  },
+  {
+    "name": "JASCQS010000119.1",
+    "length": 908976
+  },
+  {
+    "name": "JASCQS010000120.1",
+    "length": 898928
+  },
+  {
+    "name": "JASCQS010000121.1",
+    "length": 888716
+  },
+  {
+    "name": "JASCQS010000122.1",
+    "length": 880091
+  },
+  {
+    "name": "JASCQS010000123.1",
+    "length": 865615
+  },
+  {
+    "name": "JASCQS010000124.1",
+    "length": 848565
+  },
+  {
+    "name": "JASCQS010000125.1",
+    "length": 847836
+  },
+  {
+    "name": "JASCQS010000126.1",
+    "length": 846274
+  },
+  {
+    "name": "JASCQS010000127.1",
+    "length": 843105
+  },
+  {
+    "name": "JASCQS010000128.1",
+    "length": 836551
+  },
+  {
+    "name": "JASCQS010000129.1",
+    "length": 821188
+  },
+  {
+    "name": "JASCQS010000130.1",
+    "length": 817463
+  },
+  {
+    "name": "JASCQS010000131.1",
+    "length": 812389
+  },
+  {
+    "name": "JASCQS010000132.1",
+    "length": 807490
+  },
+  {
+    "name": "JASCQS010000133.1",
+    "length": 803542
+  },
+  {
+    "name": "JASCQS010000134.1",
+    "length": 802559
+  },
+  {
+    "name": "JASCQS010000135.1",
+    "length": 795931
+  },
+  {
+    "name": "JASCQS010000136.1",
+    "length": 791346
+  },
+  {
+    "name": "JASCQS010000137.1",
+    "length": 774583
+  },
+  {
+    "name": "JASCQS010000138.1",
+    "length": 772472
+  },
+  {
+    "name": "JASCQS010000139.1",
+    "length": 770992
+  },
+  {
+    "name": "JASCQS010000140.1",
+    "length": 766205
+  },
+  {
+    "name": "JASCQS010000141.1",
+    "length": 758162
+  },
+  {
+    "name": "JASCQS010000142.1",
+    "length": 756862
+  },
+  {
+    "name": "JASCQS010000143.1",
+    "length": 755357
+  },
+  {
+    "name": "JASCQS010000144.1",
+    "length": 753826
+  },
+  {
+    "name": "JASCQS010000145.1",
+    "length": 753686
+  },
+  {
+    "name": "JASCQS010000146.1",
+    "length": 752199
+  },
+  {
+    "name": "JASCQS010000147.1",
+    "length": 750382
+  },
+  {
+    "name": "JASCQS010000148.1",
+    "length": 749929
+  },
+  {
+    "name": "JASCQS010000149.1",
+    "length": 748757
+  },
+  {
+    "name": "JASCQS010000150.1",
+    "length": 739630
+  },
+  {
+    "name": "JASCQS010000151.1",
+    "length": 733133
+  },
+  {
+    "name": "JASCQS010000152.1",
+    "length": 729634
+  },
+  {
+    "name": "JASCQS010000153.1",
+    "length": 726245
+  },
+  {
+    "name": "JASCQS010000154.1",
+    "length": 717006
+  },
+  {
+    "name": "JASCQS010000155.1",
+    "length": 715072
+  },
+  {
+    "name": "JASCQS010000156.1",
+    "length": 713010
+  },
+  {
+    "name": "JASCQS010000157.1",
+    "length": 707017
+  },
+  {
+    "name": "JASCQS010000158.1",
+    "length": 699084
+  },
+  {
+    "name": "JASCQS010000159.1",
+    "length": 693724
+  },
+  {
+    "name": "JASCQS010000160.1",
+    "length": 693686
+  },
+  {
+    "name": "JASCQS010000161.1",
+    "length": 679517
+  },
+  {
+    "name": "JASCQS010000162.1",
+    "length": 675953
+  },
+  {
+    "name": "JASCQS010000163.1",
+    "length": 661886
+  },
+  {
+    "name": "JASCQS010000164.1",
+    "length": 657867
+  },
+  {
+    "name": "JASCQS010000165.1",
+    "length": 657694
+  },
+  {
+    "name": "JASCQS010000166.1",
+    "length": 657382
+  },
+  {
+    "name": "JASCQS010000167.1",
+    "length": 646916
+  },
+  {
+    "name": "JASCQS010000168.1",
+    "length": 644322
+  },
+  {
+    "name": "JASCQS010000169.1",
+    "length": 644302
+  },
+  {
+    "name": "JASCQS010000170.1",
+    "length": 641495
+  },
+  {
+    "name": "JASCQS010000171.1",
+    "length": 634870
+  },
+  {
+    "name": "JASCQS010000172.1",
+    "length": 633838
+  },
+  {
+    "name": "JASCQS010000173.1",
+    "length": 632174
+  },
+  {
+    "name": "JASCQS010000174.1",
+    "length": 616467
+  },
+  {
+    "name": "JASCQS010000175.1",
+    "length": 615894
+  },
+  {
+    "name": "JASCQS010000176.1",
+    "length": 613944
+  },
+  {
+    "name": "JASCQS010000177.1",
+    "length": 612956
+  },
+  {
+    "name": "JASCQS010000178.1",
+    "length": 612942
+  },
+  {
+    "name": "JASCQS010000179.1",
+    "length": 612026
+  },
+  {
+    "name": "JASCQS010000180.1",
+    "length": 610340
+  },
+  {
+    "name": "JASCQS010000181.1",
+    "length": 602857
+  },
+  {
+    "name": "JASCQS010000182.1",
+    "length": 600455
+  },
+  {
+    "name": "JASCQS010000183.1",
+    "length": 595910
+  },
+  {
+    "name": "JASCQS010000184.1",
+    "length": 594928
+  },
+  {
+    "name": "JASCQS010000185.1",
+    "length": 593989
+  },
+  {
+    "name": "JASCQS010000186.1",
+    "length": 590205
+  },
+  {
+    "name": "JASCQS010000187.1",
+    "length": 589696
+  },
+  {
+    "name": "JASCQS010000188.1",
+    "length": 589567
+  },
+  {
+    "name": "JASCQS010000189.1",
+    "length": 586831
+  },
+  {
+    "name": "JASCQS010000190.1",
+    "length": 583349
+  },
+  {
+    "name": "JASCQS010000191.1",
+    "length": 581136
+  },
+  {
+    "name": "JASCQS010000192.1",
+    "length": 580811
+  },
+  {
+    "name": "JASCQS010000193.1",
+    "length": 579942
+  },
+  {
+    "name": "JASCQS010000194.1",
+    "length": 579768
+  },
+  {
+    "name": "JASCQS010000195.1",
+    "length": 579135
+  },
+  {
+    "name": "JASCQS010000196.1",
+    "length": 577614
+  },
+  {
+    "name": "JASCQS010000197.1",
+    "length": 572551
+  },
+  {
+    "name": "JASCQS010000198.1",
+    "length": 572056
+  },
+  {
+    "name": "JASCQS010000199.1",
+    "length": 568358
+  },
+  {
+    "name": "JASCQS010000200.1",
+    "length": 568304
+  },
+  {
+    "name": "JASCQS010000201.1",
+    "length": 568204
+  },
+  {
+    "name": "JASCQS010000202.1",
+    "length": 564965
+  },
+  {
+    "name": "JASCQS010000203.1",
+    "length": 562321
+  },
+  {
+    "name": "JASCQS010000204.1",
+    "length": 557829
+  },
+  {
+    "name": "JASCQS010000205.1",
+    "length": 550911
+  },
+  {
+    "name": "JASCQS010000206.1",
+    "length": 539911
+  },
+  {
+    "name": "JASCQS010000207.1",
+    "length": 539839
+  },
+  {
+    "name": "JASCQS010000208.1",
+    "length": 535061
+  },
+  {
+    "name": "JASCQS010000209.1",
+    "length": 531811
+  },
+  {
+    "name": "JASCQS010000210.1",
+    "length": 525268
+  },
+  {
+    "name": "JASCQS010000211.1",
+    "length": 524711
+  },
+  {
+    "name": "JASCQS010000212.1",
+    "length": 514130
+  },
+  {
+    "name": "JASCQS010000213.1",
+    "length": 509621
+  },
+  {
+    "name": "JASCQS010000214.1",
+    "length": 502609
+  },
+  {
+    "name": "JASCQS010000215.1",
+    "length": 501778
+  },
+  {
+    "name": "JASCQS010000216.1",
+    "length": 501237
+  },
+  {
+    "name": "JASCQS010000217.1",
+    "length": 498343
+  },
+  {
+    "name": "JASCQS010000218.1",
+    "length": 498168
+  },
+  {
+    "name": "JASCQS010000219.1",
+    "length": 494074
+  },
+  {
+    "name": "JASCQS010000220.1",
+    "length": 492940
+  },
+  {
+    "name": "JASCQS010000221.1",
+    "length": 491170
+  },
+  {
+    "name": "JASCQS010000222.1",
+    "length": 490426
+  },
+  {
+    "name": "JASCQS010000223.1",
+    "length": 484934
+  },
+  {
+    "name": "JASCQS010000224.1",
+    "length": 482255
+  },
+  {
+    "name": "JASCQS010000225.1",
+    "length": 481707
+  },
+  {
+    "name": "JASCQS010000226.1",
+    "length": 478317
+  },
+  {
+    "name": "JASCQS010000227.1",
+    "length": 476513
+  },
+  {
+    "name": "JASCQS010000228.1",
+    "length": 472629
+  },
+  {
+    "name": "JASCQS010000229.1",
+    "length": 471665
+  },
+  {
+    "name": "JASCQS010000230.1",
+    "length": 466921
+  },
+  {
+    "name": "JASCQS010000231.1",
+    "length": 464493
+  },
+  {
+    "name": "JASCQS010000232.1",
+    "length": 462990
+  },
+  {
+    "name": "JASCQS010000233.1",
+    "length": 462606
+  },
+  {
+    "name": "JASCQS010000234.1",
+    "length": 461600
+  },
+  {
+    "name": "JASCQS010000235.1",
+    "length": 454413
+  },
+  {
+    "name": "JASCQS010000236.1",
+    "length": 449849
+  },
+  {
+    "name": "JASCQS010000237.1",
+    "length": 448098
+  },
+  {
+    "name": "JASCQS010000238.1",
+    "length": 445348
+  },
+  {
+    "name": "JASCQS010000239.1",
+    "length": 437493
+  },
+  {
+    "name": "JASCQS010000240.1",
+    "length": 436095
+  },
+  {
+    "name": "JASCQS010000241.1",
+    "length": 436059
+  },
+  {
+    "name": "JASCQS010000242.1",
+    "length": 434919
+  },
+  {
+    "name": "JASCQS010000243.1",
+    "length": 433655
+  },
+  {
+    "name": "JASCQS010000244.1",
+    "length": 432391
+  },
+  {
+    "name": "JASCQS010000245.1",
+    "length": 431359
+  },
+  {
+    "name": "JASCQS010000246.1",
+    "length": 429619
+  },
+  {
+    "name": "JASCQS010000247.1",
+    "length": 427332
+  },
+  {
+    "name": "JASCQS010000248.1",
+    "length": 422365
+  },
+  {
+    "name": "JASCQS010000249.1",
+    "length": 417352
+  },
+  {
+    "name": "JASCQS010000250.1",
+    "length": 417160
+  },
+  {
+    "name": "JASCQS010000251.1",
+    "length": 412338
+  },
+  {
+    "name": "JASCQS010000252.1",
+    "length": 410373
+  },
+  {
+    "name": "JASCQS010000253.1",
+    "length": 408366
+  },
+  {
+    "name": "JASCQS010000254.1",
+    "length": 408162
+  },
+  {
+    "name": "JASCQS010000255.1",
+    "length": 403176
+  },
+  {
+    "name": "JASCQS010000256.1",
+    "length": 401977
+  },
+  {
+    "name": "JASCQS010000257.1",
+    "length": 400212
+  },
+  {
+    "name": "JASCQS010000258.1",
+    "length": 395725
+  },
+  {
+    "name": "JASCQS010000259.1",
+    "length": 395689
+  },
+  {
+    "name": "JASCQS010000260.1",
+    "length": 395488
+  },
+  {
+    "name": "JASCQS010000261.1",
+    "length": 394265
+  },
+  {
+    "name": "JASCQS010000262.1",
+    "length": 394149
+  },
+  {
+    "name": "JASCQS010000263.1",
+    "length": 384000
+  },
+  {
+    "name": "JASCQS010000264.1",
+    "length": 382633
+  },
+  {
+    "name": "JASCQS010000265.1",
+    "length": 380468
+  },
+  {
+    "name": "JASCQS010000266.1",
+    "length": 376499
+  },
+  {
+    "name": "JASCQS010000267.1",
+    "length": 376298
+  },
+  {
+    "name": "JASCQS010000268.1",
+    "length": 374086
+  },
+  {
+    "name": "JASCQS010000269.1",
+    "length": 373959
+  },
+  {
+    "name": "JASCQS010000270.1",
+    "length": 371360
+  },
+  {
+    "name": "JASCQS010000271.1",
+    "length": 371336
+  },
+  {
+    "name": "JASCQS010000272.1",
+    "length": 370877
+  },
+  {
+    "name": "JASCQS010000273.1",
+    "length": 369683
+  },
+  {
+    "name": "JASCQS010000274.1",
+    "length": 369172
+  },
+  {
+    "name": "JASCQS010000275.1",
+    "length": 367877
+  },
+  {
+    "name": "JASCQS010000276.1",
+    "length": 363668
+  },
+  {
+    "name": "JASCQS010000277.1",
+    "length": 360293
+  },
+  {
+    "name": "JASCQS010000278.1",
+    "length": 358879
+  },
+  {
+    "name": "JASCQS010000279.1",
+    "length": 357224
+  },
+  {
+    "name": "JASCQS010000280.1",
+    "length": 357073
+  },
+  {
+    "name": "JASCQS010000281.1",
+    "length": 356935
+  },
+  {
+    "name": "JASCQS010000282.1",
+    "length": 353722
+  },
+  {
+    "name": "JASCQS010000283.1",
+    "length": 352774
+  },
+  {
+    "name": "JASCQS010000284.1",
+    "length": 349754
+  },
+  {
+    "name": "JASCQS010000285.1",
+    "length": 348674
+  },
+  {
+    "name": "JASCQS010000286.1",
+    "length": 348600
+  },
+  {
+    "name": "JASCQS010000287.1",
+    "length": 348073
+  },
+  {
+    "name": "JASCQS010000288.1",
+    "length": 347619
+  },
+  {
+    "name": "JASCQS010000289.1",
+    "length": 345767
+  },
+  {
+    "name": "JASCQS010000290.1",
+    "length": 345139
+  },
+  {
+    "name": "JASCQS010000291.1",
+    "length": 344988
+  },
+  {
+    "name": "JASCQS010000292.1",
+    "length": 343618
+  },
+  {
+    "name": "JASCQS010000293.1",
+    "length": 343187
+  },
+  {
+    "name": "JASCQS010000294.1",
+    "length": 343047
+  },
+  {
+    "name": "JASCQS010000295.1",
+    "length": 340671
+  },
+  {
+    "name": "JASCQS010000296.1",
+    "length": 339642
+  },
+  {
+    "name": "JASCQS010000297.1",
+    "length": 337752
+  },
+  {
+    "name": "JASCQS010000298.1",
+    "length": 336854
+  },
+  {
+    "name": "JASCQS010000299.1",
+    "length": 334301
+  },
+  {
+    "name": "JASCQS010000300.1",
+    "length": 333570
+  },
+  {
+    "name": "JASCQS010000301.1",
+    "length": 332315
+  },
+  {
+    "name": "JASCQS010000302.1",
+    "length": 332006
+  },
+  {
+    "name": "JASCQS010000303.1",
+    "length": 329839
+  },
+  {
+    "name": "JASCQS010000304.1",
+    "length": 327064
+  },
+  {
+    "name": "JASCQS010000305.1",
+    "length": 325613
+  },
+  {
+    "name": "JASCQS010000306.1",
+    "length": 325040
+  },
+  {
+    "name": "JASCQS010000307.1",
+    "length": 321213
+  },
+  {
+    "name": "JASCQS010000308.1",
+    "length": 320161
+  },
+  {
+    "name": "JASCQS010000309.1",
+    "length": 320100
+  },
+  {
+    "name": "JASCQS010000310.1",
+    "length": 318570
+  },
+  {
+    "name": "JASCQS010000311.1",
+    "length": 317730
+  },
+  {
+    "name": "JASCQS010000312.1",
+    "length": 317305
+  },
+  {
+    "name": "JASCQS010000313.1",
+    "length": 316549
+  },
+  {
+    "name": "JASCQS010000314.1",
+    "length": 313977
+  },
+  {
+    "name": "JASCQS010000315.1",
+    "length": 311872
+  },
+  {
+    "name": "JASCQS010000316.1",
+    "length": 311274
+  },
+  {
+    "name": "JASCQS010000317.1",
+    "length": 311166
+  },
+  {
+    "name": "JASCQS010000318.1",
+    "length": 310899
+  },
+  {
+    "name": "JASCQS010000319.1",
+    "length": 310366
+  },
+  {
+    "name": "JASCQS010000320.1",
+    "length": 309898
+  },
+  {
+    "name": "JASCQS010000321.1",
+    "length": 306167
+  },
+  {
+    "name": "JASCQS010000322.1",
+    "length": 304867
+  },
+  {
+    "name": "JASCQS010000323.1",
+    "length": 304846
+  },
+  {
+    "name": "JASCQS010000324.1",
+    "length": 304714
+  },
+  {
+    "name": "JASCQS010000325.1",
+    "length": 303665
+  },
+  {
+    "name": "JASCQS010000326.1",
+    "length": 294223
+  },
+  {
+    "name": "JASCQS010000327.1",
+    "length": 293924
+  },
+  {
+    "name": "JASCQS010000328.1",
+    "length": 291931
+  },
+  {
+    "name": "JASCQS010000329.1",
+    "length": 291669
+  },
+  {
+    "name": "JASCQS010000330.1",
+    "length": 289496
+  },
+  {
+    "name": "JASCQS010000331.1",
+    "length": 289269
+  },
+  {
+    "name": "JASCQS010000332.1",
+    "length": 286954
+  },
+  {
+    "name": "JASCQS010000333.1",
+    "length": 286420
+  },
+  {
+    "name": "JASCQS010000334.1",
+    "length": 285291
+  },
+  {
+    "name": "JASCQS010000335.1",
+    "length": 283424
+  },
+  {
+    "name": "JASCQS010000336.1",
+    "length": 283169
+  },
+  {
+    "name": "JASCQS010000337.1",
+    "length": 282109
+  },
+  {
+    "name": "JASCQS010000338.1",
+    "length": 281526
+  },
+  {
+    "name": "JASCQS010000339.1",
+    "length": 280864
+  },
+  {
+    "name": "JASCQS010000340.1",
+    "length": 280818
+  },
+  {
+    "name": "JASCQS010000341.1",
+    "length": 280105
+  },
+  {
+    "name": "JASCQS010000342.1",
+    "length": 279609
+  },
+  {
+    "name": "JASCQS010000343.1",
+    "length": 278965
+  },
+  {
+    "name": "JASCQS010000344.1",
+    "length": 277287
+  },
+  {
+    "name": "JASCQS010000345.1",
+    "length": 275716
+  },
+  {
+    "name": "JASCQS010000346.1",
+    "length": 274768
+  },
+  {
+    "name": "JASCQS010000347.1",
+    "length": 274144
+  },
+  {
+    "name": "JASCQS010000348.1",
+    "length": 273558
+  },
+  {
+    "name": "JASCQS010000349.1",
+    "length": 271618
+  },
+  {
+    "name": "JASCQS010000350.1",
+    "length": 271494
+  },
+  {
+    "name": "JASCQS010000351.1",
+    "length": 271143
+  },
+  {
+    "name": "JASCQS010000352.1",
+    "length": 269747
+  },
+  {
+    "name": "JASCQS010000353.1",
+    "length": 269348
+  },
+  {
+    "name": "JASCQS010000354.1",
+    "length": 268092
+  },
+  {
+    "name": "JASCQS010000355.1",
+    "length": 267633
+  },
+  {
+    "name": "JASCQS010000356.1",
+    "length": 267436
+  },
+  {
+    "name": "JASCQS010000357.1",
+    "length": 266052
+  },
+  {
+    "name": "JASCQS010000358.1",
+    "length": 266032
+  },
+  {
+    "name": "JASCQS010000359.1",
+    "length": 265362
+  },
+  {
+    "name": "JASCQS010000360.1",
+    "length": 264510
+  },
+  {
+    "name": "JASCQS010000361.1",
+    "length": 264180
+  },
+  {
+    "name": "JASCQS010000362.1",
+    "length": 260218
+  },
+  {
+    "name": "JASCQS010000363.1",
+    "length": 258603
+  },
+  {
+    "name": "JASCQS010000364.1",
+    "length": 258056
+  },
+  {
+    "name": "JASCQS010000365.1",
+    "length": 257815
+  },
+  {
+    "name": "JASCQS010000366.1",
+    "length": 257796
+  },
+  {
+    "name": "JASCQS010000367.1",
+    "length": 256481
+  },
+  {
+    "name": "JASCQS010000368.1",
+    "length": 256316
+  },
+  {
+    "name": "JASCQS010000369.1",
+    "length": 255446
+  },
+  {
+    "name": "JASCQS010000370.1",
+    "length": 253120
+  },
+  {
+    "name": "JASCQS010000371.1",
+    "length": 253078
+  },
+  {
+    "name": "JASCQS010000372.1",
+    "length": 252084
+  },
+  {
+    "name": "JASCQS010000373.1",
+    "length": 251030
+  },
+  {
+    "name": "JASCQS010000374.1",
+    "length": 249704
+  },
+  {
+    "name": "JASCQS010000375.1",
+    "length": 247684
+  },
+  {
+    "name": "JASCQS010000376.1",
+    "length": 246963
+  },
+  {
+    "name": "JASCQS010000377.1",
+    "length": 246332
+  },
+  {
+    "name": "JASCQS010000378.1",
+    "length": 246255
+  },
+  {
+    "name": "JASCQS010000379.1",
+    "length": 245153
+  },
+  {
+    "name": "JASCQS010000380.1",
+    "length": 245089
+  },
+  {
+    "name": "JASCQS010000381.1",
+    "length": 244729
+  },
+  {
+    "name": "JASCQS010000382.1",
+    "length": 243333
+  },
+  {
+    "name": "JASCQS010000383.1",
+    "length": 242592
+  },
+  {
+    "name": "JASCQS010000384.1",
+    "length": 242113
+  },
+  {
+    "name": "JASCQS010000385.1",
+    "length": 241298
+  },
+  {
+    "name": "JASCQS010000386.1",
+    "length": 240032
+  },
+  {
+    "name": "JASCQS010000387.1",
+    "length": 239586
+  },
+  {
+    "name": "JASCQS010000388.1",
+    "length": 238046
+  },
+  {
+    "name": "JASCQS010000389.1",
+    "length": 236600
+  },
+  {
+    "name": "JASCQS010000390.1",
+    "length": 236551
+  },
+  {
+    "name": "JASCQS010000391.1",
+    "length": 235839
+  },
+  {
+    "name": "JASCQS010000392.1",
+    "length": 235730
+  },
+  {
+    "name": "JASCQS010000393.1",
+    "length": 235390
+  },
+  {
+    "name": "JASCQS010000394.1",
+    "length": 233506
+  },
+  {
+    "name": "JASCQS010000395.1",
+    "length": 232221
+  },
+  {
+    "name": "JASCQS010000396.1",
+    "length": 231558
+  },
+  {
+    "name": "JASCQS010000397.1",
+    "length": 230266
+  },
+  {
+    "name": "JASCQS010000398.1",
+    "length": 230066
+  },
+  {
+    "name": "JASCQS010000399.1",
+    "length": 229871
+  },
+  {
+    "name": "JASCQS010000400.1",
+    "length": 229502
+  },
+  {
+    "name": "JASCQS010000401.1",
+    "length": 229500
+  },
+  {
+    "name": "JASCQS010000402.1",
+    "length": 228379
+  },
+  {
+    "name": "JASCQS010000403.1",
+    "length": 227689
+  },
+  {
+    "name": "JASCQS010000404.1",
+    "length": 227229
+  },
+  {
+    "name": "JASCQS010000405.1",
+    "length": 226093
+  },
+  {
+    "name": "JASCQS010000406.1",
+    "length": 225309
+  },
+  {
+    "name": "JASCQS010000407.1",
+    "length": 223284
+  },
+  {
+    "name": "JASCQS010000408.1",
+    "length": 223131
+  },
+  {
+    "name": "JASCQS010000409.1",
+    "length": 221896
+  },
+  {
+    "name": "JASCQS010000410.1",
+    "length": 220538
+  },
+  {
+    "name": "JASCQS010000411.1",
+    "length": 217971
+  },
+  {
+    "name": "JASCQS010000412.1",
+    "length": 217560
+  },
+  {
+    "name": "JASCQS010000413.1",
+    "length": 216872
+  },
+  {
+    "name": "JASCQS010000414.1",
+    "length": 216712
+  },
+  {
+    "name": "JASCQS010000415.1",
+    "length": 216584
+  },
+  {
+    "name": "JASCQS010000416.1",
+    "length": 215684
+  },
+  {
+    "name": "JASCQS010000417.1",
+    "length": 214393
+  },
+  {
+    "name": "JASCQS010000418.1",
+    "length": 212579
+  },
+  {
+    "name": "JASCQS010000419.1",
+    "length": 212017
+  },
+  {
+    "name": "JASCQS010000420.1",
+    "length": 211776
+  },
+  {
+    "name": "JASCQS010000421.1",
+    "length": 208715
+  },
+  {
+    "name": "JASCQS010000422.1",
+    "length": 207857
+  },
+  {
+    "name": "JASCQS010000423.1",
+    "length": 207692
+  },
+  {
+    "name": "JASCQS010000424.1",
+    "length": 206872
+  },
+  {
+    "name": "JASCQS010000425.1",
+    "length": 206214
+  },
+  {
+    "name": "JASCQS010000426.1",
+    "length": 205746
+  },
+  {
+    "name": "JASCQS010000427.1",
+    "length": 204517
+  },
+  {
+    "name": "JASCQS010000428.1",
+    "length": 202696
+  },
+  {
+    "name": "JASCQS010000429.1",
+    "length": 202515
+  },
+  {
+    "name": "JASCQS010000430.1",
+    "length": 202244
+  },
+  {
+    "name": "JASCQS010000431.1",
+    "length": 202186
+  },
+  {
+    "name": "JASCQS010000432.1",
+    "length": 201723
+  },
+  {
+    "name": "JASCQS010000433.1",
+    "length": 199390
+  },
+  {
+    "name": "JASCQS010000434.1",
+    "length": 198575
+  },
+  {
+    "name": "JASCQS010000435.1",
+    "length": 198123
+  },
+  {
+    "name": "JASCQS010000436.1",
+    "length": 198032
+  },
+  {
+    "name": "JASCQS010000437.1",
+    "length": 196175
+  },
+  {
+    "name": "JASCQS010000438.1",
+    "length": 195651
+  },
+  {
+    "name": "JASCQS010000439.1",
+    "length": 195593
+  },
+  {
+    "name": "JASCQS010000440.1",
+    "length": 195575
+  },
+  {
+    "name": "JASCQS010000441.1",
+    "length": 195546
+  },
+  {
+    "name": "JASCQS010000442.1",
+    "length": 194920
+  },
+  {
+    "name": "JASCQS010000443.1",
+    "length": 194392
+  },
+  {
+    "name": "JASCQS010000444.1",
+    "length": 194275
+  },
+  {
+    "name": "JASCQS010000445.1",
+    "length": 194107
+  },
+  {
+    "name": "JASCQS010000446.1",
+    "length": 193733
+  },
+  {
+    "name": "JASCQS010000447.1",
+    "length": 193706
+  },
+  {
+    "name": "JASCQS010000448.1",
+    "length": 193008
+  },
+  {
+    "name": "JASCQS010000449.1",
+    "length": 192081
+  },
+  {
+    "name": "JASCQS010000450.1",
+    "length": 191484
+  },
+  {
+    "name": "JASCQS010000451.1",
+    "length": 190897
+  },
+  {
+    "name": "JASCQS010000452.1",
+    "length": 190891
+  },
+  {
+    "name": "JASCQS010000453.1",
+    "length": 189153
+  },
+  {
+    "name": "JASCQS010000454.1",
+    "length": 188888
+  },
+  {
+    "name": "JASCQS010000455.1",
+    "length": 187196
+  },
+  {
+    "name": "JASCQS010000456.1",
+    "length": 186714
+  },
+  {
+    "name": "JASCQS010000457.1",
+    "length": 185582
+  },
+  {
+    "name": "JASCQS010000458.1",
+    "length": 185401
+  },
+  {
+    "name": "JASCQS010000459.1",
+    "length": 184255
+  },
+  {
+    "name": "JASCQS010000460.1",
+    "length": 183313
+  },
+  {
+    "name": "JASCQS010000461.1",
+    "length": 182524
+  },
+  {
+    "name": "JASCQS010000462.1",
+    "length": 180201
+  },
+  {
+    "name": "JASCQS010000463.1",
+    "length": 180175
+  },
+  {
+    "name": "JASCQS010000464.1",
+    "length": 180135
+  },
+  {
+    "name": "JASCQS010000465.1",
+    "length": 179109
+  },
+  {
+    "name": "JASCQS010000466.1",
+    "length": 178725
+  },
+  {
+    "name": "JASCQS010000467.1",
+    "length": 178478
+  },
+  {
+    "name": "JASCQS010000468.1",
+    "length": 177986
+  },
+  {
+    "name": "JASCQS010000469.1",
+    "length": 177953
+  },
+  {
+    "name": "JASCQS010000470.1",
+    "length": 177836
+  },
+  {
+    "name": "JASCQS010000471.1",
+    "length": 174240
+  },
+  {
+    "name": "JASCQS010000472.1",
+    "length": 173931
+  },
+  {
+    "name": "JASCQS010000473.1",
+    "length": 172460
+  },
+  {
+    "name": "JASCQS010000474.1",
+    "length": 171769
+  },
+  {
+    "name": "JASCQS010000475.1",
+    "length": 171247
+  },
+  {
+    "name": "JASCQS010000476.1",
+    "length": 170917
+  },
+  {
+    "name": "JASCQS010000477.1",
+    "length": 170456
+  },
+  {
+    "name": "JASCQS010000478.1",
+    "length": 169745
+  },
+  {
+    "name": "JASCQS010000479.1",
+    "length": 169384
+  },
+  {
+    "name": "JASCQS010000480.1",
+    "length": 169299
+  },
+  {
+    "name": "JASCQS010000481.1",
+    "length": 169188
+  },
+  {
+    "name": "JASCQS010000482.1",
+    "length": 167842
+  },
+  {
+    "name": "JASCQS010000483.1",
+    "length": 167457
+  },
+  {
+    "name": "JASCQS010000484.1",
+    "length": 163258
+  },
+  {
+    "name": "JASCQS010000485.1",
+    "length": 162381
+  },
+  {
+    "name": "JASCQS010000486.1",
+    "length": 162052
+  },
+  {
+    "name": "JASCQS010000487.1",
+    "length": 162047
+  },
+  {
+    "name": "JASCQS010000488.1",
+    "length": 161426
+  },
+  {
+    "name": "JASCQS010000489.1",
+    "length": 161241
+  },
+  {
+    "name": "JASCQS010000490.1",
+    "length": 160832
+  },
+  {
+    "name": "JASCQS010000491.1",
+    "length": 160789
+  },
+  {
+    "name": "JASCQS010000492.1",
+    "length": 160743
+  },
+  {
+    "name": "JASCQS010000493.1",
+    "length": 159337
+  },
+  {
+    "name": "JASCQS010000494.1",
+    "length": 158933
+  },
+  {
+    "name": "JASCQS010000495.1",
+    "length": 157690
+  },
+  {
+    "name": "JASCQS010000496.1",
+    "length": 157222
+  },
+  {
+    "name": "JASCQS010000497.1",
+    "length": 156559
+  },
+  {
+    "name": "JASCQS010000498.1",
+    "length": 156533
+  },
+  {
+    "name": "JASCQS010000499.1",
+    "length": 155994
+  },
+  {
+    "name": "JASCQS010000500.1",
+    "length": 155231
+  },
+  {
+    "name": "JASCQS010000501.1",
+    "length": 154611
+  },
+  {
+    "name": "JASCQS010000502.1",
+    "length": 154510
+  },
+  {
+    "name": "JASCQS010000503.1",
+    "length": 154430
+  },
+  {
+    "name": "JASCQS010000504.1",
+    "length": 153942
+  },
+  {
+    "name": "JASCQS010000505.1",
+    "length": 153801
+  },
+  {
+    "name": "JASCQS010000506.1",
+    "length": 152625
+  },
+  {
+    "name": "JASCQS010000507.1",
+    "length": 152361
+  },
+  {
+    "name": "JASCQS010000508.1",
+    "length": 151786
+  },
+  {
+    "name": "JASCQS010000509.1",
+    "length": 151782
+  },
+  {
+    "name": "JASCQS010000510.1",
+    "length": 151112
+  },
+  {
+    "name": "JASCQS010000511.1",
+    "length": 150837
+  },
+  {
+    "name": "JASCQS010000512.1",
+    "length": 150136
+  },
+  {
+    "name": "JASCQS010000513.1",
+    "length": 150096
+  },
+  {
+    "name": "JASCQS010000514.1",
+    "length": 149343
+  },
+  {
+    "name": "JASCQS010000515.1",
+    "length": 147307
+  },
+  {
+    "name": "JASCQS010000516.1",
+    "length": 146854
+  },
+  {
+    "name": "JASCQS010000517.1",
+    "length": 146178
+  },
+  {
+    "name": "JASCQS010000518.1",
+    "length": 144912
+  },
+  {
+    "name": "JASCQS010000519.1",
+    "length": 144539
+  },
+  {
+    "name": "JASCQS010000520.1",
+    "length": 144018
+  },
+  {
+    "name": "JASCQS010000521.1",
+    "length": 142962
+  },
+  {
+    "name": "JASCQS010000522.1",
+    "length": 142772
+  },
+  {
+    "name": "JASCQS010000523.1",
+    "length": 142298
+  },
+  {
+    "name": "JASCQS010000524.1",
+    "length": 141892
+  },
+  {
+    "name": "JASCQS010000525.1",
+    "length": 141151
+  },
+  {
+    "name": "JASCQS010000526.1",
+    "length": 141128
+  },
+  {
+    "name": "JASCQS010000527.1",
+    "length": 139378
+  },
+  {
+    "name": "JASCQS010000528.1",
+    "length": 137988
+  },
+  {
+    "name": "JASCQS010000529.1",
+    "length": 137639
+  },
+  {
+    "name": "JASCQS010000530.1",
+    "length": 137175
+  },
+  {
+    "name": "JASCQS010000531.1",
+    "length": 136450
+  },
+  {
+    "name": "JASCQS010000532.1",
+    "length": 136385
+  },
+  {
+    "name": "JASCQS010000533.1",
+    "length": 135234
+  },
+  {
+    "name": "JASCQS010000534.1",
+    "length": 135171
+  },
+  {
+    "name": "JASCQS010000535.1",
+    "length": 134857
+  },
+  {
+    "name": "JASCQS010000536.1",
+    "length": 134661
+  },
+  {
+    "name": "JASCQS010000537.1",
+    "length": 134552
+  },
+  {
+    "name": "JASCQS010000538.1",
+    "length": 134072
+  },
+  {
+    "name": "JASCQS010000539.1",
+    "length": 133651
+  },
+  {
+    "name": "JASCQS010000540.1",
+    "length": 133310
+  },
+  {
+    "name": "JASCQS010000541.1",
+    "length": 133122
+  },
+  {
+    "name": "JASCQS010000542.1",
+    "length": 132799
+  },
+  {
+    "name": "JASCQS010000543.1",
+    "length": 132687
+  },
+  {
+    "name": "JASCQS010000544.1",
+    "length": 132369
+  },
+  {
+    "name": "JASCQS010000545.1",
+    "length": 132041
+  },
+  {
+    "name": "JASCQS010000546.1",
+    "length": 131800
+  },
+  {
+    "name": "JASCQS010000547.1",
+    "length": 131635
+  },
+  {
+    "name": "JASCQS010000548.1",
+    "length": 131538
+  },
+  {
+    "name": "JASCQS010000549.1",
+    "length": 131453
+  },
+  {
+    "name": "JASCQS010000550.1",
+    "length": 131308
+  },
+  {
+    "name": "JASCQS010000551.1",
+    "length": 131283
+  },
+  {
+    "name": "JASCQS010000552.1",
+    "length": 131196
+  },
+  {
+    "name": "JASCQS010000553.1",
+    "length": 130379
+  },
+  {
+    "name": "JASCQS010000554.1",
+    "length": 129630
+  },
+  {
+    "name": "JASCQS010000555.1",
+    "length": 128173
+  },
+  {
+    "name": "JASCQS010000556.1",
+    "length": 127804
+  },
+  {
+    "name": "JASCQS010000557.1",
+    "length": 126698
+  },
+  {
+    "name": "JASCQS010000558.1",
+    "length": 126420
+  },
+  {
+    "name": "JASCQS010000559.1",
+    "length": 126228
+  },
+  {
+    "name": "JASCQS010000560.1",
+    "length": 124947
+  },
+  {
+    "name": "JASCQS010000561.1",
+    "length": 124596
+  },
+  {
+    "name": "JASCQS010000562.1",
+    "length": 124471
+  },
+  {
+    "name": "JASCQS010000563.1",
+    "length": 124080
+  },
+  {
+    "name": "JASCQS010000564.1",
+    "length": 123165
+  },
+  {
+    "name": "JASCQS010000565.1",
+    "length": 122535
+  },
+  {
+    "name": "JASCQS010000566.1",
+    "length": 122130
+  },
+  {
+    "name": "JASCQS010000567.1",
+    "length": 122100
+  },
+  {
+    "name": "JASCQS010000568.1",
+    "length": 122045
+  },
+  {
+    "name": "JASCQS010000569.1",
+    "length": 120519
+  },
+  {
+    "name": "JASCQS010000570.1",
+    "length": 119225
+  },
+  {
+    "name": "JASCQS010000571.1",
+    "length": 118928
+  },
+  {
+    "name": "JASCQS010000572.1",
+    "length": 118213
+  },
+  {
+    "name": "JASCQS010000573.1",
+    "length": 118056
+  },
+  {
+    "name": "JASCQS010000574.1",
+    "length": 117068
+  },
+  {
+    "name": "JASCQS010000575.1",
+    "length": 116706
+  },
+  {
+    "name": "JASCQS010000576.1",
+    "length": 116694
+  },
+  {
+    "name": "JASCQS010000577.1",
+    "length": 116675
+  },
+  {
+    "name": "JASCQS010000578.1",
+    "length": 116457
+  },
+  {
+    "name": "JASCQS010000579.1",
+    "length": 115973
+  },
+  {
+    "name": "JASCQS010000580.1",
+    "length": 115921
+  },
+  {
+    "name": "JASCQS010000581.1",
+    "length": 115720
+  },
+  {
+    "name": "JASCQS010000582.1",
+    "length": 115497
+  },
+  {
+    "name": "JASCQS010000583.1",
+    "length": 115104
+  },
+  {
+    "name": "JASCQS010000584.1",
+    "length": 113679
+  },
+  {
+    "name": "JASCQS010000585.1",
+    "length": 113508
+  },
+  {
+    "name": "JASCQS010000586.1",
+    "length": 112261
+  },
+  {
+    "name": "JASCQS010000587.1",
+    "length": 111974
+  },
+  {
+    "name": "JASCQS010000588.1",
+    "length": 111888
+  },
+  {
+    "name": "JASCQS010000589.1",
+    "length": 111235
+  },
+  {
+    "name": "JASCQS010000590.1",
+    "length": 110906
+  },
+  {
+    "name": "JASCQS010000591.1",
+    "length": 110005
+  },
+  {
+    "name": "JASCQS010000592.1",
+    "length": 109845
+  },
+  {
+    "name": "JASCQS010000593.1",
+    "length": 108685
+  },
+  {
+    "name": "JASCQS010000594.1",
+    "length": 108235
+  },
+  {
+    "name": "JASCQS010000595.1",
+    "length": 108220
+  },
+  {
+    "name": "JASCQS010000596.1",
+    "length": 108162
+  },
+  {
+    "name": "JASCQS010000597.1",
+    "length": 108091
+  },
+  {
+    "name": "JASCQS010000598.1",
+    "length": 108009
+  },
+  {
+    "name": "JASCQS010000599.1",
+    "length": 107585
+  },
+  {
+    "name": "JASCQS010000600.1",
+    "length": 107091
+  },
+  {
+    "name": "JASCQS010000601.1",
+    "length": 106439
+  },
+  {
+    "name": "JASCQS010000602.1",
+    "length": 106367
+  },
+  {
+    "name": "JASCQS010000603.1",
+    "length": 106305
+  },
+  {
+    "name": "JASCQS010000604.1",
+    "length": 105389
+  },
+  {
+    "name": "JASCQS010000605.1",
+    "length": 104987
+  },
+  {
+    "name": "JASCQS010000606.1",
+    "length": 104025
+  },
+  {
+    "name": "JASCQS010000607.1",
+    "length": 102768
+  },
+  {
+    "name": "JASCQS010000608.1",
+    "length": 102733
+  },
+  {
+    "name": "JASCQS010000609.1",
+    "length": 102290
+  },
+  {
+    "name": "JASCQS010000610.1",
+    "length": 102048
+  },
+  {
+    "name": "JASCQS010000611.1",
+    "length": 101252
+  },
+  {
+    "name": "JASCQS010000612.1",
+    "length": 100668
+  },
+  {
+    "name": "JASCQS010000613.1",
+    "length": 100474
+  },
+  {
+    "name": "JASCQS010000614.1",
+    "length": 100267
+  },
+  {
+    "name": "JASCQS010000615.1",
+    "length": 100260
+  },
+  {
+    "name": "JASCQS010000616.1",
+    "length": 100248
+  },
+  {
+    "name": "JASCQS010000617.1",
+    "length": 99999
+  },
+  {
+    "name": "JASCQS010000618.1",
+    "length": 99596
+  },
+  {
+    "name": "JASCQS010000619.1",
+    "length": 99441
+  },
+  {
+    "name": "JASCQS010000620.1",
+    "length": 98684
+  },
+  {
+    "name": "JASCQS010000621.1",
+    "length": 98493
+  },
+  {
+    "name": "JASCQS010000622.1",
+    "length": 97814
+  },
+  {
+    "name": "JASCQS010000623.1",
+    "length": 97707
+  },
+  {
+    "name": "JASCQS010000624.1",
+    "length": 97535
+  },
+  {
+    "name": "JASCQS010000625.1",
+    "length": 97432
+  },
+  {
+    "name": "JASCQS010000626.1",
+    "length": 97316
+  },
+  {
+    "name": "JASCQS010000627.1",
+    "length": 97312
+  },
+  {
+    "name": "JASCQS010000628.1",
+    "length": 96470
+  },
+  {
+    "name": "JASCQS010000629.1",
+    "length": 95377
+  },
+  {
+    "name": "JASCQS010000630.1",
+    "length": 95243
+  },
+  {
+    "name": "JASCQS010000631.1",
+    "length": 94559
+  },
+  {
+    "name": "JASCQS010000632.1",
+    "length": 92936
+  },
+  {
+    "name": "JASCQS010000633.1",
+    "length": 92250
+  },
+  {
+    "name": "JASCQS010000634.1",
+    "length": 92212
+  },
+  {
+    "name": "JASCQS010000635.1",
+    "length": 92104
+  },
+  {
+    "name": "JASCQS010000636.1",
+    "length": 91762
+  },
+  {
+    "name": "JASCQS010000637.1",
+    "length": 91699
+  },
+  {
+    "name": "JASCQS010000638.1",
+    "length": 91415
+  },
+  {
+    "name": "JASCQS010000639.1",
+    "length": 90381
+  },
+  {
+    "name": "JASCQS010000640.1",
+    "length": 90210
+  },
+  {
+    "name": "JASCQS010000641.1",
+    "length": 90033
+  },
+  {
+    "name": "JASCQS010000642.1",
+    "length": 89985
+  },
+  {
+    "name": "JASCQS010000643.1",
+    "length": 89845
+  },
+  {
+    "name": "JASCQS010000644.1",
+    "length": 89556
+  },
+  {
+    "name": "JASCQS010000645.1",
+    "length": 89523
+  },
+  {
+    "name": "JASCQS010000646.1",
+    "length": 89243
+  },
+  {
+    "name": "JASCQS010000647.1",
+    "length": 88711
+  },
+  {
+    "name": "JASCQS010000648.1",
+    "length": 87775
+  },
+  {
+    "name": "JASCQS010000649.1",
+    "length": 87543
+  },
+  {
+    "name": "JASCQS010000650.1",
+    "length": 87529
+  },
+  {
+    "name": "JASCQS010000651.1",
+    "length": 87419
+  },
+  {
+    "name": "JASCQS010000652.1",
+    "length": 87419
+  },
+  {
+    "name": "JASCQS010000653.1",
+    "length": 87283
+  },
+  {
+    "name": "JASCQS010000654.1",
+    "length": 87138
+  },
+  {
+    "name": "JASCQS010000655.1",
+    "length": 86083
+  },
+  {
+    "name": "JASCQS010000656.1",
+    "length": 86003
+  },
+  {
+    "name": "JASCQS010000657.1",
+    "length": 85647
+  },
+  {
+    "name": "JASCQS010000658.1",
+    "length": 85592
+  },
+  {
+    "name": "JASCQS010000659.1",
+    "length": 85147
+  },
+  {
+    "name": "JASCQS010000660.1",
+    "length": 85053
+  },
+  {
+    "name": "JASCQS010000661.1",
+    "length": 84747
+  },
+  {
+    "name": "JASCQS010000662.1",
+    "length": 84580
+  },
+  {
+    "name": "JASCQS010000663.1",
+    "length": 83855
+  },
+  {
+    "name": "JASCQS010000664.1",
+    "length": 83565
+  },
+  {
+    "name": "JASCQS010000665.1",
+    "length": 83047
+  },
+  {
+    "name": "JASCQS010000666.1",
+    "length": 81842
+  },
+  {
+    "name": "JASCQS010000667.1",
+    "length": 81800
+  },
+  {
+    "name": "JASCQS010000668.1",
+    "length": 80810
+  },
+  {
+    "name": "JASCQS010000669.1",
+    "length": 80427
+  },
+  {
+    "name": "JASCQS010000670.1",
+    "length": 80201
+  },
+  {
+    "name": "JASCQS010000671.1",
+    "length": 79850
+  },
+  {
+    "name": "JASCQS010000672.1",
+    "length": 79397
+  },
+  {
+    "name": "JASCQS010000673.1",
+    "length": 78368
+  },
+  {
+    "name": "JASCQS010000674.1",
+    "length": 77968
+  },
+  {
+    "name": "JASCQS010000675.1",
+    "length": 77723
+  },
+  {
+    "name": "JASCQS010000676.1",
+    "length": 77660
+  },
+  {
+    "name": "JASCQS010000677.1",
+    "length": 76976
+  },
+  {
+    "name": "JASCQS010000678.1",
+    "length": 75909
+  },
+  {
+    "name": "JASCQS010000679.1",
+    "length": 75473
+  },
+  {
+    "name": "JASCQS010000680.1",
+    "length": 75385
+  },
+  {
+    "name": "JASCQS010000681.1",
+    "length": 75340
+  },
+  {
+    "name": "JASCQS010000682.1",
+    "length": 75198
+  },
+  {
+    "name": "JASCQS010000683.1",
+    "length": 75117
+  },
+  {
+    "name": "JASCQS010000684.1",
+    "length": 74541
+  },
+  {
+    "name": "JASCQS010000685.1",
+    "length": 74142
+  },
+  {
+    "name": "JASCQS010000686.1",
+    "length": 74132
+  },
+  {
+    "name": "JASCQS010000687.1",
+    "length": 73945
+  },
+  {
+    "name": "JASCQS010000688.1",
+    "length": 73857
+  },
+  {
+    "name": "JASCQS010000689.1",
+    "length": 73579
+  },
+  {
+    "name": "JASCQS010000690.1",
+    "length": 73575
+  },
+  {
+    "name": "JASCQS010000691.1",
+    "length": 73569
+  },
+  {
+    "name": "JASCQS010000692.1",
+    "length": 72771
+  },
+  {
+    "name": "JASCQS010000693.1",
+    "length": 72577
+  },
+  {
+    "name": "JASCQS010000694.1",
+    "length": 71914
+  },
+  {
+    "name": "JASCQS010000695.1",
+    "length": 71485
+  },
+  {
+    "name": "JASCQS010000696.1",
+    "length": 71450
+  },
+  {
+    "name": "JASCQS010000697.1",
+    "length": 71290
+  },
+  {
+    "name": "JASCQS010000698.1",
+    "length": 70974
+  },
+  {
+    "name": "JASCQS010000699.1",
+    "length": 70953
+  },
+  {
+    "name": "JASCQS010000700.1",
+    "length": 70550
+  },
+  {
+    "name": "JASCQS010000701.1",
+    "length": 69679
+  },
+  {
+    "name": "JASCQS010000702.1",
+    "length": 69487
+  },
+  {
+    "name": "JASCQS010000703.1",
+    "length": 69378
+  },
+  {
+    "name": "JASCQS010000704.1",
+    "length": 69232
+  },
+  {
+    "name": "JASCQS010000705.1",
+    "length": 69214
+  },
+  {
+    "name": "JASCQS010000706.1",
+    "length": 68806
+  },
+  {
+    "name": "JASCQS010000707.1",
+    "length": 68141
+  },
+  {
+    "name": "JASCQS010000708.1",
+    "length": 68109
+  },
+  {
+    "name": "JASCQS010000709.1",
+    "length": 68053
+  },
+  {
+    "name": "JASCQS010000710.1",
+    "length": 67665
+  },
+  {
+    "name": "JASCQS010000711.1",
+    "length": 67652
+  },
+  {
+    "name": "JASCQS010000712.1",
+    "length": 67295
+  },
+  {
+    "name": "JASCQS010000713.1",
+    "length": 67274
+  },
+  {
+    "name": "JASCQS010000714.1",
+    "length": 67034
+  },
+  {
+    "name": "JASCQS010000715.1",
+    "length": 66330
+  },
+  {
+    "name": "JASCQS010000716.1",
+    "length": 66323
+  },
+  {
+    "name": "JASCQS010000717.1",
+    "length": 66297
+  },
+  {
+    "name": "JASCQS010000718.1",
+    "length": 66110
+  },
+  {
+    "name": "JASCQS010000719.1",
+    "length": 65974
+  },
+  {
+    "name": "JASCQS010000720.1",
+    "length": 65531
+  },
+  {
+    "name": "JASCQS010000721.1",
+    "length": 65416
+  },
+  {
+    "name": "JASCQS010000722.1",
+    "length": 65296
+  },
+  {
+    "name": "JASCQS010000723.1",
+    "length": 65058
+  },
+  {
+    "name": "JASCQS010000724.1",
+    "length": 64982
+  },
+  {
+    "name": "JASCQS010000725.1",
+    "length": 64419
+  },
+  {
+    "name": "JASCQS010000726.1",
+    "length": 64416
+  },
+  {
+    "name": "JASCQS010000727.1",
+    "length": 64259
+  },
+  {
+    "name": "JASCQS010000728.1",
+    "length": 64067
+  },
+  {
+    "name": "JASCQS010000729.1",
+    "length": 63760
+  },
+  {
+    "name": "JASCQS010000730.1",
+    "length": 63548
+  },
+  {
+    "name": "JASCQS010000731.1",
+    "length": 63242
+  },
+  {
+    "name": "JASCQS010000732.1",
+    "length": 62923
+  },
+  {
+    "name": "JASCQS010000733.1",
+    "length": 62803
+  },
+  {
+    "name": "JASCQS010000734.1",
+    "length": 62759
+  },
+  {
+    "name": "JASCQS010000735.1",
+    "length": 62600
+  },
+  {
+    "name": "JASCQS010000736.1",
+    "length": 62508
+  },
+  {
+    "name": "JASCQS010000737.1",
+    "length": 61426
+  },
+  {
+    "name": "JASCQS010000738.1",
+    "length": 61232
+  },
+  {
+    "name": "JASCQS010000739.1",
+    "length": 61141
+  },
+  {
+    "name": "JASCQS010000740.1",
+    "length": 60944
+  },
+  {
+    "name": "JASCQS010000741.1",
+    "length": 60578
+  },
+  {
+    "name": "JASCQS010000742.1",
+    "length": 59891
+  },
+  {
+    "name": "JASCQS010000743.1",
+    "length": 59659
+  },
+  {
+    "name": "JASCQS010000744.1",
+    "length": 59650
+  },
+  {
+    "name": "JASCQS010000745.1",
+    "length": 59055
+  },
+  {
+    "name": "JASCQS010000746.1",
+    "length": 58802
+  },
+  {
+    "name": "JASCQS010000747.1",
+    "length": 58636
+  },
+  {
+    "name": "JASCQS010000748.1",
+    "length": 58524
+  },
+  {
+    "name": "JASCQS010000749.1",
+    "length": 58430
+  },
+  {
+    "name": "JASCQS010000750.1",
+    "length": 58257
+  },
+  {
+    "name": "JASCQS010000751.1",
+    "length": 57850
+  },
+  {
+    "name": "JASCQS010000752.1",
+    "length": 57842
+  },
+  {
+    "name": "JASCQS010000753.1",
+    "length": 57770
+  },
+  {
+    "name": "JASCQS010000754.1",
+    "length": 57728
+  },
+  {
+    "name": "JASCQS010000755.1",
+    "length": 57513
+  },
+  {
+    "name": "JASCQS010000756.1",
+    "length": 57508
+  },
+  {
+    "name": "JASCQS010000757.1",
+    "length": 57352
+  },
+  {
+    "name": "JASCQS010000758.1",
+    "length": 56909
+  },
+  {
+    "name": "JASCQS010000759.1",
+    "length": 56884
+  },
+  {
+    "name": "JASCQS010000760.1",
+    "length": 56021
+  },
+  {
+    "name": "JASCQS010000761.1",
+    "length": 55948
+  },
+  {
+    "name": "JASCQS010000762.1",
+    "length": 55936
+  },
+  {
+    "name": "JASCQS010000763.1",
+    "length": 55862
+  },
+  {
+    "name": "JASCQS010000764.1",
+    "length": 55584
+  },
+  {
+    "name": "JASCQS010000765.1",
+    "length": 55501
+  },
+  {
+    "name": "JASCQS010000766.1",
+    "length": 55267
+  },
+  {
+    "name": "JASCQS010000767.1",
+    "length": 55146
+  },
+  {
+    "name": "JASCQS010000768.1",
+    "length": 55035
+  },
+  {
+    "name": "JASCQS010000769.1",
+    "length": 54926
+  },
+  {
+    "name": "JASCQS010000770.1",
+    "length": 54878
+  },
+  {
+    "name": "JASCQS010000771.1",
+    "length": 53998
+  },
+  {
+    "name": "JASCQS010000772.1",
+    "length": 53907
+  },
+  {
+    "name": "JASCQS010000773.1",
+    "length": 53896
+  },
+  {
+    "name": "JASCQS010000774.1",
+    "length": 53858
+  },
+  {
+    "name": "JASCQS010000775.1",
+    "length": 53660
+  },
+  {
+    "name": "JASCQS010000776.1",
+    "length": 53434
+  },
+  {
+    "name": "JASCQS010000777.1",
+    "length": 53190
+  },
+  {
+    "name": "JASCQS010000778.1",
+    "length": 52852
+  },
+  {
+    "name": "JASCQS010000779.1",
+    "length": 52790
+  },
+  {
+    "name": "JASCQS010000780.1",
+    "length": 52778
+  },
+  {
+    "name": "JASCQS010000781.1",
+    "length": 52312
+  },
+  {
+    "name": "JASCQS010000782.1",
+    "length": 52149
+  },
+  {
+    "name": "JASCQS010000783.1",
+    "length": 52091
+  },
+  {
+    "name": "JASCQS010000784.1",
+    "length": 51853
+  },
+  {
+    "name": "JASCQS010000785.1",
+    "length": 51574
+  },
+  {
+    "name": "JASCQS010000786.1",
+    "length": 51485
+  },
+  {
+    "name": "JASCQS010000787.1",
+    "length": 51103
+  },
+  {
+    "name": "JASCQS010000788.1",
+    "length": 50869
+  },
+  {
+    "name": "JASCQS010000789.1",
+    "length": 50695
+  },
+  {
+    "name": "JASCQS010000790.1",
+    "length": 50558
+  },
+  {
+    "name": "JASCQS010000791.1",
+    "length": 50555
+  },
+  {
+    "name": "JASCQS010000792.1",
+    "length": 50353
+  },
+  {
+    "name": "JASCQS010000793.1",
+    "length": 50353
+  },
+  {
+    "name": "JASCQS010000794.1",
+    "length": 50077
+  },
+  {
+    "name": "JASCQS010000795.1",
+    "length": 50040
+  },
+  {
+    "name": "JASCQS010000796.1",
+    "length": 49694
+  },
+  {
+    "name": "JASCQS010000797.1",
+    "length": 49666
+  },
+  {
+    "name": "JASCQS010000798.1",
+    "length": 49488
+  },
+  {
+    "name": "JASCQS010000799.1",
+    "length": 49160
+  },
+  {
+    "name": "JASCQS010000800.1",
+    "length": 49132
+  },
+  {
+    "name": "JASCQS010000801.1",
+    "length": 49070
+  },
+  {
+    "name": "JASCQS010000802.1",
+    "length": 48702
+  },
+  {
+    "name": "JASCQS010000803.1",
+    "length": 48573
+  },
+  {
+    "name": "JASCQS010000804.1",
+    "length": 48392
+  },
+  {
+    "name": "JASCQS010000805.1",
+    "length": 47655
+  },
+  {
+    "name": "JASCQS010000806.1",
+    "length": 47540
+  },
+  {
+    "name": "JASCQS010000807.1",
+    "length": 47367
+  },
+  {
+    "name": "JASCQS010000808.1",
+    "length": 47029
+  },
+  {
+    "name": "JASCQS010000809.1",
+    "length": 46710
+  },
+  {
+    "name": "JASCQS010000810.1",
+    "length": 46519
+  },
+  {
+    "name": "JASCQS010000811.1",
+    "length": 46422
+  },
+  {
+    "name": "JASCQS010000812.1",
+    "length": 46418
+  },
+  {
+    "name": "JASCQS010000813.1",
+    "length": 46407
+  },
+  {
+    "name": "JASCQS010000814.1",
+    "length": 46145
+  },
+  {
+    "name": "JASCQS010000815.1",
+    "length": 45842
+  },
+  {
+    "name": "JASCQS010000816.1",
+    "length": 45382
+  },
+  {
+    "name": "JASCQS010000817.1",
+    "length": 45285
+  },
+  {
+    "name": "JASCQS010000818.1",
+    "length": 45203
+  },
+  {
+    "name": "JASCQS010000819.1",
+    "length": 45073
+  },
+  {
+    "name": "JASCQS010000820.1",
+    "length": 45059
+  },
+  {
+    "name": "JASCQS010000821.1",
+    "length": 44964
+  },
+  {
+    "name": "JASCQS010000822.1",
+    "length": 44922
+  },
+  {
+    "name": "JASCQS010000823.1",
+    "length": 44494
+  },
+  {
+    "name": "JASCQS010000824.1",
+    "length": 44422
+  },
+  {
+    "name": "JASCQS010000825.1",
+    "length": 44419
+  },
+  {
+    "name": "JASCQS010000826.1",
+    "length": 44348
+  },
+  {
+    "name": "JASCQS010000827.1",
+    "length": 44000
+  },
+  {
+    "name": "JASCQS010000828.1",
+    "length": 43964
+  },
+  {
+    "name": "JASCQS010000829.1",
+    "length": 43866
+  },
+  {
+    "name": "JASCQS010000830.1",
+    "length": 43764
+  },
+  {
+    "name": "JASCQS010000831.1",
+    "length": 43507
+  },
+  {
+    "name": "JASCQS010000832.1",
+    "length": 43432
+  },
+  {
+    "name": "JASCQS010000833.1",
+    "length": 42491
+  },
+  {
+    "name": "JASCQS010000834.1",
+    "length": 42421
+  },
+  {
+    "name": "JASCQS010000835.1",
+    "length": 42413
+  },
+  {
+    "name": "JASCQS010000836.1",
+    "length": 42248
+  },
+  {
+    "name": "JASCQS010000837.1",
+    "length": 41837
+  },
+  {
+    "name": "JASCQS010000838.1",
+    "length": 41696
+  },
+  {
+    "name": "JASCQS010000839.1",
+    "length": 41615
+  },
+  {
+    "name": "JASCQS010000840.1",
+    "length": 41552
+  },
+  {
+    "name": "JASCQS010000841.1",
+    "length": 41506
+  },
+  {
+    "name": "JASCQS010000842.1",
+    "length": 41497
+  },
+  {
+    "name": "JASCQS010000843.1",
+    "length": 41188
+  },
+  {
+    "name": "JASCQS010000844.1",
+    "length": 40457
+  },
+  {
+    "name": "JASCQS010000845.1",
+    "length": 40236
+  },
+  {
+    "name": "JASCQS010000846.1",
+    "length": 40002
+  },
+  {
+    "name": "JASCQS010000847.1",
+    "length": 39741
+  },
+  {
+    "name": "JASCQS010000848.1",
+    "length": 39559
+  },
+  {
+    "name": "JASCQS010000849.1",
+    "length": 39386
+  },
+  {
+    "name": "JASCQS010000850.1",
+    "length": 39288
+  },
+  {
+    "name": "JASCQS010000851.1",
+    "length": 39285
+  },
+  {
+    "name": "JASCQS010000852.1",
+    "length": 39239
+  },
+  {
+    "name": "JASCQS010000853.1",
+    "length": 39213
+  },
+  {
+    "name": "JASCQS010000854.1",
+    "length": 39043
+  },
+  {
+    "name": "JASCQS010000855.1",
+    "length": 38995
+  },
+  {
+    "name": "JASCQS010000856.1",
+    "length": 38932
+  },
+  {
+    "name": "JASCQS010000857.1",
+    "length": 38831
+  },
+  {
+    "name": "JASCQS010000858.1",
+    "length": 38319
+  },
+  {
+    "name": "JASCQS010000859.1",
+    "length": 37978
+  },
+  {
+    "name": "JASCQS010000860.1",
+    "length": 37906
+  },
+  {
+    "name": "JASCQS010000861.1",
+    "length": 37892
+  },
+  {
+    "name": "JASCQS010000862.1",
+    "length": 37432
+  },
+  {
+    "name": "JASCQS010000863.1",
+    "length": 37407
+  },
+  {
+    "name": "JASCQS010000864.1",
+    "length": 37326
+  },
+  {
+    "name": "JASCQS010000865.1",
+    "length": 37144
+  },
+  {
+    "name": "JASCQS010000866.1",
+    "length": 36899
+  },
+  {
+    "name": "JASCQS010000867.1",
+    "length": 36821
+  },
+  {
+    "name": "JASCQS010000868.1",
+    "length": 36285
+  },
+  {
+    "name": "JASCQS010000869.1",
+    "length": 36191
+  },
+  {
+    "name": "JASCQS010000870.1",
+    "length": 35838
+  },
+  {
+    "name": "JASCQS010000871.1",
+    "length": 35788
+  },
+  {
+    "name": "JASCQS010000872.1",
+    "length": 35634
+  },
+  {
+    "name": "JASCQS010000873.1",
+    "length": 35340
+  },
+  {
+    "name": "JASCQS010000874.1",
+    "length": 35318
+  },
+  {
+    "name": "JASCQS010000875.1",
+    "length": 35274
+  },
+  {
+    "name": "JASCQS010000876.1",
+    "length": 35263
+  },
+  {
+    "name": "JASCQS010000877.1",
+    "length": 35213
+  },
+  {
+    "name": "JASCQS010000878.1",
+    "length": 35189
+  },
+  {
+    "name": "JASCQS010000879.1",
+    "length": 34950
+  },
+  {
+    "name": "JASCQS010000880.1",
+    "length": 34893
+  },
+  {
+    "name": "JASCQS010000881.1",
+    "length": 34694
+  },
+  {
+    "name": "JASCQS010000882.1",
+    "length": 34326
+  },
+  {
+    "name": "JASCQS010000883.1",
+    "length": 34218
+  },
+  {
+    "name": "JASCQS010000884.1",
+    "length": 34142
+  },
+  {
+    "name": "JASCQS010000885.1",
+    "length": 33886
+  },
+  {
+    "name": "JASCQS010000886.1",
+    "length": 33736
+  },
+  {
+    "name": "JASCQS010000887.1",
+    "length": 33668
+  },
+  {
+    "name": "JASCQS010000888.1",
+    "length": 33659
+  },
+  {
+    "name": "JASCQS010000889.1",
+    "length": 33604
+  },
+  {
+    "name": "JASCQS010000890.1",
+    "length": 33600
+  },
+  {
+    "name": "JASCQS010000891.1",
+    "length": 33567
+  },
+  {
+    "name": "JASCQS010000892.1",
+    "length": 33538
+  },
+  {
+    "name": "JASCQS010000893.1",
+    "length": 33525
+  },
+  {
+    "name": "JASCQS010000894.1",
+    "length": 33456
+  },
+  {
+    "name": "JASCQS010000895.1",
+    "length": 33393
+  },
+  {
+    "name": "JASCQS010000896.1",
+    "length": 32917
+  },
+  {
+    "name": "JASCQS010000897.1",
+    "length": 32904
+  },
+  {
+    "name": "JASCQS010000898.1",
+    "length": 32865
+  },
+  {
+    "name": "JASCQS010000899.1",
+    "length": 32770
+  },
+  {
+    "name": "JASCQS010000900.1",
+    "length": 32733
+  },
+  {
+    "name": "JASCQS010000901.1",
+    "length": 32606
+  },
+  {
+    "name": "JASCQS010000902.1",
+    "length": 32476
+  },
+  {
+    "name": "JASCQS010000903.1",
+    "length": 32383
+  },
+  {
+    "name": "JASCQS010000904.1",
+    "length": 32324
+  },
+  {
+    "name": "JASCQS010000905.1",
+    "length": 32262
+  },
+  {
+    "name": "JASCQS010000906.1",
+    "length": 32262
+  },
+  {
+    "name": "JASCQS010000907.1",
+    "length": 32254
+  },
+  {
+    "name": "JASCQS010000908.1",
+    "length": 32244
+  },
+  {
+    "name": "JASCQS010000909.1",
+    "length": 32185
+  },
+  {
+    "name": "JASCQS010000910.1",
+    "length": 32141
+  },
+  {
+    "name": "JASCQS010000911.1",
+    "length": 31641
+  },
+  {
+    "name": "JASCQS010000912.1",
+    "length": 31557
+  },
+  {
+    "name": "JASCQS010000913.1",
+    "length": 31215
+  },
+  {
+    "name": "JASCQS010000914.1",
+    "length": 31204
+  },
+  {
+    "name": "JASCQS010000915.1",
+    "length": 31201
+  },
+  {
+    "name": "JASCQS010000916.1",
+    "length": 31183
+  },
+  {
+    "name": "JASCQS010000917.1",
+    "length": 31145
+  },
+  {
+    "name": "JASCQS010000918.1",
+    "length": 31040
+  },
+  {
+    "name": "JASCQS010000919.1",
+    "length": 30956
+  },
+  {
+    "name": "JASCQS010000920.1",
+    "length": 30880
+  },
+  {
+    "name": "JASCQS010000921.1",
+    "length": 30807
+  },
+  {
+    "name": "JASCQS010000922.1",
+    "length": 30790
+  },
+  {
+    "name": "JASCQS010000923.1",
+    "length": 30635
+  },
+  {
+    "name": "JASCQS010000924.1",
+    "length": 30508
+  },
+  {
+    "name": "JASCQS010000925.1",
+    "length": 30496
+  },
+  {
+    "name": "JASCQS010000926.1",
+    "length": 30423
+  },
+  {
+    "name": "JASCQS010000927.1",
+    "length": 30347
+  },
+  {
+    "name": "JASCQS010000928.1",
+    "length": 30289
+  },
+  {
+    "name": "JASCQS010000929.1",
+    "length": 30098
+  },
+  {
+    "name": "JASCQS010000930.1",
+    "length": 29977
+  },
+  {
+    "name": "JASCQS010000931.1",
+    "length": 29695
+  },
+  {
+    "name": "JASCQS010000932.1",
+    "length": 29662
+  },
+  {
+    "name": "JASCQS010000933.1",
+    "length": 29515
+  },
+  {
+    "name": "JASCQS010000934.1",
+    "length": 29500
+  },
+  {
+    "name": "JASCQS010000935.1",
+    "length": 29326
+  },
+  {
+    "name": "JASCQS010000936.1",
+    "length": 29312
+  },
+  {
+    "name": "JASCQS010000937.1",
+    "length": 29235
+  },
+  {
+    "name": "JASCQS010000938.1",
+    "length": 29222
+  },
+  {
+    "name": "JASCQS010000939.1",
+    "length": 29103
+  },
+  {
+    "name": "JASCQS010000940.1",
+    "length": 29002
+  },
+  {
+    "name": "JASCQS010000941.1",
+    "length": 28777
+  },
+  {
+    "name": "JASCQS010000942.1",
+    "length": 28763
+  },
+  {
+    "name": "JASCQS010000943.1",
+    "length": 28682
+  },
+  {
+    "name": "JASCQS010000944.1",
+    "length": 28619
+  },
+  {
+    "name": "JASCQS010000945.1",
+    "length": 28423
+  },
+  {
+    "name": "JASCQS010000946.1",
+    "length": 28379
+  },
+  {
+    "name": "JASCQS010000947.1",
+    "length": 28131
+  },
+  {
+    "name": "JASCQS010000948.1",
+    "length": 27976
+  },
+  {
+    "name": "JASCQS010000949.1",
+    "length": 27940
+  },
+  {
+    "name": "JASCQS010000950.1",
+    "length": 27810
+  },
+  {
+    "name": "JASCQS010000951.1",
+    "length": 27610
+  },
+  {
+    "name": "JASCQS010000952.1",
+    "length": 27565
+  },
+  {
+    "name": "JASCQS010000953.1",
+    "length": 27468
+  },
+  {
+    "name": "JASCQS010000954.1",
+    "length": 27441
+  },
+  {
+    "name": "JASCQS010000955.1",
+    "length": 27377
+  },
+  {
+    "name": "JASCQS010000956.1",
+    "length": 27360
+  },
+  {
+    "name": "JASCQS010000957.1",
+    "length": 27355
+  },
+  {
+    "name": "JASCQS010000958.1",
+    "length": 27297
+  },
+  {
+    "name": "JASCQS010000959.1",
+    "length": 27267
+  },
+  {
+    "name": "JASCQS010000960.1",
+    "length": 27205
+  },
+  {
+    "name": "JASCQS010000961.1",
+    "length": 27035
+  },
+  {
+    "name": "JASCQS010000962.1",
+    "length": 27025
+  },
+  {
+    "name": "JASCQS010000963.1",
+    "length": 26958
+  },
+  {
+    "name": "JASCQS010000964.1",
+    "length": 26858
+  },
+  {
+    "name": "JASCQS010000965.1",
+    "length": 26809
+  },
+  {
+    "name": "JASCQS010000966.1",
+    "length": 26800
+  },
+  {
+    "name": "JASCQS010000967.1",
+    "length": 26775
+  },
+  {
+    "name": "JASCQS010000968.1",
+    "length": 26732
+  },
+  {
+    "name": "JASCQS010000969.1",
+    "length": 26729
+  },
+  {
+    "name": "JASCQS010000970.1",
+    "length": 26500
+  },
+  {
+    "name": "JASCQS010000971.1",
+    "length": 26295
+  },
+  {
+    "name": "JASCQS010000972.1",
+    "length": 26227
+  },
+  {
+    "name": "JASCQS010000973.1",
+    "length": 26165
+  },
+  {
+    "name": "JASCQS010000974.1",
+    "length": 26096
+  },
+  {
+    "name": "JASCQS010000975.1",
+    "length": 26019
+  },
+  {
+    "name": "JASCQS010000976.1",
+    "length": 25973
+  },
+  {
+    "name": "JASCQS010000977.1",
+    "length": 25958
+  },
+  {
+    "name": "JASCQS010000978.1",
+    "length": 25916
+  },
+  {
+    "name": "JASCQS010000979.1",
+    "length": 25769
+  },
+  {
+    "name": "JASCQS010000980.1",
+    "length": 25760
+  },
+  {
+    "name": "JASCQS010000981.1",
+    "length": 25720
+  },
+  {
+    "name": "JASCQS010000982.1",
+    "length": 25642
+  },
+  {
+    "name": "JASCQS010000983.1",
+    "length": 25625
+  },
+  {
+    "name": "JASCQS010000984.1",
+    "length": 25278
+  },
+  {
+    "name": "JASCQS010000985.1",
+    "length": 25247
+  },
+  {
+    "name": "JASCQS010000986.1",
+    "length": 24969
+  },
+  {
+    "name": "JASCQS010000987.1",
+    "length": 24959
+  },
+  {
+    "name": "JASCQS010000988.1",
+    "length": 24952
+  },
+  {
+    "name": "JASCQS010000989.1",
+    "length": 24941
+  },
+  {
+    "name": "JASCQS010000990.1",
+    "length": 24908
+  },
+  {
+    "name": "JASCQS010000991.1",
+    "length": 24851
+  },
+  {
+    "name": "JASCQS010000992.1",
+    "length": 24664
+  },
+  {
+    "name": "JASCQS010000993.1",
+    "length": 24573
+  },
+  {
+    "name": "JASCQS010000994.1",
+    "length": 24565
+  },
+  {
+    "name": "JASCQS010000995.1",
+    "length": 24509
+  },
+  {
+    "name": "JASCQS010000996.1",
+    "length": 24458
+  },
+  {
+    "name": "JASCQS010000997.1",
+    "length": 24448
+  },
+  {
+    "name": "JASCQS010000998.1",
+    "length": 24419
+  },
+  {
+    "name": "JASCQS010000999.1",
+    "length": 24417
+  },
+  {
+    "name": "JASCQS010001000.1",
+    "length": 24349
+  },
+  {
+    "name": "JASCQS010001001.1",
+    "length": 24328
+  },
+  {
+    "name": "JASCQS010001002.1",
+    "length": 24147
+  },
+  {
+    "name": "JASCQS010001003.1",
+    "length": 24075
+  },
+  {
+    "name": "JASCQS010001004.1",
+    "length": 23998
+  },
+  {
+    "name": "JASCQS010001005.1",
+    "length": 23900
+  },
+  {
+    "name": "JASCQS010001006.1",
+    "length": 23835
+  },
+  {
+    "name": "JASCQS010001007.1",
+    "length": 23822
+  },
+  {
+    "name": "JASCQS010001008.1",
+    "length": 23779
+  },
+  {
+    "name": "JASCQS010001009.1",
+    "length": 23651
+  },
+  {
+    "name": "JASCQS010001010.1",
+    "length": 23314
+  },
+  {
+    "name": "JASCQS010001011.1",
+    "length": 23201
+  },
+  {
+    "name": "JASCQS010001012.1",
+    "length": 22963
+  },
+  {
+    "name": "JASCQS010001013.1",
+    "length": 22940
+  },
+  {
+    "name": "JASCQS010001014.1",
+    "length": 22863
+  },
+  {
+    "name": "JASCQS010001015.1",
+    "length": 22786
+  },
+  {
+    "name": "JASCQS010001016.1",
+    "length": 22776
+  },
+  {
+    "name": "JASCQS010001017.1",
+    "length": 22627
+  },
+  {
+    "name": "JASCQS010001018.1",
+    "length": 22616
+  },
+  {
+    "name": "JASCQS010001019.1",
+    "length": 22604
+  },
+  {
+    "name": "JASCQS010001020.1",
+    "length": 22577
+  },
+  {
+    "name": "JASCQS010001021.1",
+    "length": 22471
+  },
+  {
+    "name": "JASCQS010001022.1",
+    "length": 22395
+  },
+  {
+    "name": "JASCQS010001023.1",
+    "length": 22388
+  },
+  {
+    "name": "JASCQS010001024.1",
+    "length": 22375
+  },
+  {
+    "name": "JASCQS010001025.1",
+    "length": 22374
+  },
+  {
+    "name": "JASCQS010001026.1",
+    "length": 22363
+  },
+  {
+    "name": "JASCQS010001027.1",
+    "length": 22002
+  },
+  {
+    "name": "JASCQS010001028.1",
+    "length": 21932
+  },
+  {
+    "name": "JASCQS010001029.1",
+    "length": 21865
+  },
+  {
+    "name": "JASCQS010001030.1",
+    "length": 21828
+  },
+  {
+    "name": "JASCQS010001031.1",
+    "length": 21601
+  },
+  {
+    "name": "JASCQS010001032.1",
+    "length": 21585
+  },
+  {
+    "name": "JASCQS010001033.1",
+    "length": 21573
+  },
+  {
+    "name": "JASCQS010001034.1",
+    "length": 21551
+  },
+  {
+    "name": "JASCQS010001035.1",
+    "length": 21439
+  },
+  {
+    "name": "JASCQS010001036.1",
+    "length": 21381
+  },
+  {
+    "name": "JASCQS010001037.1",
+    "length": 21342
+  },
+  {
+    "name": "JASCQS010001038.1",
+    "length": 20516
+  },
+  {
+    "name": "JASCQS010001039.1",
+    "length": 20441
+  },
+  {
+    "name": "JASCQS010001040.1",
+    "length": 20337
+  },
+  {
+    "name": "JASCQS010001041.1",
+    "length": 20326
+  },
+  {
+    "name": "JASCQS010001042.1",
+    "length": 19982
+  },
+  {
+    "name": "JASCQS010001043.1",
+    "length": 19894
+  },
+  {
+    "name": "JASCQS010001044.1",
+    "length": 19816
+  },
+  {
+    "name": "JASCQS010001045.1",
+    "length": 19809
+  },
+  {
+    "name": "JASCQS010001046.1",
+    "length": 19789
+  },
+  {
+    "name": "JASCQS010001047.1",
+    "length": 19782
+  },
+  {
+    "name": "JASCQS010001048.1",
+    "length": 19708
+  },
+  {
+    "name": "JASCQS010001049.1",
+    "length": 19609
+  },
+  {
+    "name": "JASCQS010001050.1",
+    "length": 19516
+  },
+  {
+    "name": "JASCQS010001051.1",
+    "length": 19486
+  },
+  {
+    "name": "JASCQS010001052.1",
+    "length": 19269
+  },
+  {
+    "name": "JASCQS010001053.1",
+    "length": 19140
+  },
+  {
+    "name": "JASCQS010001054.1",
+    "length": 19084
+  },
+  {
+    "name": "JASCQS010001055.1",
+    "length": 19082
+  },
+  {
+    "name": "JASCQS010001056.1",
+    "length": 19075
+  },
+  {
+    "name": "JASCQS010001057.1",
+    "length": 18908
+  },
+  {
+    "name": "JASCQS010001058.1",
+    "length": 18834
+  },
+  {
+    "name": "JASCQS010001059.1",
+    "length": 18784
+  },
+  {
+    "name": "JASCQS010001060.1",
+    "length": 18682
+  },
+  {
+    "name": "JASCQS010001061.1",
+    "length": 18562
+  },
+  {
+    "name": "JASCQS010001062.1",
+    "length": 18336
+  },
+  {
+    "name": "JASCQS010001063.1",
+    "length": 18320
+  },
+  {
+    "name": "JASCQS010001064.1",
+    "length": 18263
+  },
+  {
+    "name": "JASCQS010001065.1",
+    "length": 18099
+  },
+  {
+    "name": "JASCQS010001066.1",
+    "length": 17816
+  },
+  {
+    "name": "JASCQS010001067.1",
+    "length": 17636
+  },
+  {
+    "name": "JASCQS010001068.1",
+    "length": 17022
+  },
+  {
+    "name": "JASCQS010001069.1",
+    "length": 16967
+  },
+  {
+    "name": "JASCQS010001070.1",
+    "length": 16830
+  },
+  {
+    "name": "JASCQS010001071.1",
+    "length": 16103
+  },
+  {
+    "name": "JASCQS010001072.1",
+    "length": 15818
+  },
+  {
+    "name": "JASCQS010001073.1",
+    "length": 15765
+  },
+  {
+    "name": "JASCQS010001074.1",
+    "length": 15753
+  },
+  {
+    "name": "JASCQS010001075.1",
+    "length": 15552
+  },
+  {
+    "name": "JASCQS010001076.1",
+    "length": 15478
+  },
+  {
+    "name": "JASCQS010001077.1",
+    "length": 14239
+  },
+  {
+    "name": "JASCQS010001078.1",
+    "length": 13853
+  },
+  {
+    "name": "JASCQS010001079.1",
+    "length": 13288
+  },
+  {
+    "name": "JASCQS010001080.1",
+    "length": 13262
+  },
+  {
+    "name": "JASCQS010001081.1",
+    "length": 13115
+  },
+  {
+    "name": "JASCQS010001082.1",
+    "length": 12928
+  },
+  {
+    "name": "JASCQS010001083.1",
+    "length": 12574
+  },
+  {
+    "name": "JASCQS010001084.1",
+    "length": 10569
+  }
+]

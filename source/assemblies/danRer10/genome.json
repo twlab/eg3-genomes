@@ -1,0 +1,23 @@
+{
+  "id": "danRer10",
+  "name": "danRer10",
+  "defaultRegion": "chr19:18966019-19564024",
+  "twoBitURL": "https://vizhub.wustl.edu/public/danRer10/danRer10.2bit",
+  "defaultTracks": [
+    {
+      "name": "refGene",
+      "genome": "danRer10",
+      "type": "geneannotation"
+    },
+    {
+      "name": "Ensembl_GRCz10_91",
+      "genome": "danRer10",
+      "type": "geneannotation",
+      "label": "Ensembl release 91"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    }
+  ]
+}

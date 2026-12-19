@@ -1,0 +1,87 @@
+{
+  "Ruler": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    }
+  ],
+  "Genes": [
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/001/660/625/GCF_001660625.3/bbi/GCF_001660625.3_Coco_2.0.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/001/660/625/GCF_001660625.3/ixIxx/GCF_001660625.3_Coco_2.0.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/001/660/625/GCF_001660625.3/bbi/GCF_001660625.3_Coco_2.0.augustus.bb"
+    }
+  ],
+  "Genome Annotation": [
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/001/660/625/GCF_001660625.3/bbi/GCF_001660625.3_Coco_2.0.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "cpgIslandExt",
+      "label": "CpG islands",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/001/660/625/GCF_001660625.3/bbi/GCF_001660625.3_Coco_2.0.cpgIslandExt.bb",
+      "options": {
+        "color": "#00865c",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "cpgIslandExtUnmasked",
+      "label": "Unmasked CpG islands",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/001/660/625/GCF_001660625.3/bbi/GCF_001660625.3_Coco_2.0.cpgIslandExtUnmasked.bb",
+      "options": {
+        "color": "#127474",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "assembly",
+      "label": "Assembly",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/001/660/625/GCF_001660625.3/bbi/GCF_001660625.3_Coco_2.0.assembly.bb",
+      "options": {
+        "color": "#26745a",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "allGaps",
+      "label": "All gaps",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/001/660/625/GCF_001660625.3/bbi/GCF_001660625.3_Coco_2.0.allGaps.bb",
+      "options": {
+        "color": "#b76b30",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "windowMasker",
+      "label": "WindowMasker",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/001/660/625/GCF_001660625.3/bbi/GCF_001660625.3_Coco_2.0.windowMasker.bb",
+      "options": {
+        "color": "#776396",
+        "height": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "GCA_048593225.1",
+  "name": "Tasmanian devil",
+  "defaultRegion": "CM109174.1:248724637-248734637",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCA/048/593/225/GCA_048593225.1/GCA_048593225.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/048/593/225/GCA_048593225.1/bbi/GCA_048593225.1_ASM4859322v1.augustus.bb"
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/048/593/225/GCA_048593225.1/bbi/GCA_048593225.1_ASM4859322v1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

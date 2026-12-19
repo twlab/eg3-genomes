@@ -1,0 +1,31 @@
+{
+  "id": "GCF_023634155.1",
+  "name": "Peregrine falcon",
+  "defaultRegion": "NC_073721.1:43593127-43603127",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/023/634/155/GCF_023634155.1/GCF_023634155.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/023/634/155/GCF_023634155.1/bbi/GCF_023634155.1_bFalPer1.pri.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/023/634/155/GCF_023634155.1/ixIxx/GCF_023634155.1_bFalPer1.pri.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/023/634/155/GCF_023634155.1/bbi/GCF_023634155.1_bFalPer1.pri.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

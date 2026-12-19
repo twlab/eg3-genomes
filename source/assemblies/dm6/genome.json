@@ -1,0 +1,22 @@
+{
+  "id": "dm6",
+  "name": "dm6",
+  "defaultRegion": "chr2L:826001-851000",
+  "twoBitURL": "https://vizhub.wustl.edu/public/dm6/dm6.2bit",
+  "defaultTracks": [
+    {
+      "name": "refGene",
+      "genome": "dm6",
+      "type": "geneannotation"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/dm6/rmsk16.bb"
+    }
+  ]
+}

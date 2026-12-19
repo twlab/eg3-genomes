@@ -1,0 +1,386 @@
+[
+  {
+    "name": "Chr1_3A_Tb427v10",
+    "length": 2154499
+  },
+  {
+    "name": "Chr1_3B_Tb427v10",
+    "length": 745022
+  },
+  {
+    "name": "Chr1_5A_Tb427v10",
+    "length": 223324
+  },
+  {
+    "name": "Chr1_5B_Tb427v10",
+    "length": 100458
+  },
+  {
+    "name": "Chr1_core_Tb427v10",
+    "length": 844108
+  },
+  {
+    "name": "Chr2_5A_Tb427v10",
+    "length": 201304
+  },
+  {
+    "name": "Chr2_core_Tb427v10",
+    "length": 882890
+  },
+  {
+    "name": "Chr3_3A_Tb427v10",
+    "length": 129844
+  },
+  {
+    "name": "Chr3_5A_Tb427v10",
+    "length": 501007
+  },
+  {
+    "name": "Chr3_5B_Tb427v10",
+    "length": 25795
+  },
+  {
+    "name": "Chr3_core_Tb427v10",
+    "length": 1459197
+  },
+  {
+    "name": "Chr4_3A_Tb427v10",
+    "length": 930449
+  },
+  {
+    "name": "Chr4_3B_Tb427v10",
+    "length": 285386
+  },
+  {
+    "name": "Chr4_5A_Tb427v10",
+    "length": 85426
+  },
+  {
+    "name": "Chr4_5B_Tb427v10",
+    "length": 50071
+  },
+  {
+    "name": "Chr4_core_Tb427v10",
+    "length": 1412180
+  },
+  {
+    "name": "Chr5_3A_Tb427v10",
+    "length": 539199
+  },
+  {
+    "name": "Chr5_3B_Tb427v10",
+    "length": 374842
+  },
+  {
+    "name": "Chr5_core_Tb427v10",
+    "length": 1438284
+  },
+  {
+    "name": "Chr6_3A_Tb427v10",
+    "length": 1329496
+  },
+  {
+    "name": "Chr6_3B_Tb427v10",
+    "length": 1075566
+  },
+  {
+    "name": "Chr6_core_Tb427v10",
+    "length": 1303620
+  },
+  {
+    "name": "Chr7_5A_Tb427v10",
+    "length": 863524
+  },
+  {
+    "name": "Chr7_core_Tb427v10",
+    "length": 2289182
+  },
+  {
+    "name": "Chr8_3A_Tb427v10",
+    "length": 504318
+  },
+  {
+    "name": "Chr8_3B_Tb427v10",
+    "length": 20420
+  },
+  {
+    "name": "Chr8_5A_Tb427v10",
+    "length": 780781
+  },
+  {
+    "name": "Chr8_5B_Tb427v10",
+    "length": 788462
+  },
+  {
+    "name": "Chr8_core_Tb427v10",
+    "length": 2357098
+  },
+  {
+    "name": "Chr9_3A_Tb427v10",
+    "length": 1485494
+  },
+  {
+    "name": "Chr9_3B_Tb427v10",
+    "length": 512722
+  },
+  {
+    "name": "Chr9_5A_Tb427v10",
+    "length": 336964
+  },
+  {
+    "name": "Chr9_5B_Tb427v10",
+    "length": 101509
+  },
+  {
+    "name": "Chr9_core_Tb427v10",
+    "length": 2192908
+  },
+  {
+    "name": "Chr10_3A_Tb427v10",
+    "length": 1615950
+  },
+  {
+    "name": "Chr10_3B_Tb427v10",
+    "length": 967186
+  },
+  {
+    "name": "Chr10_5A_Tb427v10",
+    "length": 58970
+  },
+  {
+    "name": "Chr10_5B_Tb427v10",
+    "length": 76626
+  },
+  {
+    "name": "Chr10_core_Tb427v10",
+    "length": 4021098
+  },
+  {
+    "name": "Chr11_3A_Tb427v10",
+    "length": 1072949
+  },
+  {
+    "name": "Chr11_3B_Tb427v10",
+    "length": 904798
+  },
+  {
+    "name": "Chr11_5A_Tb427v10",
+    "length": 32082
+  },
+  {
+    "name": "Chr11_5B_Tb427v10",
+    "length": 14616
+  },
+  {
+    "name": "Chr11_core_Tb427v10",
+    "length": 4633729
+  },
+  {
+    "name": "BES10_Tb427v10",
+    "length": 41824
+  },
+  {
+    "name": "BES11_Tb427v10",
+    "length": 66776
+  },
+  {
+    "name": "BES12_Tb427v10",
+    "length": 48283
+  },
+  {
+    "name": "BES13_Tb427v10",
+    "length": 63954
+  },
+  {
+    "name": "BES14_Tb427v10",
+    "length": 77389
+  },
+  {
+    "name": "BES15_Tb427v10",
+    "length": 91008
+  },
+  {
+    "name": "BES17_Tb427v10",
+    "length": 86318
+  },
+  {
+    "name": "BES1_Tb427v10",
+    "length": 78658
+  },
+  {
+    "name": "BES2_Tb427v10",
+    "length": 82248
+  },
+  {
+    "name": "BES3_Tb427v10",
+    "length": 64902
+  },
+  {
+    "name": "BES4_Tb427v10",
+    "length": 68373
+  },
+  {
+    "name": "BES5_Tb427v10",
+    "length": 67356
+  },
+  {
+    "name": "BES7_Tb427v10",
+    "length": 88196
+  },
+  {
+    "name": "Tb427VSG-1117_unitig_Tb427v10",
+    "length": 10844
+  },
+  {
+    "name": "Tb427VSG-1387_unitig_Tb427v10",
+    "length": 17906
+  },
+  {
+    "name": "Tb427VSG-1389_unitig_restricted_Tb427v10",
+    "length": 1983
+  },
+  {
+    "name": "Tb427VSG-1849_unitig_Tb427v10",
+    "length": 22784
+  },
+  {
+    "name": "Tb427VSG-1942_unitig_restricted_Tb427v10",
+    "length": 1021
+  },
+  {
+    "name": "Tb427VSG-1963_unitig_Tb427v10",
+    "length": 10145
+  },
+  {
+    "name": "Tb427VSG-1_unitig_Tb427v10",
+    "length": 10498
+  },
+  {
+    "name": "Tb427VSG-2061_unitig_Tb427v10",
+    "length": 21020
+  },
+  {
+    "name": "Tb427VSG-2075_unitig_Tb427v10",
+    "length": 15754
+  },
+  {
+    "name": "Tb427VSG-23_unitig_Tb427v10",
+    "length": 24475
+  },
+  {
+    "name": "Tb427VSG-3039_unitig_Tb427v10",
+    "length": 7442
+  },
+  {
+    "name": "Tb427VSG-3338_unitig_Tb427v10",
+    "length": 11240
+  },
+  {
+    "name": "Tb427VSG-3340_unitig_Tb427v10",
+    "length": 19056
+  },
+  {
+    "name": "Tb427VSG-3513_unitig_restricted_Tb427v10",
+    "length": 1408
+  },
+  {
+    "name": "Tb427VSG-365_unitig_Tb427v10",
+    "length": 13011
+  },
+  {
+    "name": "Tb427VSG-374_unitig_Tb427v10",
+    "length": 7153
+  },
+  {
+    "name": "Tb427VSG-3777_unitig_Tb427v10",
+    "length": 6546
+  },
+  {
+    "name": "Tb427VSG-416_unitig_Tb427v10",
+    "length": 18232
+  },
+  {
+    "name": "Tb427VSG-417_unitig_Tb427v10",
+    "length": 8913
+  },
+  {
+    "name": "Tb427VSG-444_unitig_Tb427v10",
+    "length": 19852
+  },
+  {
+    "name": "Tb427VSG-504_unitig_Tb427v10",
+    "length": 15367
+  },
+  {
+    "name": "Tb427VSG-507_unitig_Tb427v10",
+    "length": 24537
+  },
+  {
+    "name": "Tb427VSG-542_unitig_Tb427v10",
+    "length": 12002
+  },
+  {
+    "name": "Tb427VSG-575_unitig_Tb427v10",
+    "length": 23359
+  },
+  {
+    "name": "Tb427VSG-600_unitig_Tb427v10",
+    "length": 7697
+  },
+  {
+    "name": "Tb427VSG-615_unitig_Tb427v10",
+    "length": 10519
+  },
+  {
+    "name": "Tb427VSG-618_unitig_Tb427v10",
+    "length": 22172
+  },
+  {
+    "name": "Tb427VSG-620_unitig_Tb427v10",
+    "length": 21550
+  },
+  {
+    "name": "Tb427VSG-622_unitig_Tb427v10",
+    "length": 18806
+  },
+  {
+    "name": "Tb427VSG-637_unitig_Tb427v10",
+    "length": 11294
+  },
+  {
+    "name": "Tb427VSG-646_unitig_Tb427v10",
+    "length": 13182
+  },
+  {
+    "name": "Tb427VSG-647_unitig_Tb427v10",
+    "length": 10484
+  },
+  {
+    "name": "Tb427VSG-662_unitig_Tb427v10",
+    "length": 14759
+  },
+  {
+    "name": "Tb427VSG-666_unitig_Tb427v10",
+    "length": 21920
+  },
+  {
+    "name": "Tb427VSG-671_unitig_Tb427v10",
+    "length": 31606
+  },
+  {
+    "name": "Tb427VSG-717_unitig_Tb427v10",
+    "length": 14803
+  },
+  {
+    "name": "Tb427VSG-775_unitig_Tb427v10",
+    "length": 14192
+  },
+  {
+    "name": "Tb427VSG-826_unitig_Tb427v10",
+    "length": 12065
+  },
+  {
+    "name": "Tb427VSG19_unitig_Tb427v10",
+    "length": 22049
+  }
+]

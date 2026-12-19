@@ -1,0 +1,23 @@
+{
+  "id": "papAnu2",
+  "name": "papAnu2",
+  "defaultRegion": "chr6:52425276-52425961",
+  "twoBitURL": "https://vizhub.wustl.edu/public/papAnu2/papAnu2.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "ensGene",
+      "genome": "papAnu2",
+      "type": "geneannotation",
+      "label": "ensembl genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/papAnu2/papAnu2_rmsk.bb"
+    }
+  ]
+}

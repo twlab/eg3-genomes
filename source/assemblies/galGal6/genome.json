@@ -1,0 +1,22 @@
+{
+  "id": "galGal6",
+  "name": "galGal6",
+  "defaultRegion": "chr2:32588990-32593005",
+  "twoBitURL": "https://vizhub.wustl.edu/public/galGal6/galGal6.2bit",
+  "defaultTracks": [
+    {
+      "name": "refGene",
+      "genome": "galGal6",
+      "type": "geneannotation"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/galGal6/rmsk16.bb"
+    }
+  ]
+}

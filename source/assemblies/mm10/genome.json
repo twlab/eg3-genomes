@@ -1,0 +1,54 @@
+{
+  "id": "mm10",
+  "name": "mm10",
+  "defaultRegion": "chr6:52424900-52425400",
+  "twoBitURL": "https://vizhub.wustl.edu/public/mm10/mm10.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "mm10",
+      "type": "geneannotation"
+    },
+    {
+      "name": "gencodeCompVM25",
+      "genome": "mm10",
+      "type": "geneannotation"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/mm10/rmsk16.bb"
+    },
+    {
+      "name": "",
+      "type": "dbedgraph",
+      "options": {
+        "dynamicLabels": [
+          "stage1",
+          "stage2",
+          "stage3",
+          "stage4",
+          "stage5",
+          "stage6",
+          "stage7",
+          "stage8",
+          "stage9",
+          "stage10"
+        ],
+        "dynamicColors": [
+          "red",
+          "blue",
+          "#00FF00",
+          0
+        ],
+        "useDynamicColors": true
+      },
+      "url": "https://wangftp.wustl.edu/~dli/test/a.dbg.gz",
+      "showOnHubLoad": true
+    }
+  ]
+}

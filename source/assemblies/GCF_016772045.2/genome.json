@@ -1,0 +1,31 @@
+{
+  "id": "GCF_016772045.2",
+  "name": "Sheep",
+  "defaultRegion": "NC_056054.1:92872400-92882400",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/016/772/045/GCF_016772045.2/GCF_016772045.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/016/772/045/GCF_016772045.2/bbi/GCF_016772045.2_ARS-UI_Ramb_v3.0.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/016/772/045/GCF_016772045.2/ixIxx/GCF_016772045.2_ARS-UI_Ramb_v3.0.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/016/772/045/GCF_016772045.2/bbi/GCF_016772045.2_ARS-UI_Ramb_v3.0.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

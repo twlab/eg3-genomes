@@ -1,0 +1,31 @@
+{
+  "id": "GCF_028885625.2",
+  "name": "Bornean orangutan",
+  "defaultRegion": "NC_072373.2:76935800-76945800",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/028/885/625/GCF_028885625.2/GCF_028885625.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/028/885/625/GCF_028885625.2/bbi/GCF_028885625.2_NHGRI_mPonPyg2-v2.1_pri.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/028/885/625/GCF_028885625.2/ixIxx/GCF_028885625.2_NHGRI_mPonPyg2-v2.1_pri.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/028/885/625/GCF_028885625.2/bbi/GCF_028885625.2_NHGRI_mPonPyg2-v2.1_pri.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

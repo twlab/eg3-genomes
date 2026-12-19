@@ -1,0 +1,31 @@
+{
+  "id": "GCF_040869185.1",
+  "name": "Gelada",
+  "defaultRegion": "NW_028240315.1:67898550-67908550",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/869/185/GCF_040869185.1/GCF_040869185.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/869/185/GCF_040869185.1/bbi/GCF_040869185.1_ASM4086918v1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/869/185/GCF_040869185.1/ixIxx/GCF_040869185.1_ASM4086918v1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/869/185/GCF_040869185.1/bbi/GCF_040869185.1_ASM4086918v1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

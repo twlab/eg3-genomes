@@ -1,0 +1,22 @@
+{
+  "id": "TbruceiTREU927",
+  "name": "TbruceiTREU927",
+  "defaultRegion": "Tb927_01_v5.1:0-7906",
+  "twoBitURL": "https://vizhub.wustl.edu/public/trypanosome/TriTrypDB-51_TbruceiTREU927_Genome.2bit",
+  "defaultTracks": [
+    {
+      "name": "gene",
+      "genome": "TbruceiTREU927",
+      "type": "geneannotation",
+      "label": "TriTrypDB genes",
+      "queryEndpoint": {
+        "name": "TriTrypDB",
+        "endpoint": "https://tritrypdb.org/tritrypdb/app/search?q="
+      }
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    }
+  ]
+}

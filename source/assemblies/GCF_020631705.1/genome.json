@@ -1,0 +1,31 @@
+{
+  "id": "GCF_020631705.1",
+  "name": "Water flea",
+  "defaultRegion": "NC_059182.1:6366659-6376659",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/020/631/705/GCF_020631705.1/GCF_020631705.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/020/631/705/GCF_020631705.1/bbi/GCF_020631705.1_ASM2063170v1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/020/631/705/GCF_020631705.1/ixIxx/GCF_020631705.1_ASM2063170v1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/020/631/705/GCF_020631705.1/bbi/GCF_020631705.1_ASM2063170v1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

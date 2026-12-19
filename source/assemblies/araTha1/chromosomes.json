@@ -1,0 +1,30 @@
+[
+  {
+    "name": "chr1",
+    "length": 30427671
+  },
+  {
+    "name": "chr2",
+    "length": 19698289
+  },
+  {
+    "name": "chr3",
+    "length": 23459830
+  },
+  {
+    "name": "chr4",
+    "length": 18585056
+  },
+  {
+    "name": "chr5",
+    "length": 26975502
+  },
+  {
+    "name": "chrCp",
+    "length": 154478
+  },
+  {
+    "name": "chrMt",
+    "length": 366924
+  }
+]

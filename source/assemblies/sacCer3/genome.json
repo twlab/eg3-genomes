@@ -1,0 +1,17 @@
+{
+  "id": "sacCer3",
+  "name": "sacCer3",
+  "defaultRegion": "chrII:235244-243590",
+  "twoBitURL": "https://vizhub.wustl.edu/public/sacCer3/sacCer3.2bit",
+  "defaultTracks": [
+    {
+      "name": "sgdGene",
+      "genome": "sacCer3",
+      "type": "geneannotation"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    }
+  ]
+}

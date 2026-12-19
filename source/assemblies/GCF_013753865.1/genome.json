@@ -1,0 +1,31 @@
+{
+  "id": "GCF_013753865.1",
+  "name": "Stony coral",
+  "defaultRegion": "NC_058066.1:13120412-13130412",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/013/753/865/GCF_013753865.1/GCF_013753865.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/013/753/865/GCF_013753865.1/bbi/GCF_013753865.1_Amil_v2.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/013/753/865/GCF_013753865.1/ixIxx/GCF_013753865.1_Amil_v2.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/013/753/865/GCF_013753865.1/bbi/GCF_013753865.1_Amil_v2.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

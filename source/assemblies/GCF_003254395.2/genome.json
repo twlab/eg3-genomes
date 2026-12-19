@@ -1,0 +1,31 @@
+{
+  "id": "GCF_003254395.2",
+  "name": "Western honey bee",
+  "defaultRegion": "NC_037638.1:9251400-9261400",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/003/254/395/GCF_003254395.2/GCF_003254395.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/003/254/395/GCF_003254395.2/bbi/GCF_003254395.2_Amel_HAv3.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/003/254/395/GCF_003254395.2/ixIxx/GCF_003254395.2_Amel_HAv3.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/003/254/395/GCF_003254395.2/bbi/GCF_003254395.2_Amel_HAv3.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

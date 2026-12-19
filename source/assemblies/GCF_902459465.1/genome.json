@@ -1,0 +1,31 @@
+{
+  "id": "GCF_902459465.1",
+  "name": "Common starfish",
+  "defaultRegion": "NC_047062.1:11275307-11285307",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/902/459/465/GCF_902459465.1/GCF_902459465.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/902/459/465/GCF_902459465.1/bbi/GCF_902459465.1_eAstRub1.3.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/902/459/465/GCF_902459465.1/ixIxx/GCF_902459465.1_eAstRub1.3.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/902/459/465/GCF_902459465.1/bbi/GCF_902459465.1_eAstRub1.3.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

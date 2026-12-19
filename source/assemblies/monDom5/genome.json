@@ -1,0 +1,23 @@
+{
+  "id": "monDom5",
+  "name": "monDom5",
+  "defaultRegion": "chr1:34702809-34709639",
+  "twoBitURL": "https://vizhub.wustl.edu/public/monDom5/monDom5.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "monDom5",
+      "type": "refbed",
+      "url": "https://vizhub.wustl.edu/public/monDom5/monDom5.refbed.gz"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/monDom5/monDom5.bb"
+    }
+  ]
+}

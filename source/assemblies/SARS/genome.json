@@ -1,0 +1,41 @@
+{
+  "id": "SARS",
+  "name": "SARS",
+  "defaultRegion": "NC_004718.3:0-29751",
+  "twoBitURL": "https://vizhub.wustl.edu/public/virus/SARS.2bit",
+  "defaultTracks": [
+    {
+      "name": "ncbiGene",
+      "genome": "SARS",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "GC Percentage",
+      "type": "bedgraph",
+      "url": "https://vizhub.wustl.edu/public/virus/sars_CGpct.bedgraph.sort.gz"
+    },
+    {
+      "name": "Sequence Diversity (Shannon Entropy)",
+      "type": "bedgraph",
+      "options": {
+        "aggregateMethod": "MEAN",
+        "height": 50
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/sars/diversity/sars_entropy.bedgraph.sort.gz"
+    },
+    {
+      "name": "Mutation Alert",
+      "type": "qbed",
+      "options": {
+        "height": 60,
+        "color": "darkgreen"
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/sars/diversity/sars_alert.bed.sort.gz"
+    }
+  ]
+}

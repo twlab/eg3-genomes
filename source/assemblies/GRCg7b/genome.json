@@ -1,0 +1,17 @@
+{
+  "id": "GRCg7b",
+  "name": "GRCg7b",
+  "defaultRegion": "2:35209534-36156443",
+  "twoBitURL": "https://vizhub.wustl.edu/public/GRCg7b/GRCg7b.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "gene",
+      "genome": "GRCg7b",
+      "type": "geneannotation"
+    }
+  ]
+}

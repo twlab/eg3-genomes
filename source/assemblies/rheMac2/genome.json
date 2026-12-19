@@ -1,0 +1,23 @@
+{
+  "id": "rheMac2",
+  "name": "rheMac2",
+  "defaultRegion": "chr1:4702809-4709639",
+  "twoBitURL": "https://vizhub.wustl.edu/public/rheMac2/rheMac2.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "rheMac2",
+      "type": "refbed",
+      "url": "https://vizhub.wustl.edu/public/rheMac2/rheMac2.refbed.gz"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/rheMac2/rheMac2.bb"
+    }
+  ]
+}

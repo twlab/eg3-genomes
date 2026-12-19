@@ -1,0 +1,31 @@
+{
+  "id": "GCF_036785885.1",
+  "name": "Arabica coffee",
+  "defaultRegion": "NC_092313.1:25767219-25777219",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/785/885/GCF_036785885.1/GCF_036785885.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/785/885/GCF_036785885.1/bbi/GCF_036785885.1_Coffea_Arabica_ET-39_HiFi.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/785/885/GCF_036785885.1/ixIxx/GCF_036785885.1_Coffea_Arabica_ET-39_HiFi.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/785/885/GCF_036785885.1/bbi/GCF_036785885.1_Coffea_Arabica_ET-39_HiFi.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

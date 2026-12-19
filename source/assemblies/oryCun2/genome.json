@@ -1,0 +1,23 @@
+{
+  "id": "oryCun2",
+  "name": "oryCun2",
+  "defaultRegion": "chr16:34702809-34709639",
+  "twoBitURL": "https://vizhub.wustl.edu/public/oryCun2/oryCun2.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "oryCun2",
+      "type": "refbed",
+      "url": "https://vizhub.wustl.edu/public/oryCun2/oryCun2.refbed.gz"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/oryCun2/oryCun2.bb"
+    }
+  ]
+}

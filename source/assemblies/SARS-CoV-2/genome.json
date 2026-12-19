@@ -1,0 +1,422 @@
+{
+  "id": "SARS-CoV-2",
+  "name": "SARS-CoV-2",
+  "defaultRegion": "NC_045512.2:0-29903",
+  "twoBitURL": "https://vizhub.wustl.edu/public/virus/nCoV2019.2bit",
+  "defaultTracks": [
+    {
+      "name": "ncbiGene",
+      "genome": "SARS-CoV-2",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "S protein annotations",
+      "type": "categorical",
+      "options": {
+        "height": 20,
+        "alwaysDrawLabel": true,
+        "maxRows": 100,
+        "hiddenPixels": 0,
+        "category": {
+          "receptor-binding domain (RBD)": {
+            "name": "Binds to the ACE2 receptor (PMID: 32225176)",
+            "color": "#FF0000"
+          },
+          "receptor-binding motif (RBM)": {
+            "name": "Interacts directly with the ACE2 receptor (PMID: 32225176)",
+            "color": "#FFC300"
+          },
+          "S1,S2 cleavage site": {
+            "name": "Cleavage at this site generates the S1 and S2 subunits of the S protein (PMID: 32155444, 32532959)",
+            "color": "#18872F"
+          },
+          "heptad repeat 1 (HR1)": {
+            "name": "Mediates membrane fusion and viral entry into host cell (PMID: 32376627)",
+            "color": "#0000FF"
+          },
+          "heptad repeat 2 (HR2)": {
+            "name": "Mediates membrane fusion and viral entry into host cell (PMID: 32376627)",
+            "color": "#0000FF"
+          }
+        }
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/v2/others/hubs/gmatt/sars-cov-2_Sprot_annot_sorted.bed.gz"
+    },
+    {
+      "name": "Sequence Diversity (Shannon Entropy)",
+      "type": "bedgraph",
+      "options": {
+        "aggregateMethod": "MAX",
+        "height": 50
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/gisaid/latest/diversity/ncov_entropy.bedgraph.sort.gz"
+    },
+    {
+      "name": "Mutation Alert",
+      "type": "qbed",
+      "options": {
+        "height": 60,
+        "color": "darkgreen"
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/gisaid/latest/diversity/ncov_alert.bed.sort.gz"
+    },
+    {
+      "name": "Viral RNA expression (nanopore)",
+      "type": "bigwig",
+      "options": {
+        "zoomLevel": "0"
+      },
+      "url": "https://vizhub.wustl.edu/public/virus/VeroInf24h.bw"
+    },
+    {
+      "name": "Putative SARS Immune Epitopes",
+      "type": "bed",
+      "options": {
+        "color": "#9013fe",
+        "displayMode": "density",
+        "height": 60
+      },
+      "url": "https://wangftp.wustl.edu/~mchoudhary/viralBrowser/IEDB_NC_045512.2_SARS-tblastn-nCoV_3H3V6ZBF01R.bed.gz"
+    },
+    {
+      "name": "Omicron: B.1.1.529 and BA lineages",
+      "type": "categorical",
+      "options": {
+        "height": 20,
+        "alwaysDrawLabel": true,
+        "maxRows": 100,
+        "hiddenPixels": 0,
+        "category": {
+          "A67V": {
+            "name": "A67V",
+            "color": "#F00A0A"
+          },
+          "del69-70": {
+            "name": "del69-70",
+            "color": "#F00A0A"
+          },
+          "T95I": {
+            "name": "T95I",
+            "color": "#F00A0A"
+          },
+          "del142-144": {
+            "name": "del142-144",
+            "color": "#F00A0A"
+          },
+          "Y145D": {
+            "name": "Y145D",
+            "color": "#F00A0A"
+          },
+          "del211": {
+            "name": "del211",
+            "color": "#F00A0A"
+          },
+          "L212I": {
+            "name": "L212I",
+            "color": "#F00A0A"
+          },
+          "ins214EPE": {
+            "name": "ins214EPE",
+            "color": "#F00A0A"
+          },
+          "G339D": {
+            "name": "G339D",
+            "color": "#F00A0A"
+          },
+          "S371L": {
+            "name": "S371L",
+            "color": "#F00A0A"
+          },
+          "S373P": {
+            "name": "S373P",
+            "color": "#F00A0A"
+          },
+          "K417N": {
+            "name": "K417N",
+            "color": "#F00A0A"
+          },
+          "N440K": {
+            "name": "N440K",
+            "color": "#F00A0A"
+          },
+          "G446S": {
+            "name": "G446S",
+            "color": "#F00A0A"
+          },
+          "S477N": {
+            "name": "S477N",
+            "color": "#F00A0A"
+          },
+          "T478K": {
+            "name": "T478K",
+            "color": "#F00A0A"
+          },
+          "E484A": {
+            "name": "E484A",
+            "color": "#F00A0A"
+          },
+          "Q493R": {
+            "name": "Q493R",
+            "color": "#F00A0A"
+          },
+          "G496S": {
+            "name": "G496S",
+            "color": "#F00A0A"
+          },
+          "Q498R": {
+            "name": "Q498R",
+            "color": "#F00A0A"
+          },
+          "N501Y": {
+            "name": "N501Y",
+            "color": "#F00A0A"
+          },
+          "Y505H": {
+            "name": "Y505H",
+            "color": "#F00A0A"
+          },
+          "T547K": {
+            "name": "T547K",
+            "color": "#F00A0A"
+          },
+          "D614G": {
+            "name": "D614G",
+            "color": "#F00A0A"
+          },
+          "H655Y": {
+            "name": "H655Y",
+            "color": "#F00A0A"
+          },
+          "N679K": {
+            "name": "N679K",
+            "color": "#F00A0A"
+          },
+          "P681H": {
+            "name": "P681H",
+            "color": "#F00A0A"
+          },
+          "N764K": {
+            "name": "N764K",
+            "color": "#F00A0A"
+          },
+          "D796Y": {
+            "name": "D796Y",
+            "color": "#F00A0A"
+          },
+          "N856K": {
+            "name": "N856K",
+            "color": "#F00A0A"
+          },
+          "Q954H": {
+            "name": "Q954H",
+            "color": "#F00A0A"
+          },
+          "N969K": {
+            "name": "N969K",
+            "color": "#F00A0A"
+          },
+          "L981F": {
+            "name": "L981F",
+            "color": "#F00A0A"
+          }
+        }
+      },
+      "url": "https://wangftp.wustl.edu/~jflynn/virus_genome_browser/variants_of_concern/Omicron_B.1.1.529_and_BA_lineages.bed.gz",
+      "details": {
+        "data source": "CDC: https://www.cdc.gov/coronavirus/2019-ncov/variants/variant-classifications.html",
+        "description": "Omicron: B.1.1.529 and BA lineages are classified as a Variant of Concern by the CDC as of Dec 23, 2021. This track displays all associated Spike portein substitutions."
+      }
+    },
+    {
+      "name": "Transcription regulatory sequences (TRSs)",
+      "type": "categorical",
+      "options": {
+        "height": 15,
+        "alwaysDrawLabel": true,
+        "maxRows": 20,
+        "hiddenPixels": 0,
+        "category": {
+          "TRS-L": {
+            "name": "TRS-L",
+            "color": "#000000"
+          },
+          "TRS-B": {
+            "name": "TRS-B",
+            "color": "#FF0000"
+          }
+        }
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/v2/others/hubs/gmatt/sars-cov-2_trs_sorted.bed.gz"
+    },
+    {
+      "name": "Protein_domains",
+      "type": "categorical",
+      "options": {
+        "height": 20,
+        "alwaysDrawLabel": true,
+        "maxRows": 100,
+        "hiddenPixels": 0,
+        "category": {
+          "Ubiquitin-like 1": {
+            "name": "Ubiquitin-like 1",
+            "color": "#F8766D"
+          },
+          "DPUP": {
+            "name": "DPUP",
+            "color": "#F27D52"
+          },
+          "ExoN/MTase coa...": {
+            "name": "ExoN/MTase coa...",
+            "color": "#EA842F"
+          },
+          "Ubiquitin-like 2": {
+            "name": "Ubiquitin-like 2",
+            "color": "#E18A00"
+          },
+          "Macro 2": {
+            "name": "Macro 2",
+            "color": "#D79000"
+          },
+          "CV ZBD": {
+            "name": "CV ZBD",
+            "color": "#CB9600"
+          },
+          "Nsp15 N-termin...": {
+            "name": "Nsp15 N-termin...",
+            "color": "#BE9C00"
+          },
+          "+)RNA virus he...": {
+            "name": "+)RNA virus he...",
+            "color": "#B0A100"
+          },
+          "zinc finger": {
+            "name": "zinc finger",
+            "color": "#9FA600"
+          },
+          "RdRp Nsp8 cofa...": {
+            "name": "RdRp Nsp8 cofa...",
+            "color": "#8CAB00"
+          },
+          "CoV 3a-like vi...": {
+            "name": "CoV 3a-like vi...",
+            "color": "#75AF00"
+          },
+          "AV-Nsp11N/CoV-...": {
+            "name": "AV-Nsp11N/CoV-...",
+            "color": "#58B300"
+          },
+          "Nidovirus-type...": {
+            "name": "Nidovirus-type...",
+            "color": "#24B700"
+          },
+          "Nsp9 ssRNA-bin...": {
+            "name": "Nsp9 ssRNA-bin...",
+            "color": "#00BA38"
+          },
+          "N7-MTase": {
+            "name": "N7-MTase",
+            "color": "#00BC58"
+          },
+          "ExoN": {
+            "name": "ExoN",
+            "color": "#00BE70"
+          },
+          "SARS ORF8 Ig-like": {
+            "name": "SARS ORF8 Ig-like",
+            "color": "#00C086"
+          },
+          "NendoU": {
+            "name": "NendoU",
+            "color": "#00C199"
+          },
+          "BetaCoV Nsp1 C...": {
+            "name": "BetaCoV Nsp1 C...",
+            "color": "#00C1AB"
+          },
+          "BetaCoV S1-NTD": {
+            "name": "BetaCoV S1-NTD",
+            "color": "#00C0BC"
+          },
+          "RdRp Nsp7 cofa...": {
+            "name": "RdRp Nsp7 cofa...",
+            "color": "#00BECC"
+          },
+          "Peptidase C30": {
+            "name": "Peptidase C30",
+            "color": "#00BBDA"
+          },
+          "X4e": {
+            "name": "X4e",
+            "color": "#00B7E7"
+          },
+          "Nsp12 RNA-depe...": {
+            "name": "Nsp12 RNA-depe...",
+            "color": "#00B2F3"
+          },
+          "CoV N NTD": {
+            "name": "CoV N NTD",
+            "color": "#00ACFC"
+          },
+          "CoV N CTD": {
+            "name": "CoV N CTD",
+            "color": "#00A5FF"
+          },
+          "Macro 1": {
+            "name": "Macro 1",
+            "color": "#619CFF"
+          },
+          "9b": {
+            "name": "9b",
+            "color": "#8B93FF"
+          },
+          "Macro 3": {
+            "name": "Macro 3",
+            "color": "#A989FF"
+          },
+          "NiRAN": {
+            "name": "NiRAN",
+            "color": "#C27FFF"
+          },
+          "RdRp catalytic": {
+            "name": "RdRp catalytic",
+            "color": "#D575FE"
+          },
+          "Nucleic acid-b...": {
+            "name": "Nucleic acid-b...",
+            "color": "#E56DF5"
+          },
+          "Virion surface": {
+            "name": "Virion surface",
+            "color": "#F066EA"
+          },
+          "BetaCoV S1-CTD": {
+            "name": "BetaCoV S1-CTD",
+            "color": "#F962DD"
+          },
+          "Peptidase C16": {
+            "name": "Peptidase C16",
+            "color": "#FE61CE"
+          },
+          "Lumenal": {
+            "name": "Lumenal",
+            "color": "#FF62BD"
+          },
+          "CoV Nsp1 globular": {
+            "name": "CoV Nsp1 globular",
+            "color": "#FF65AC"
+          },
+          "Intravirion": {
+            "name": "Intravirion",
+            "color": "#FF6A99"
+          },
+          "Nsp4C": {
+            "name": "Nsp4C",
+            "color": "#FD7084"
+          }
+        }
+      },
+      "url": "https://epigenome.wustl.edu/SARS-CoV-2/uniprot//Protein_domains.cat.gz"
+    }
+  ]
+}

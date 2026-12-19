@@ -1,0 +1,97 @@
+{
+  "Ruler": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    }
+  ],
+  "Genes": [
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/ixIxx/GCF_051295495.1_rThaSir2_p1.2.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.augustus.bb"
+    }
+  ],
+  "Genome Annotation": [
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "cpgIslandExt",
+      "label": "CpG islands",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.cpgIslandExt.bb",
+      "options": {
+        "color": "#00865c",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "cpgIslandExtUnmasked",
+      "label": "Unmasked CpG islands",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.cpgIslandExtUnmasked.bb",
+      "options": {
+        "color": "#127474",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "assembly",
+      "label": "Assembly",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.assembly.bb",
+      "options": {
+        "color": "#26745a",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "gap",
+      "label": "Assembly gaps",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.gap.bb",
+      "options": {
+        "color": "#b76b30",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "allGaps",
+      "label": "All gaps",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.allGaps.bb",
+      "options": {
+        "color": "#b76b30",
+        "height": 40
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "windowMasker",
+      "label": "WindowMasker",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.windowMasker.bb",
+      "options": {
+        "color": "#776396",
+        "height": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+[
+  {
+    "name": "chr1",
+    "length": 247024343
+  },
+  {
+    "name": "chr2",
+    "length": 242507436
+  },
+  {
+    "name": "chr3",
+    "length": 201412341
+  },
+  {
+    "name": "chr4",
+    "length": 192392786
+  },
+  {
+    "name": "chr5",
+    "length": 183839769
+  },
+  {
+    "name": "chr6",
+    "length": 171872025
+  },
+  {
+    "name": "chr7",
+    "length": 160164195
+  },
+  {
+    "name": "chr8",
+    "length": 147174836
+  },
+  {
+    "name": "chr9",
+    "length": 129071659
+  },
+  {
+    "name": "chr10",
+    "length": 134377711
+  },
+  {
+    "name": "chr11",
+    "length": 134800386
+  },
+  {
+    "name": "chr12",
+    "length": 134857747
+  },
+  {
+    "name": "chr13",
+    "length": 109439378
+  },
+  {
+    "name": "chr14",
+    "length": 100407932
+  },
+  {
+    "name": "chr15",
+    "length": 98030079
+  },
+  {
+    "name": "chr16",
+    "length": 91592379
+  },
+  {
+    "name": "chr17",
+    "length": 84214674
+  },
+  {
+    "name": "chr18",
+    "length": 81158628
+  },
+  {
+    "name": "chr19",
+    "length": 62746178
+  },
+  {
+    "name": "chr20",
+    "length": 66228142
+  },
+  {
+    "name": "chr21",
+    "length": 43389355
+  },
+  {
+    "name": "chr22",
+    "length": 48474193
+  },
+  {
+    "name": "chrX",
+    "length": 153709541
+  }
+]

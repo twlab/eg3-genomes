@@ -1,0 +1,17 @@
+{
+  "id": "mCalJa1.2.pat.X",
+  "name": "mCalJa1.2.pat.X",
+  "defaultRegion": "chr8:29019461-29104790",
+  "twoBitURL": "https://vizhub.wustl.edu/public/mCalJa1.2.pat.X/mCalJa1.2.pat.X.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "xenoRefGene",
+      "type": "refbed",
+      "url": "https://vizhub.wustl.edu/public/mCalJa1.2.pat.X/refbed.gz"
+    }
+  ]
+}

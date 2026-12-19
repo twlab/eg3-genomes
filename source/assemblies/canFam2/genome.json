@@ -1,0 +1,23 @@
+{
+  "id": "canFam2",
+  "name": "canFam2",
+  "defaultRegion": "chr1:34702809-34709639",
+  "twoBitURL": "https://vizhub.wustl.edu/public/canFam2/canFam2.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "canFam2",
+      "type": "refbed",
+      "url": "https://vizhub.wustl.edu/public/canFam2/canFam2.refbed.gz"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/canFam2/canFam2.bb"
+    }
+  ]
+}

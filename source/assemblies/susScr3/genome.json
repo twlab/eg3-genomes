@@ -1,0 +1,29 @@
+{
+  "id": "susScr3",
+  "name": "susScr3",
+  "defaultRegion": "chr18:50045452-50083338",
+  "twoBitURL": "https://vizhub.wustl.edu/public/susScr3/susScr3.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "susScr3",
+      "type": "geneannotation",
+      "label": "RefSeq genes"
+    },
+    {
+      "name": "ncbiGene",
+      "genome": "susScr3",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/susScr3/rmsk16.bb"
+    }
+  ]
+}

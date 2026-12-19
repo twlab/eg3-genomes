@@ -1,0 +1,23 @@
+{
+  "id": "calJac4",
+  "name": "calJac4",
+  "defaultRegion": "chr8:28982644-29067973",
+  "twoBitURL": "https://vizhub.wustl.edu/public/calJac4/calJac4.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "ncbiGene",
+      "genome": "calJac4",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/calJac4/rmsk16.bb"
+    }
+  ]
+}

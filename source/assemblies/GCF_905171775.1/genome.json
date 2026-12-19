@@ -1,0 +1,31 @@
+{
+  "id": "GCF_905171775.1",
+  "name": "Common frog",
+  "defaultRegion": "NC_053489.1:230218119-230228119",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/905/171/775/GCF_905171775.1/GCF_905171775.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/905/171/775/GCF_905171775.1/bbi/GCF_905171775.1_aRanTem1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/905/171/775/GCF_905171775.1/ixIxx/GCF_905171775.1_aRanTem1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/905/171/775/GCF_905171775.1/bbi/GCF_905171775.1_aRanTem1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

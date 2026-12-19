@@ -1,0 +1,22 @@
+{
+  "id": "danRer11",
+  "name": "danRer11",
+  "defaultRegion": "chr19:18966019-19564024",
+  "twoBitURL": "https://vizhub.wustl.edu/public/danRer11/danRer11.2bit",
+  "defaultTracks": [
+    {
+      "name": "refGene",
+      "genome": "danRer11",
+      "type": "geneannotation"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/danRer11/rmsk16.bb"
+    }
+  ]
+}

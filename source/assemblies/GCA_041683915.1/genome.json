@@ -1,0 +1,28 @@
+{
+  "id": "GCA_041683915.1",
+  "name": "Fission yeast",
+  "defaultRegion": "JAHBPN010000010.1:1500391-1510391",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCA/041/683/915/GCA_041683915.1/GCA_041683915.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/041/683/915/GCA_041683915.1/bbi/GCA_041683915.1_DY42586_flye.augustus.bb"
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/041/683/915/GCA_041683915.1/bbi/GCA_041683915.1_DY42586_flye.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

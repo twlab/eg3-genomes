@@ -1,0 +1,28 @@
+{
+  "id": "GCA_029581135.1",
+  "name": "Caenorhabditis roundworm",
+  "defaultRegion": "CP120835.1:7348542-7358542",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCA/029/581/135/GCA_029581135.1/GCA_029581135.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/029/581/135/GCA_029581135.1/bbi/GCA_029581135.1_ASM2958113v1.augustus.bb"
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/029/581/135/GCA_029581135.1/bbi/GCA_029581135.1_ASM2958113v1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

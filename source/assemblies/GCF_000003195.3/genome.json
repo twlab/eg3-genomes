@@ -1,0 +1,31 @@
+{
+  "id": "GCF_000003195.3",
+  "name": "Sorghum",
+  "defaultRegion": "NC_012870.2:26961464-26971464",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/003/195/GCF_000003195.3/GCF_000003195.3.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/003/195/GCF_000003195.3/bbi/GCF_000003195.3_Sorghum_bicolor_NCBIv3.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/003/195/GCF_000003195.3/ixIxx/GCF_000003195.3_Sorghum_bicolor_NCBIv3.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/003/195/GCF_000003195.3/bbi/GCF_000003195.3_Sorghum_bicolor_NCBIv3.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

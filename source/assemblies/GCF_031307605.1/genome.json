@@ -1,0 +1,31 @@
+{
+  "id": "GCF_031307605.1",
+  "name": "Red flour beetle",
+  "defaultRegion": "NC_087394.1:12486898-12496898",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/031/307/605/GCF_031307605.1/GCF_031307605.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/031/307/605/GCF_031307605.1/bbi/GCF_031307605.1_icTriCast1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/031/307/605/GCF_031307605.1/ixIxx/GCF_031307605.1_icTriCast1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/031/307/605/GCF_031307605.1/bbi/GCF_031307605.1_icTriCast1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

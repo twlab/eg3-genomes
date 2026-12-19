@@ -1,0 +1,22 @@
+{
+  "id": "panTro6",
+  "name": "panTro6",
+  "defaultRegion": "chr7:27270738-27274218",
+  "twoBitURL": "https://vizhub.wustl.edu/public/panTro6/panTro6.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "panTro6",
+      "type": "geneannotation"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/panTro6/panTro6.bb"
+    }
+  ]
+}

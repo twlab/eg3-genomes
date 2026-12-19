@@ -1,0 +1,31 @@
+{
+  "id": "GCA_949782905.1",
+  "name": "Svalbard reindeer",
+  "defaultRegion": "OX460343.1:52646542-52656542",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCA/949/782/905/GCA_949782905.1/GCA_949782905.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiGene",
+      "label": "NCBI GenBank",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/949/782/905/GCA_949782905.1/bbi/GCA_949782905.1_mRanTar1.h1.1.ncbiGene.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCA/949/782/905/GCA_949782905.1/ixIxx/GCA_949782905.1_mRanTar1.h1.1.ncbiGene.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/949/782/905/GCA_949782905.1/bbi/GCA_949782905.1_mRanTar1.h1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

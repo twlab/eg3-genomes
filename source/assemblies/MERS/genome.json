@@ -1,0 +1,40 @@
+{
+  "id": "MERS",
+  "name": "MERS",
+  "defaultRegion": "NC_019843.3:0-30119",
+  "twoBitURL": "https://vizhub.wustl.edu/public/virus/MERS.2bit",
+  "defaultTracks": [
+    {
+      "name": "ncbiGene",
+      "genome": "MERS",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "GC Percentage",
+      "type": "bedgraph",
+      "url": "https://vizhub.wustl.edu/public/virus/mers_CGpct.bedgraph.sort.gz"
+    },
+    {
+      "name": "Sequence Diversity (Shannon Entropy)",
+      "type": "bedgraph",
+      "options": {
+        "aggregateMethod": "MEAN"
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/mers/diversity/mers_entropy.bedgraph.sort.gz"
+    },
+    {
+      "name": "Mutation Alert",
+      "type": "qbed",
+      "options": {
+        "height": 60,
+        "color": "darkgreen"
+      },
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/mers/diversity/mers_alert.bed.sort.gz"
+    }
+  ]
+}

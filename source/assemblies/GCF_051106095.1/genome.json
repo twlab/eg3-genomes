@@ -1,0 +1,31 @@
+{
+  "id": "GCF_051106095.1",
+  "name": "Central bearded dragon",
+  "defaultRegion": "NC_135783.1:119425475-119435475",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/106/095/GCF_051106095.1/GCF_051106095.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/106/095/GCF_051106095.1/bbi/GCF_051106095.1_PviZW2.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/106/095/GCF_051106095.1/ixIxx/GCF_051106095.1_PviZW2.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/106/095/GCF_051106095.1/bbi/GCF_051106095.1_PviZW2.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

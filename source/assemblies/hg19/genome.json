@@ -1,0 +1,33 @@
+{
+  "id": "hg19",
+  "name": "hg19",
+  "defaultRegion": "chr7:27053397-27373765",
+  "twoBitURL": "https://vizhub.wustl.edu/public/hg19/hg19.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "hg19",
+      "type": "geneannotation",
+      "options": {
+        "maxRows": 10
+      }
+    },
+    {
+      "name": "gencodeV47",
+      "genome": "hg19",
+      "type": "geneannotation",
+      "options": {
+        "maxRows": 10
+      }
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/hg19/rmsk16.bb"
+    }
+  ]
+}

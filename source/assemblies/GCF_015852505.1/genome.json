@@ -1,0 +1,31 @@
+{
+  "id": "GCF_015852505.1",
+  "name": "Short-beaked echidna",
+  "defaultRegion": "NC_052067.1:58807922-58817922",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/015/852/505/GCF_015852505.1/GCF_015852505.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/015/852/505/GCF_015852505.1/bbi/GCF_015852505.1_mTacAcu1.pri.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/015/852/505/GCF_015852505.1/ixIxx/GCF_015852505.1_mTacAcu1.pri.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/015/852/505/GCF_015852505.1/bbi/GCF_015852505.1_mTacAcu1.pri.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

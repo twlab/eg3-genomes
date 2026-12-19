@@ -1,0 +1,34 @@
+{
+  "id": "hg38",
+  "name": "hg38",
+  "defaultRegion": "chr7:27053397-27373765",
+  "twoBitURL": "https://vizhub.wustl.edu/public/hg38/hg38.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "hg38",
+      "type": "geneannotation"
+    },
+    {
+      "name": "gencodeV47",
+      "genome": "hg38",
+      "type": "geneannotation"
+    },
+    {
+      "name": "MANE_select_1.4",
+      "genome": "hg38",
+      "type": "geneannotation",
+      "label": "MANE selection v1.4"
+    },
+    {
+      "name": "rmsk_all",
+      "type": "repeatmasker",
+      "label": "RepeatMasker",
+      "url": "https://vizhub.wustl.edu/public/hg38/rmsk16.bb"
+    }
+  ]
+}

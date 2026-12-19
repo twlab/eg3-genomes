@@ -1,0 +1,18 @@
+{
+  "id": "hpv16",
+  "name": "hpv16",
+  "defaultRegion": "NC_001526.4:0-7906",
+  "twoBitURL": "https://vizhub.wustl.edu/public/virus/hpv16.2bit",
+  "defaultTracks": [
+    {
+      "name": "ncbiGene",
+      "genome": "hpv16",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    }
+  ]
+}

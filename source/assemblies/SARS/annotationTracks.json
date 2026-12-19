@@ -1,0 +1,54 @@
+{
+  "Ruler": [
+    {
+      "type": "ruler",
+      "label": "Ruler",
+      "name": "Ruler"
+    }
+  ],
+  "Genes": [
+    {
+      "name": "ncbiGene",
+      "label": "NCBI genes",
+      "filetype": "geneAnnotation"
+    }
+  ],
+  "Assembly": [
+    {
+      "type": "bedgraph",
+      "name": "GC Percentage",
+      "url": "https://vizhub.wustl.edu/public/virus/sars_CGpct.bedgraph.sort.gz"
+    }
+  ],
+  "Diversity": [
+    {
+      "type": "bedgraph",
+      "name": "Sequence Diversity (Shannon Entropy)",
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/sars/diversity/sars_entropy.bedgraph.sort.gz",
+      "options": {
+        "aggregateMethod": "MEAN"
+      }
+    },
+    {
+      "type": "qbed",
+      "name": "Mutation Alert",
+      "url": "https://wangftp.wustl.edu/~cfan/viralBrowser/sme/sars/diversity/sars_alert.bed.sort.gz"
+    }
+  ],
+  "Genome Comparison": [
+    {
+      "name": "nCoV2019tosars",
+      "label": "nCoV2019 to SARS alignment",
+      "querygenome": "nCoV2019",
+      "filetype": "genomealign",
+      "url": "https://vizhub.wustl.edu/public/virus/sars_ncov.genomealign.gz"
+    },
+    {
+      "name": "merstosars",
+      "label": "MERS to SARS alignment",
+      "querygenome": "MERS",
+      "filetype": "genomealign",
+      "url": "https://vizhub.wustl.edu/public/virus/sars_mers.genomealign.gz"
+    }
+  ]
+}

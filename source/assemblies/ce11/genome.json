@@ -1,0 +1,22 @@
+{
+  "id": "ce11",
+  "name": "ce11",
+  "defaultRegion": "chrII:14646376-14667875",
+  "twoBitURL": "https://vizhub.wustl.edu/public/ce11/ce11.2bit",
+  "defaultTracks": [
+    {
+      "name": "refGene",
+      "genome": "ce11",
+      "type": "geneannotation"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/ce11/rmsk16.bb"
+    }
+  ]
+}

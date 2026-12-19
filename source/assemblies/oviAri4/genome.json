@@ -1,0 +1,29 @@
+{
+  "id": "oviAri4",
+  "name": "oviAri4",
+  "defaultRegion": "chr4:68723081-68936580",
+  "twoBitURL": "https://vizhub.wustl.edu/public/oviAri4/oviAri4.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "oviAri4",
+      "type": "geneannotation",
+      "label": "RefSeq genes"
+    },
+    {
+      "name": "ncbiGene",
+      "genome": "oviAri4",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/oviAri4/rmsk16.bb"
+    }
+  ]
+}

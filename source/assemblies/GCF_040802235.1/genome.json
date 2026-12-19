@@ -1,0 +1,31 @@
+{
+  "id": "GCF_040802235.1",
+  "name": "Sunda pangolin",
+  "defaultRegion": "NC_133156.1:80660113-80670113",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/802/235/GCF_040802235.1/GCF_040802235.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/802/235/GCF_040802235.1/bbi/GCF_040802235.1_MJ_LKY.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/802/235/GCF_040802235.1/ixIxx/GCF_040802235.1_MJ_LKY.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/802/235/GCF_040802235.1/bbi/GCF_040802235.1_MJ_LKY.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

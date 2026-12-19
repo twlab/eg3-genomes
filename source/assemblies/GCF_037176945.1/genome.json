@@ -1,0 +1,31 @@
+{
+  "id": "GCF_037176945.1",
+  "name": "Coelacanth",
+  "defaultRegion": "NC_088139.1:144022759-144032759",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/037/176/945/GCF_037176945.1/GCF_037176945.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/037/176/945/GCF_037176945.1/bbi/GCF_037176945.1_fLatCha1.pri.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/037/176/945/GCF_037176945.1/ixIxx/GCF_037176945.1_fLatCha1.pri.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/037/176/945/GCF_037176945.1/bbi/GCF_037176945.1_fLatCha1.pri.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

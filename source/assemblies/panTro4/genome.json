@@ -1,0 +1,29 @@
+{
+  "id": "panTro4",
+  "name": "panTro4",
+  "defaultRegion": "chr6:52425276-52425961",
+  "twoBitURL": "https://vizhub.wustl.edu/public/panTro4/panTro4.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "panTro4",
+      "type": "geneannotation",
+      "label": "refGenes"
+    },
+    {
+      "name": "ensGene",
+      "genome": "panTro4",
+      "type": "geneannotation",
+      "label": "ensembl genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/panTro4/panTro4_rmsk.bb"
+    }
+  ]
+}

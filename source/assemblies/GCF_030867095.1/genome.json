@@ -1,0 +1,31 @@
+{
+  "id": "GCF_030867095.1",
+  "name": "American alligator",
+  "defaultRegion": "NC_081824.1:162198361-162208361",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/030/867/095/GCF_030867095.1/GCF_030867095.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/030/867/095/GCF_030867095.1/bbi/GCF_030867095.1_rAllMis1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/030/867/095/GCF_030867095.1/ixIxx/GCF_030867095.1_rAllMis1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/030/867/095/GCF_030867095.1/bbi/GCF_030867095.1_rAllMis1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

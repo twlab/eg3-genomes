@@ -1,0 +1,31 @@
+{
+  "id": "GCF_040807025.1",
+  "name": "Ostrich",
+  "defaultRegion": "NC_090942.1:75191505-75201505",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/807/025/GCF_040807025.1/GCF_040807025.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/807/025/GCF_040807025.1/bbi/GCF_040807025.1_bStrCam1.hap1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/807/025/GCF_040807025.1/ixIxx/GCF_040807025.1_bStrCam1.hap1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/040/807/025/GCF_040807025.1/bbi/GCF_040807025.1_bStrCam1.hap1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "GCF_030269925.1",
+  "name": "Silkworm",
+  "defaultRegion": "NC_085129.1:7185784-7195784",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/030/269/925/GCF_030269925.1/GCF_030269925.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/030/269/925/GCF_030269925.1/bbi/GCF_030269925.1_ASM3026992v2.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/030/269/925/GCF_030269925.1/ixIxx/GCF_030269925.1_ASM3026992v2.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/030/269/925/GCF_030269925.1/bbi/GCF_030269925.1_ASM3026992v2.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

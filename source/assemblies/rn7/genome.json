@@ -1,0 +1,29 @@
+{
+  "id": "rn7",
+  "name": "rn7",
+  "defaultRegion": "chr4:81250936-81263130",
+  "twoBitURL": "https://vizhub.wustl.edu/public/rn7/rn7.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "rn7",
+      "type": "geneannotation",
+      "label": "RefSeq genes"
+    },
+    {
+      "name": "ncbiGene",
+      "genome": "rn7",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/rn7/rmsk16.bb"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "name": "chrI",
+    "length": 230218
+  },
+  {
+    "name": "chrII",
+    "length": 813184
+  },
+  {
+    "name": "chrIII",
+    "length": 316620
+  },
+  {
+    "name": "chrIV",
+    "length": 1531933
+  },
+  {
+    "name": "chrV",
+    "length": 576874
+  },
+  {
+    "name": "chrVI",
+    "length": 270161
+  },
+  {
+    "name": "chrVII",
+    "length": 1090940
+  },
+  {
+    "name": "chrVIII",
+    "length": 562643
+  },
+  {
+    "name": "chrIX",
+    "length": 439888
+  },
+  {
+    "name": "chrX",
+    "length": 745751
+  },
+  {
+    "name": "chrXI",
+    "length": 666816
+  },
+  {
+    "name": "chrXII",
+    "length": 1078177
+  },
+  {
+    "name": "chrXIII",
+    "length": 924431
+  },
+  {
+    "name": "chrXIV",
+    "length": 784333
+  },
+  {
+    "name": "chrXV",
+    "length": 1091291
+  },
+  {
+    "name": "chrXVI",
+    "length": 948066
+  },
+  {
+    "name": "chrM",
+    "length": 85779
+  }
+]

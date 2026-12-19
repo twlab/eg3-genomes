@@ -1,0 +1,31 @@
+{
+  "id": "GCF_036013475.1",
+  "name": "Rock pigeon",
+  "defaultRegion": "NC_088602.1:70795400-70805400",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/013/475/GCF_036013475.1/GCF_036013475.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/013/475/GCF_036013475.1/bbi/GCF_036013475.1_bColLiv1.pat.W.v2.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/013/475/GCF_036013475.1/ixIxx/GCF_036013475.1_bColLiv1.pat.W.v2.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/013/475/GCF_036013475.1/bbi/GCF_036013475.1_bColLiv1.pat.W.v2.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

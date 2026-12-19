@@ -1,0 +1,18 @@
+{
+  "id": "canFam6",
+  "name": "canFam6",
+  "defaultRegion": "chr1:34702809-34709639",
+  "twoBitURL": "https://vizhub.wustl.edu/public/canFam6/canFam6.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "ncbiRefSeq",
+      "genome": "canFam6",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    }
+  ]
+}

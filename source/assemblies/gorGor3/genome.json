@@ -1,0 +1,23 @@
+{
+  "id": "gorGor3",
+  "name": "gorGor3",
+  "defaultRegion": "chr6:52341786-52427411",
+  "twoBitURL": "https://vizhub.wustl.edu/public/gorGor3/gorGor3.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "ensGene",
+      "genome": "gorGor3",
+      "type": "geneannotation",
+      "label": "ensembl genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/gorGor3/gorGor3_rmsk.bb"
+    }
+  ]
+}

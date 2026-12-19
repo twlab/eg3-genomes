@@ -1,0 +1,31 @@
+{
+  "id": "GCF_048564905.1",
+  "name": "Alpaca",
+  "defaultRegion": "NC_132987.1:41563582-41573582",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/048/564/905/GCF_048564905.1/GCF_048564905.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/048/564/905/GCF_048564905.1/bbi/GCF_048564905.1_VicPac4.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/048/564/905/GCF_048564905.1/ixIxx/GCF_048564905.1_VicPac4.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/048/564/905/GCF_048564905.1/bbi/GCF_048564905.1_VicPac4.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

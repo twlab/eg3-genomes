@@ -1,0 +1,31 @@
+{
+  "id": "GCF_905368555.1",
+  "name": "Turkey",
+  "defaultRegion": "NC_139404.1:64690304-64700304",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/905/368/555/GCF_905368555.1/GCF_905368555.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/905/368/555/GCF_905368555.1/bbi/GCF_905368555.1_MGAL_WU_HG_1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/905/368/555/GCF_905368555.1/ixIxx/GCF_905368555.1_MGAL_WU_HG_1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/905/368/555/GCF_905368555.1/bbi/GCF_905368555.1_MGAL_WU_HG_1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

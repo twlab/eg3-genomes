@@ -1,0 +1,31 @@
+{
+  "id": "GCF_017654675.1",
+  "name": "African clawed frog",
+  "defaultRegion": "NC_054371.1:77913363-77923363",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/017/654/675/GCF_017654675.1/GCF_017654675.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/017/654/675/GCF_017654675.1/bbi/GCF_017654675.1_Xenopus_laevis_v10.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/017/654/675/GCF_017654675.1/ixIxx/GCF_017654675.1_Xenopus_laevis_v10.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/017/654/675/GCF_017654675.1/bbi/GCF_017654675.1_Xenopus_laevis_v10.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

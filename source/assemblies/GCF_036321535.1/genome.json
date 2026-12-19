@@ -1,0 +1,31 @@
+{
+  "id": "GCF_036321535.1",
+  "name": "Dromedary camel",
+  "defaultRegion": "NC_087436.1:41094724-41104724",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/321/535/GCF_036321535.1/GCF_036321535.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/321/535/GCF_036321535.1/bbi/GCF_036321535.1_mCamDro1.pat.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/321/535/GCF_036321535.1/ixIxx/GCF_036321535.1_mCamDro1.pat.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/321/535/GCF_036321535.1/bbi/GCF_036321535.1_mCamDro1.pat.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

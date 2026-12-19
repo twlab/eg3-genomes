@@ -1,0 +1,31 @@
+{
+  "id": "GCF_003287225.1",
+  "name": "Koala",
+  "defaultRegion": "NW_027555847.1:243475233-243485233",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/003/287/225/GCF_003287225.1/GCF_003287225.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/003/287/225/GCF_003287225.1/bbi/GCF_003287225.1_phaCin_HiC.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/003/287/225/GCF_003287225.1/ixIxx/GCF_003287225.1_phaCin_HiC.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/003/287/225/GCF_003287225.1/bbi/GCF_003287225.1_phaCin_HiC.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

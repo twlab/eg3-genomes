@@ -1,0 +1,34 @@
+[
+  {
+    "name": "chr2L",
+    "length": 23513712
+  },
+  {
+    "name": "chr2R",
+    "length": 25286936
+  },
+  {
+    "name": "chr3L",
+    "length": 28110227
+  },
+  {
+    "name": "chr3R",
+    "length": 32079331
+  },
+  {
+    "name": "chr4",
+    "length": 1348131
+  },
+  {
+    "name": "chrM",
+    "length": 19524
+  },
+  {
+    "name": "chrX",
+    "length": 23542271
+  },
+  {
+    "name": "chrY",
+    "length": 3667352
+  }
+]

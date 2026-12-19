@@ -1,0 +1,31 @@
+{
+  "id": "GCF_902167405.1",
+  "name": "Atlantic cod",
+  "defaultRegion": "NC_044051.1:14599378-14609378",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/902/167/405/GCF_902167405.1/GCF_902167405.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/902/167/405/GCF_902167405.1/bbi/GCF_902167405.1_gadMor3.0.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/902/167/405/GCF_902167405.1/ixIxx/GCF_902167405.1_gadMor3.0.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/902/167/405/GCF_902167405.1/bbi/GCF_902167405.1_gadMor3.0.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

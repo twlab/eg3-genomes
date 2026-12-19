@@ -1,0 +1,31 @@
+{
+  "id": "GCF_051295495.1",
+  "name": "Common garter snake",
+  "defaultRegion": "NW_028261381.1:61322912-61332912",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/GCF_051295495.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/ixIxx/GCF_051295495.1_rThaSir2_p1.2.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/051/295/495/GCF_051295495.1/bbi/GCF_051295495.1_rThaSir2_p1.2.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

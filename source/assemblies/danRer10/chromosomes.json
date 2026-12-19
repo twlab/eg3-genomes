@@ -1,0 +1,4246 @@
+[
+  {
+    "name": "chr1",
+    "length": 58871917
+  },
+  {
+    "name": "chr2",
+    "length": 59543403
+  },
+  {
+    "name": "chr3",
+    "length": 62385949
+  },
+  {
+    "name": "chr4",
+    "length": 76625712
+  },
+  {
+    "name": "chr5",
+    "length": 71715914
+  },
+  {
+    "name": "chr6",
+    "length": 60272633
+  },
+  {
+    "name": "chr7",
+    "length": 74082188
+  },
+  {
+    "name": "chr8",
+    "length": 54191831
+  },
+  {
+    "name": "chr9",
+    "length": 56892771
+  },
+  {
+    "name": "chr10",
+    "length": 45574255
+  },
+  {
+    "name": "chr11",
+    "length": 45107271
+  },
+  {
+    "name": "chr12",
+    "length": 49229541
+  },
+  {
+    "name": "chr13",
+    "length": 51780250
+  },
+  {
+    "name": "chr14",
+    "length": 51944548
+  },
+  {
+    "name": "chr15",
+    "length": 47771147
+  },
+  {
+    "name": "chr16",
+    "length": 55381981
+  },
+  {
+    "name": "chr17",
+    "length": 53345113
+  },
+  {
+    "name": "chr18",
+    "length": 51008593
+  },
+  {
+    "name": "chr19",
+    "length": 48790377
+  },
+  {
+    "name": "chr20",
+    "length": 55370968
+  },
+  {
+    "name": "chr21",
+    "length": 45895719
+  },
+  {
+    "name": "chr22",
+    "length": 39226288
+  },
+  {
+    "name": "chr23",
+    "length": 46272358
+  },
+  {
+    "name": "chr24",
+    "length": 42251103
+  },
+  {
+    "name": "chr25",
+    "length": 36898761
+  },
+  {
+    "name": "chrM",
+    "length": 16596
+  },
+  {
+    "name": "chrUn_KN149696v1",
+    "length": 368637
+  },
+  {
+    "name": "chrUn_KN149690v1",
+    "length": 343018
+  },
+  {
+    "name": "chrUn_KN150474v1",
+    "length": 312116
+  },
+  {
+    "name": "chrUn_KN150681v1",
+    "length": 279222
+  },
+  {
+    "name": "chrUn_KN150460v1",
+    "length": 266772
+  },
+  {
+    "name": "chrUn_KN149686v1",
+    "length": 260365
+  },
+  {
+    "name": "chrUn_KN149688v1",
+    "length": 252705
+  },
+  {
+    "name": "chrUn_KN149691v1",
+    "length": 233193
+  },
+  {
+    "name": "chrUn_KN150702v1",
+    "length": 212296
+  },
+  {
+    "name": "chrUn_KN149689v1",
+    "length": 196689
+  },
+  {
+    "name": "chrUn_KN149695v1",
+    "length": 190731
+  },
+  {
+    "name": "chrUn_KN150691v1",
+    "length": 184625
+  },
+  {
+    "name": "chrUn_KN149687v1",
+    "length": 165668
+  },
+  {
+    "name": "chrUn_KN149685v1",
+    "length": 164780
+  },
+  {
+    "name": "chrUn_KN150214v1",
+    "length": 162877
+  },
+  {
+    "name": "chrUn_KN149694v1",
+    "length": 162759
+  },
+  {
+    "name": "chrUn_KN149684v1",
+    "length": 159057
+  },
+  {
+    "name": "chrUn_KN149683v1",
+    "length": 152860
+  },
+  {
+    "name": "chrUn_KN150230v1",
+    "length": 149710
+  },
+  {
+    "name": "chrUn_KN150608v1",
+    "length": 149650
+  },
+  {
+    "name": "chrUn_KN150046v1",
+    "length": 148772
+  },
+  {
+    "name": "chrUn_KN149910v1",
+    "length": 142061
+  },
+  {
+    "name": "chrUn_KN150171v1",
+    "length": 140649
+  },
+  {
+    "name": "chrUn_KN149682v1",
+    "length": 137468
+  },
+  {
+    "name": "chrUn_KN149962v1",
+    "length": 136181
+  },
+  {
+    "name": "chrUn_KN149966v1",
+    "length": 131566
+  },
+  {
+    "name": "chrUn_KN149847v1",
+    "length": 130903
+  },
+  {
+    "name": "chrUn_KN150048v1",
+    "length": 128109
+  },
+  {
+    "name": "chrUn_KN150435v1",
+    "length": 123991
+  },
+  {
+    "name": "chrUn_KN150487v1",
+    "length": 123701
+  },
+  {
+    "name": "chrUn_KN150207v1",
+    "length": 117821
+  },
+  {
+    "name": "chrUn_KN149948v1",
+    "length": 117499
+  },
+  {
+    "name": "chrUn_KN149790v1",
+    "length": 115850
+  },
+  {
+    "name": "chrUn_KN149778v1",
+    "length": 111598
+  },
+  {
+    "name": "chrUn_KN150375v1",
+    "length": 111208
+  },
+  {
+    "name": "chrUn_KN150222v1",
+    "length": 110669
+  },
+  {
+    "name": "chrUn_KN150425v1",
+    "length": 110593
+  },
+  {
+    "name": "chrUn_KN150326v1",
+    "length": 109565
+  },
+  {
+    "name": "chrUn_KN149698v1",
+    "length": 108577
+  },
+  {
+    "name": "chrUn_KN150568v1",
+    "length": 108195
+  },
+  {
+    "name": "chrUn_KN150129v1",
+    "length": 107891
+  },
+  {
+    "name": "chrUn_KN149681v1",
+    "length": 107758
+  },
+  {
+    "name": "chrUn_KN150672v1",
+    "length": 107610
+  },
+  {
+    "name": "chrUn_KN150158v1",
+    "length": 106536
+  },
+  {
+    "name": "chrUn_KN150021v1",
+    "length": 103967
+  },
+  {
+    "name": "chrUn_KN150578v1",
+    "length": 103698
+  },
+  {
+    "name": "chrUn_KN150520v1",
+    "length": 103159
+  },
+  {
+    "name": "chrUn_KN150605v1",
+    "length": 102574
+  },
+  {
+    "name": "chrUn_KN149797v1",
+    "length": 102101
+  },
+  {
+    "name": "chrUn_KN149702v1",
+    "length": 100325
+  },
+  {
+    "name": "chrUn_KN149930v1",
+    "length": 98773
+  },
+  {
+    "name": "chrUn_KN150603v1",
+    "length": 98280
+  },
+  {
+    "name": "chrUn_KN149748v1",
+    "length": 96570
+  },
+  {
+    "name": "chrUn_KN149984v1",
+    "length": 96477
+  },
+  {
+    "name": "chrUn_KN150258v1",
+    "length": 95885
+  },
+  {
+    "name": "chrUn_KN150204v1",
+    "length": 95149
+  },
+  {
+    "name": "chrUn_KN149895v1",
+    "length": 92930
+  },
+  {
+    "name": "chrUn_KN150432v1",
+    "length": 91010
+  },
+  {
+    "name": "chrUn_KN149826v1",
+    "length": 90482
+  },
+  {
+    "name": "chrUn_KN150658v1",
+    "length": 90387
+  },
+  {
+    "name": "chrUn_KN150617v1",
+    "length": 90208
+  },
+  {
+    "name": "chrUn_KN150431v1",
+    "length": 89659
+  },
+  {
+    "name": "chrUn_KN149932v1",
+    "length": 89521
+  },
+  {
+    "name": "chrUn_KN149904v1",
+    "length": 89156
+  },
+  {
+    "name": "chrUn_KN150196v1",
+    "length": 89077
+  },
+  {
+    "name": "chrUn_KN150616v1",
+    "length": 88699
+  },
+  {
+    "name": "chrUn_KN150663v1",
+    "length": 88608
+  },
+  {
+    "name": "chrUn_KN150630v1",
+    "length": 86421
+  },
+  {
+    "name": "chrUn_KN149963v1",
+    "length": 83881
+  },
+  {
+    "name": "chrUn_KN150125v1",
+    "length": 83315
+  },
+  {
+    "name": "chrUn_KN149968v1",
+    "length": 82990
+  },
+  {
+    "name": "chrUn_KN150342v1",
+    "length": 82590
+  },
+  {
+    "name": "chrUn_KN150133v1",
+    "length": 82225
+  },
+  {
+    "name": "chrUn_KN150529v1",
+    "length": 81946
+  },
+  {
+    "name": "chrUn_KN150273v1",
+    "length": 81940
+  },
+  {
+    "name": "chrUn_KN150262v1",
+    "length": 81659
+  },
+  {
+    "name": "chrUn_KN150649v1",
+    "length": 81249
+  },
+  {
+    "name": "chrUn_KN150060v1",
+    "length": 80234
+  },
+  {
+    "name": "chrUn_KN150099v1",
+    "length": 79937
+  },
+  {
+    "name": "chrUn_KN150700v1",
+    "length": 79542
+  },
+  {
+    "name": "chrUn_KN150712v1",
+    "length": 79012
+  },
+  {
+    "name": "chrUn_KN150266v1",
+    "length": 78263
+  },
+  {
+    "name": "chrUn_KN150107v1",
+    "length": 78223
+  },
+  {
+    "name": "chrUn_KN150646v1",
+    "length": 78076
+  },
+  {
+    "name": "chrUn_KN150670v1",
+    "length": 77993
+  },
+  {
+    "name": "chrUn_KN149912v1",
+    "length": 77979
+  },
+  {
+    "name": "chrUn_KN150267v1",
+    "length": 77778
+  },
+  {
+    "name": "chrUn_KN150405v1",
+    "length": 76919
+  },
+  {
+    "name": "chrUn_KN150471v1",
+    "length": 76663
+  },
+  {
+    "name": "chrUn_KN149939v1",
+    "length": 76611
+  },
+  {
+    "name": "chrUn_KN150022v1",
+    "length": 76538
+  },
+  {
+    "name": "chrUn_KN150456v1",
+    "length": 76246
+  },
+  {
+    "name": "chrUn_KN150339v1",
+    "length": 75108
+  },
+  {
+    "name": "chrUn_KN149998v1",
+    "length": 74724
+  },
+  {
+    "name": "chrUn_KN149714v1",
+    "length": 74622
+  },
+  {
+    "name": "chrUn_KN150552v1",
+    "length": 74050
+  },
+  {
+    "name": "chrUn_KN149784v1",
+    "length": 73829
+  },
+  {
+    "name": "chrUn_KN150455v1",
+    "length": 73536
+  },
+  {
+    "name": "chrUn_KN150359v1",
+    "length": 71383
+  },
+  {
+    "name": "chrUn_KN150038v1",
+    "length": 71326
+  },
+  {
+    "name": "chrUn_KN150131v1",
+    "length": 70868
+  },
+  {
+    "name": "chrUn_KN150415v1",
+    "length": 70574
+  },
+  {
+    "name": "chrUn_KN150346v1",
+    "length": 70538
+  },
+  {
+    "name": "chrUn_KN149725v1",
+    "length": 69829
+  },
+  {
+    "name": "chrUn_KN150000v1",
+    "length": 69737
+  },
+  {
+    "name": "chrUn_KN150176v1",
+    "length": 69061
+  },
+  {
+    "name": "chrUn_KN150098v1",
+    "length": 68279
+  },
+  {
+    "name": "chrUn_KN150442v1",
+    "length": 67738
+  },
+  {
+    "name": "chrUn_KN150122v1",
+    "length": 67534
+  },
+  {
+    "name": "chrUn_KN150677v1",
+    "length": 66956
+  },
+  {
+    "name": "chrUn_KN149952v1",
+    "length": 66365
+  },
+  {
+    "name": "chrUn_KN150709v1",
+    "length": 65370
+  },
+  {
+    "name": "chrUn_KN149718v1",
+    "length": 65247
+  },
+  {
+    "name": "chrUn_KN149880v1",
+    "length": 64889
+  },
+  {
+    "name": "chrUn_KN150618v1",
+    "length": 64127
+  },
+  {
+    "name": "chrUn_KN149949v1",
+    "length": 64126
+  },
+  {
+    "name": "chrUn_KN150666v1",
+    "length": 63484
+  },
+  {
+    "name": "chrUn_KN150068v1",
+    "length": 62725
+  },
+  {
+    "name": "chrUn_KN150449v1",
+    "length": 62607
+  },
+  {
+    "name": "chrUn_KN150477v1",
+    "length": 61693
+  },
+  {
+    "name": "chrUn_KN150031v1",
+    "length": 60899
+  },
+  {
+    "name": "chrUn_KN150596v1",
+    "length": 60847
+  },
+  {
+    "name": "chrUn_KN150241v1",
+    "length": 60821
+  },
+  {
+    "name": "chrUn_KN149959v1",
+    "length": 59274
+  },
+  {
+    "name": "chrUn_KN150476v1",
+    "length": 59211
+  },
+  {
+    "name": "chrUn_KN149813v1",
+    "length": 59009
+  },
+  {
+    "name": "chrUn_KN150105v1",
+    "length": 58062
+  },
+  {
+    "name": "chrUn_KN150041v1",
+    "length": 58003
+  },
+  {
+    "name": "chrUn_KN149992v1",
+    "length": 57912
+  },
+  {
+    "name": "chrUn_KN149990v1",
+    "length": 57651
+  },
+  {
+    "name": "chrUn_KN150030v1",
+    "length": 57074
+  },
+  {
+    "name": "chrUn_KN150106v1",
+    "length": 56524
+  },
+  {
+    "name": "chrUn_KN150033v1",
+    "length": 56448
+  },
+  {
+    "name": "chrUn_KN150653v1",
+    "length": 55997
+  },
+  {
+    "name": "chrUn_KN149723v1",
+    "length": 55784
+  },
+  {
+    "name": "chrUn_KN150170v1",
+    "length": 55716
+  },
+  {
+    "name": "chrUn_KN150642v1",
+    "length": 55536
+  },
+  {
+    "name": "chrUn_KN150118v1",
+    "length": 54494
+  },
+  {
+    "name": "chrUn_KN150667v1",
+    "length": 54201
+  },
+  {
+    "name": "chrUn_KN150361v1",
+    "length": 53624
+  },
+  {
+    "name": "chrUn_KN150232v1",
+    "length": 53540
+  },
+  {
+    "name": "chrUn_KN149859v1",
+    "length": 53306
+  },
+  {
+    "name": "chrUn_KN150104v1",
+    "length": 53188
+  },
+  {
+    "name": "chrUn_KN149769v1",
+    "length": 53048
+  },
+  {
+    "name": "chrUn_KN150123v1",
+    "length": 51978
+  },
+  {
+    "name": "chrUn_KN149884v1",
+    "length": 51715
+  },
+  {
+    "name": "chrUn_KN150606v1",
+    "length": 51696
+  },
+  {
+    "name": "chrUn_KN150676v1",
+    "length": 51674
+  },
+  {
+    "name": "chrUn_KN149739v1",
+    "length": 51610
+  },
+  {
+    "name": "chrUn_KN150265v1",
+    "length": 51555
+  },
+  {
+    "name": "chrUn_KN150584v1",
+    "length": 51535
+  },
+  {
+    "name": "chrUn_KN150347v1",
+    "length": 51528
+  },
+  {
+    "name": "chrUn_KN149812v1",
+    "length": 51419
+  },
+  {
+    "name": "chrUn_KN150077v1",
+    "length": 51360
+  },
+  {
+    "name": "chrUn_KN149710v1",
+    "length": 50974
+  },
+  {
+    "name": "chrUn_KN150173v1",
+    "length": 50946
+  },
+  {
+    "name": "chrUn_KN149868v1",
+    "length": 50629
+  },
+  {
+    "name": "chrUn_KN149831v1",
+    "length": 50343
+  },
+  {
+    "name": "chrUn_KN150259v1",
+    "length": 50098
+  },
+  {
+    "name": "chrUn_KN150592v1",
+    "length": 50000
+  },
+  {
+    "name": "chrUn_KN150351v1",
+    "length": 49608
+  },
+  {
+    "name": "chrUn_KN150567v1",
+    "length": 49566
+  },
+  {
+    "name": "chrUn_KN150083v1",
+    "length": 49514
+  },
+  {
+    "name": "chrUn_KN150166v1",
+    "length": 49457
+  },
+  {
+    "name": "chrUn_KN150136v1",
+    "length": 49373
+  },
+  {
+    "name": "chrUn_KN150516v1",
+    "length": 49339
+  },
+  {
+    "name": "chrUn_KN149693v1",
+    "length": 49295
+  },
+  {
+    "name": "chrUn_KN149865v1",
+    "length": 49167
+  },
+  {
+    "name": "chrUn_KN150336v1",
+    "length": 48672
+  },
+  {
+    "name": "chrUn_KN150117v1",
+    "length": 48543
+  },
+  {
+    "name": "chrUn_KN150479v1",
+    "length": 48186
+  },
+  {
+    "name": "chrUn_KN149704v1",
+    "length": 48089
+  },
+  {
+    "name": "chrUn_KN150269v1",
+    "length": 48062
+  },
+  {
+    "name": "chrUn_KN150703v1",
+    "length": 48009
+  },
+  {
+    "name": "chrUn_KN150402v1",
+    "length": 47971
+  },
+  {
+    "name": "chrUn_KN149717v1",
+    "length": 47589
+  },
+  {
+    "name": "chrUn_KN149719v1",
+    "length": 47531
+  },
+  {
+    "name": "chrUn_KN150179v1",
+    "length": 47473
+  },
+  {
+    "name": "chrUn_KN149840v1",
+    "length": 46864
+  },
+  {
+    "name": "chrUn_KN150079v1",
+    "length": 46800
+  },
+  {
+    "name": "chrUn_KN149760v1",
+    "length": 46605
+  },
+  {
+    "name": "chrUn_KN149953v1",
+    "length": 46218
+  },
+  {
+    "name": "chrUn_KN150497v1",
+    "length": 46188
+  },
+  {
+    "name": "chrUn_KN150548v1",
+    "length": 46061
+  },
+  {
+    "name": "chrUn_KN150459v1",
+    "length": 45603
+  },
+  {
+    "name": "chrUn_KN150427v1",
+    "length": 45580
+  },
+  {
+    "name": "chrUn_KN150049v1",
+    "length": 45008
+  },
+  {
+    "name": "chrUn_KN150331v1",
+    "length": 44968
+  },
+  {
+    "name": "chrUn_KN150243v1",
+    "length": 44953
+  },
+  {
+    "name": "chrUn_KN149870v1",
+    "length": 44680
+  },
+  {
+    "name": "chrUn_KN150148v1",
+    "length": 44589
+  },
+  {
+    "name": "chrUn_KN150335v1",
+    "length": 44504
+  },
+  {
+    "name": "chrUn_KN149858v1",
+    "length": 44054
+  },
+  {
+    "name": "chrUn_KN150252v1",
+    "length": 43133
+  },
+  {
+    "name": "chrUn_KN149958v1",
+    "length": 43073
+  },
+  {
+    "name": "chrUn_KN150244v1",
+    "length": 42860
+  },
+  {
+    "name": "chrUn_KN150348v1",
+    "length": 42704
+  },
+  {
+    "name": "chrUn_KN150708v1",
+    "length": 42677
+  },
+  {
+    "name": "chrUn_KN150191v1",
+    "length": 42303
+  },
+  {
+    "name": "chrUn_KN150570v1",
+    "length": 42279
+  },
+  {
+    "name": "chrUn_KN149716v1",
+    "length": 42229
+  },
+  {
+    "name": "chrUn_KN149800v1",
+    "length": 42049
+  },
+  {
+    "name": "chrUn_KN150619v1",
+    "length": 41925
+  },
+  {
+    "name": "chrUn_KN150675v1",
+    "length": 41858
+  },
+  {
+    "name": "chrUn_KN150557v1",
+    "length": 41459
+  },
+  {
+    "name": "chrUn_KN150466v1",
+    "length": 41319
+  },
+  {
+    "name": "chrUn_KN149697v1",
+    "length": 40969
+  },
+  {
+    "name": "chrUn_KN150293v1",
+    "length": 40764
+  },
+  {
+    "name": "chrUn_KN150172v1",
+    "length": 40634
+  },
+  {
+    "name": "chrUn_KN150518v1",
+    "length": 40394
+  },
+  {
+    "name": "chrUn_KN149754v1",
+    "length": 40214
+  },
+  {
+    "name": "chrUn_KN149749v1",
+    "length": 40089
+  },
+  {
+    "name": "chrUn_KN149909v1",
+    "length": 40056
+  },
+  {
+    "name": "chrUn_KN149700v1",
+    "length": 40050
+  },
+  {
+    "name": "chrUn_KN150376v1",
+    "length": 39971
+  },
+  {
+    "name": "chrUn_KN149787v1",
+    "length": 39794
+  },
+  {
+    "name": "chrUn_KN150638v1",
+    "length": 39727
+  },
+  {
+    "name": "chrUn_KN150637v1",
+    "length": 39689
+  },
+  {
+    "name": "chrUn_KN150398v1",
+    "length": 39557
+  },
+  {
+    "name": "chrUn_KN150566v1",
+    "length": 39318
+  },
+  {
+    "name": "chrUn_KN150303v1",
+    "length": 39288
+  },
+  {
+    "name": "chrUn_KN150505v1",
+    "length": 39265
+  },
+  {
+    "name": "chrUn_KN149906v1",
+    "length": 38987
+  },
+  {
+    "name": "chrUn_KN150189v1",
+    "length": 38868
+  },
+  {
+    "name": "chrUn_KN149680v1",
+    "length": 38724
+  },
+  {
+    "name": "chrUn_KN149987v1",
+    "length": 38433
+  },
+  {
+    "name": "chrUn_KN149759v1",
+    "length": 38290
+  },
+  {
+    "name": "chrUn_KN150511v1",
+    "length": 38183
+  },
+  {
+    "name": "chrUn_KN149929v1",
+    "length": 38097
+  },
+  {
+    "name": "chrUn_KN150035v1",
+    "length": 38086
+  },
+  {
+    "name": "chrUn_KN150080v1",
+    "length": 37662
+  },
+  {
+    "name": "chrUn_KN150547v1",
+    "length": 37420
+  },
+  {
+    "name": "chrUn_KN150609v1",
+    "length": 37413
+  },
+  {
+    "name": "chrUn_KN150408v1",
+    "length": 37191
+  },
+  {
+    "name": "chrUn_KN150385v1",
+    "length": 37055
+  },
+  {
+    "name": "chrUn_KN149692v1",
+    "length": 36911
+  },
+  {
+    "name": "chrUn_KN150137v1",
+    "length": 36779
+  },
+  {
+    "name": "chrUn_KN149923v1",
+    "length": 36729
+  },
+  {
+    "name": "chrUn_KN150306v1",
+    "length": 36728
+  },
+  {
+    "name": "chrUn_KN150255v1",
+    "length": 36661
+  },
+  {
+    "name": "chrUn_KN150091v1",
+    "length": 36410
+  },
+  {
+    "name": "chrUn_KN150631v1",
+    "length": 36324
+  },
+  {
+    "name": "chrUn_KN150576v1",
+    "length": 36129
+  },
+  {
+    "name": "chrUn_KN149782v1",
+    "length": 36097
+  },
+  {
+    "name": "chrUn_KN150386v1",
+    "length": 35900
+  },
+  {
+    "name": "chrUn_KN150414v1",
+    "length": 35871
+  },
+  {
+    "name": "chrUn_KN150493v1",
+    "length": 35575
+  },
+  {
+    "name": "chrUn_KN149973v1",
+    "length": 35555
+  },
+  {
+    "name": "chrUn_KN149679v1",
+    "length": 35552
+  },
+  {
+    "name": "chrUn_KN149856v1",
+    "length": 35330
+  },
+  {
+    "name": "chrUn_KN150159v1",
+    "length": 35229
+  },
+  {
+    "name": "chrUn_KN150062v1",
+    "length": 35038
+  },
+  {
+    "name": "chrUn_KN149836v1",
+    "length": 34954
+  },
+  {
+    "name": "chrUn_KN150400v1",
+    "length": 34930
+  },
+  {
+    "name": "chrUn_KN150403v1",
+    "length": 34697
+  },
+  {
+    "name": "chrUn_KN149795v1",
+    "length": 34615
+  },
+  {
+    "name": "chrUn_KN149989v1",
+    "length": 34480
+  },
+  {
+    "name": "chrUn_KN150102v1",
+    "length": 34431
+  },
+  {
+    "name": "chrUn_KN150005v1",
+    "length": 34409
+  },
+  {
+    "name": "chrUn_KN150272v1",
+    "length": 34295
+  },
+  {
+    "name": "chrUn_KN150498v1",
+    "length": 34205
+  },
+  {
+    "name": "chrUn_KN150628v1",
+    "length": 33906
+  },
+  {
+    "name": "chrUn_KN150416v1",
+    "length": 33835
+  },
+  {
+    "name": "chrUn_KN150239v1",
+    "length": 33607
+  },
+  {
+    "name": "chrUn_KN149996v1",
+    "length": 33528
+  },
+  {
+    "name": "chrUn_KN150015v1",
+    "length": 33441
+  },
+  {
+    "name": "chrUn_KN149850v1",
+    "length": 33401
+  },
+  {
+    "name": "chrUn_KN149815v1",
+    "length": 33337
+  },
+  {
+    "name": "chrUn_KN150127v1",
+    "length": 33302
+  },
+  {
+    "name": "chrUn_KN149706v1",
+    "length": 33279
+  },
+  {
+    "name": "chrUn_KN149843v1",
+    "length": 33258
+  },
+  {
+    "name": "chrUn_KN150156v1",
+    "length": 33247
+  },
+  {
+    "name": "chrUn_KN150208v1",
+    "length": 33163
+  },
+  {
+    "name": "chrUn_KN149699v1",
+    "length": 33146
+  },
+  {
+    "name": "chrUn_KN149946v1",
+    "length": 33071
+  },
+  {
+    "name": "chrUn_KN150626v1",
+    "length": 32850
+  },
+  {
+    "name": "chrUn_KN149830v1",
+    "length": 32768
+  },
+  {
+    "name": "chrUn_KN150181v1",
+    "length": 32761
+  },
+  {
+    "name": "chrUn_KN150165v1",
+    "length": 32739
+  },
+  {
+    "name": "chrUn_KN150600v1",
+    "length": 32636
+  },
+  {
+    "name": "chrUn_KN150055v1",
+    "length": 32561
+  },
+  {
+    "name": "chrUn_KN150580v1",
+    "length": 32349
+  },
+  {
+    "name": "chrUn_KN150053v1",
+    "length": 32328
+  },
+  {
+    "name": "chrUn_KN150140v1",
+    "length": 32180
+  },
+  {
+    "name": "chrUn_KN150043v1",
+    "length": 31984
+  },
+  {
+    "name": "chrUn_KN150698v1",
+    "length": 31983
+  },
+  {
+    "name": "chrUn_KN150227v1",
+    "length": 31979
+  },
+  {
+    "name": "chrUn_KN150200v1",
+    "length": 31861
+  },
+  {
+    "name": "chrUn_KN149982v1",
+    "length": 31814
+  },
+  {
+    "name": "chrUn_KN150407v1",
+    "length": 31814
+  },
+  {
+    "name": "chrUn_KN149821v1",
+    "length": 31785
+  },
+  {
+    "name": "chrUn_KN150240v1",
+    "length": 31723
+  },
+  {
+    "name": "chrUn_KN150492v1",
+    "length": 31617
+  },
+  {
+    "name": "chrUn_KN150263v1",
+    "length": 31336
+  },
+  {
+    "name": "chrUn_KN150341v1",
+    "length": 31147
+  },
+  {
+    "name": "chrUn_KN150278v1",
+    "length": 30978
+  },
+  {
+    "name": "chrUn_KN149767v1",
+    "length": 30874
+  },
+  {
+    "name": "chrUn_KN150042v1",
+    "length": 30789
+  },
+  {
+    "name": "chrUn_KN150620v1",
+    "length": 30729
+  },
+  {
+    "name": "chrUn_KN149877v1",
+    "length": 30410
+  },
+  {
+    "name": "chrUn_KN149753v1",
+    "length": 30249
+  },
+  {
+    "name": "chrUn_KN149852v1",
+    "length": 30223
+  },
+  {
+    "name": "chrUn_KN150463v1",
+    "length": 29963
+  },
+  {
+    "name": "chrUn_KN150111v1",
+    "length": 29931
+  },
+  {
+    "name": "chrUn_KN150379v1",
+    "length": 29907
+  },
+  {
+    "name": "chrUn_KN149925v1",
+    "length": 29860
+  },
+  {
+    "name": "chrUn_KN150220v1",
+    "length": 29625
+  },
+  {
+    "name": "chrUn_KN149943v1",
+    "length": 29608
+  },
+  {
+    "name": "chrUn_KN150696v1",
+    "length": 29565
+  },
+  {
+    "name": "chrUn_KN150372v1",
+    "length": 29560
+  },
+  {
+    "name": "chrUn_KN150032v1",
+    "length": 29546
+  },
+  {
+    "name": "chrUn_KN150066v1",
+    "length": 29537
+  },
+  {
+    "name": "chrUn_KN150056v1",
+    "length": 29449
+  },
+  {
+    "name": "chrUn_KN150428v1",
+    "length": 29216
+  },
+  {
+    "name": "chrUn_KN149765v1",
+    "length": 29197
+  },
+  {
+    "name": "chrUn_KN150085v1",
+    "length": 29177
+  },
+  {
+    "name": "chrUn_KN150349v1",
+    "length": 29114
+  },
+  {
+    "name": "chrUn_KN150134v1",
+    "length": 29067
+  },
+  {
+    "name": "chrUn_KN149838v1",
+    "length": 29025
+  },
+  {
+    "name": "chrUn_KN150019v1",
+    "length": 28998
+  },
+  {
+    "name": "chrUn_KN150572v1",
+    "length": 28871
+  },
+  {
+    "name": "chrUn_KN150001v1",
+    "length": 28767
+  },
+  {
+    "name": "chrUn_KN150340v1",
+    "length": 28741
+  },
+  {
+    "name": "chrUn_KN149846v1",
+    "length": 28664
+  },
+  {
+    "name": "chrUn_KN150074v1",
+    "length": 28653
+  },
+  {
+    "name": "chrUn_KN150330v1",
+    "length": 28440
+  },
+  {
+    "name": "chrUn_KN150168v1",
+    "length": 28382
+  },
+  {
+    "name": "chrUn_KN149921v1",
+    "length": 28254
+  },
+  {
+    "name": "chrUn_KN150495v1",
+    "length": 28160
+  },
+  {
+    "name": "chrUn_KN150221v1",
+    "length": 28122
+  },
+  {
+    "name": "chrUn_KN150643v1",
+    "length": 28088
+  },
+  {
+    "name": "chrUn_KN150178v1",
+    "length": 28040
+  },
+  {
+    "name": "chrUn_KN150651v1",
+    "length": 28018
+  },
+  {
+    "name": "chrUn_KN150656v1",
+    "length": 28006
+  },
+  {
+    "name": "chrUn_KN149893v1",
+    "length": 27995
+  },
+  {
+    "name": "chrUn_KN150635v1",
+    "length": 27947
+  },
+  {
+    "name": "chrUn_KN149705v1",
+    "length": 27926
+  },
+  {
+    "name": "chrUn_KN149709v1",
+    "length": 27814
+  },
+  {
+    "name": "chrUn_KN149737v1",
+    "length": 27700
+  },
+  {
+    "name": "chrUn_KN150639v1",
+    "length": 27620
+  },
+  {
+    "name": "chrUn_KN150537v1",
+    "length": 27568
+  },
+  {
+    "name": "chrUn_KN150120v1",
+    "length": 27511
+  },
+  {
+    "name": "chrUn_KN150357v1",
+    "length": 27326
+  },
+  {
+    "name": "chrUn_KN150067v1",
+    "length": 27325
+  },
+  {
+    "name": "chrUn_KN149829v1",
+    "length": 27323
+  },
+  {
+    "name": "chrUn_KN150151v1",
+    "length": 27317
+  },
+  {
+    "name": "chrUn_KN150124v1",
+    "length": 27208
+  },
+  {
+    "name": "chrUn_KN149799v1",
+    "length": 27060
+  },
+  {
+    "name": "chrUn_KN150251v1",
+    "length": 26988
+  },
+  {
+    "name": "chrUn_KN150343v1",
+    "length": 26928
+  },
+  {
+    "name": "chrUn_KN150508v1",
+    "length": 26814
+  },
+  {
+    "name": "chrUn_KN150489v1",
+    "length": 26739
+  },
+  {
+    "name": "chrUn_KN150573v1",
+    "length": 26604
+  },
+  {
+    "name": "chrUn_KN150559v1",
+    "length": 26580
+  },
+  {
+    "name": "chrUn_KN150391v1",
+    "length": 26543
+  },
+  {
+    "name": "chrUn_KN150025v1",
+    "length": 26343
+  },
+  {
+    "name": "chrUn_KN150661v1",
+    "length": 26250
+  },
+  {
+    "name": "chrUn_KN150690v1",
+    "length": 26145
+  },
+  {
+    "name": "chrUn_KN150699v1",
+    "length": 26100
+  },
+  {
+    "name": "chrUn_KN150627v1",
+    "length": 26060
+  },
+  {
+    "name": "chrUn_KN149818v1",
+    "length": 25942
+  },
+  {
+    "name": "chrUn_KN149814v1",
+    "length": 25878
+  },
+  {
+    "name": "chrUn_KN149835v1",
+    "length": 25861
+  },
+  {
+    "name": "chrUn_KN150478v1",
+    "length": 25813
+  },
+  {
+    "name": "chrUn_KN150291v1",
+    "length": 25796
+  },
+  {
+    "name": "chrUn_KN150017v1",
+    "length": 25636
+  },
+  {
+    "name": "chrUn_KN149796v1",
+    "length": 25635
+  },
+  {
+    "name": "chrUn_KN149721v1",
+    "length": 25462
+  },
+  {
+    "name": "chrUn_KN149794v1",
+    "length": 25440
+  },
+  {
+    "name": "chrUn_KN150468v1",
+    "length": 25381
+  },
+  {
+    "name": "chrUn_KN150450v1",
+    "length": 25362
+  },
+  {
+    "name": "chrUn_KN150285v1",
+    "length": 25361
+  },
+  {
+    "name": "chrUn_KN150226v1",
+    "length": 25293
+  },
+  {
+    "name": "chrUn_KN150604v1",
+    "length": 25236
+  },
+  {
+    "name": "chrUn_KN150101v1",
+    "length": 25174
+  },
+  {
+    "name": "chrUn_KN149944v1",
+    "length": 24909
+  },
+  {
+    "name": "chrUn_KN149727v1",
+    "length": 24871
+  },
+  {
+    "name": "chrUn_KN150464v1",
+    "length": 24865
+  },
+  {
+    "name": "chrUn_KN150126v1",
+    "length": 24847
+  },
+  {
+    "name": "chrUn_KN149892v1",
+    "length": 24638
+  },
+  {
+    "name": "chrUn_KN150462v1",
+    "length": 24623
+  },
+  {
+    "name": "chrUn_KN150175v1",
+    "length": 24612
+  },
+  {
+    "name": "chrUn_KN150569v1",
+    "length": 24359
+  },
+  {
+    "name": "chrUn_KN150088v1",
+    "length": 24203
+  },
+  {
+    "name": "chrUn_KN150084v1",
+    "length": 24192
+  },
+  {
+    "name": "chrUn_KN150114v1",
+    "length": 24178
+  },
+  {
+    "name": "chrUn_KN150224v1",
+    "length": 24154
+  },
+  {
+    "name": "chrUn_KN150684v1",
+    "length": 24053
+  },
+  {
+    "name": "chrUn_KN150061v1",
+    "length": 24048
+  },
+  {
+    "name": "chrUn_KN150324v1",
+    "length": 24032
+  },
+  {
+    "name": "chrUn_KN150203v1",
+    "length": 24004
+  },
+  {
+    "name": "chrUn_KN150186v1",
+    "length": 23923
+  },
+  {
+    "name": "chrUn_KN150282v1",
+    "length": 23758
+  },
+  {
+    "name": "chrUn_KN150579v1",
+    "length": 23586
+  },
+  {
+    "name": "chrUn_KN150299v1",
+    "length": 23511
+  },
+  {
+    "name": "chrUn_KN150297v1",
+    "length": 23472
+  },
+  {
+    "name": "chrUn_KN149924v1",
+    "length": 23395
+  },
+  {
+    "name": "chrUn_KN149947v1",
+    "length": 23293
+  },
+  {
+    "name": "chrUn_KN150305v1",
+    "length": 23261
+  },
+  {
+    "name": "chrUn_KN150539v1",
+    "length": 23246
+  },
+  {
+    "name": "chrUn_KN150045v1",
+    "length": 23207
+  },
+  {
+    "name": "chrUn_KN149855v1",
+    "length": 23165
+  },
+  {
+    "name": "chrUn_KN150490v1",
+    "length": 23057
+  },
+  {
+    "name": "chrUn_KN150384v1",
+    "length": 22969
+  },
+  {
+    "name": "chrUn_KN150562v1",
+    "length": 22875
+  },
+  {
+    "name": "chrUn_KN150332v1",
+    "length": 22862
+  },
+  {
+    "name": "chrUn_KN150645v1",
+    "length": 22839
+  },
+  {
+    "name": "chrUn_KN149979v1",
+    "length": 22834
+  },
+  {
+    "name": "chrUn_KN150363v1",
+    "length": 22766
+  },
+  {
+    "name": "chrUn_KN150602v1",
+    "length": 22730
+  },
+  {
+    "name": "chrUn_KN149871v1",
+    "length": 22553
+  },
+  {
+    "name": "chrUn_KN150334v1",
+    "length": 22542
+  },
+  {
+    "name": "chrUn_KN150625v1",
+    "length": 22486
+  },
+  {
+    "name": "chrUn_KN150501v1",
+    "length": 22392
+  },
+  {
+    "name": "chrUn_KN150270v1",
+    "length": 22285
+  },
+  {
+    "name": "chrUn_KN150388v1",
+    "length": 22284
+  },
+  {
+    "name": "chrUn_KN150183v1",
+    "length": 22266
+  },
+  {
+    "name": "chrUn_KN150561v1",
+    "length": 22238
+  },
+  {
+    "name": "chrUn_KN150289v1",
+    "length": 22206
+  },
+  {
+    "name": "chrUn_KN150023v1",
+    "length": 22153
+  },
+  {
+    "name": "chrUn_KN149825v1",
+    "length": 22128
+  },
+  {
+    "name": "chrUn_KN149741v1",
+    "length": 21941
+  },
+  {
+    "name": "chrUn_KN150668v1",
+    "length": 21856
+  },
+  {
+    "name": "chrUn_KN150154v1",
+    "length": 21695
+  },
+  {
+    "name": "chrUn_KN150177v1",
+    "length": 21670
+  },
+  {
+    "name": "chrUn_KN149779v1",
+    "length": 21664
+  },
+  {
+    "name": "chrUn_KN149733v1",
+    "length": 21637
+  },
+  {
+    "name": "chrUn_KN150532v1",
+    "length": 21602
+  },
+  {
+    "name": "chrUn_KN150016v1",
+    "length": 21592
+  },
+  {
+    "name": "chrUn_KN150426v1",
+    "length": 21499
+  },
+  {
+    "name": "chrUn_KN149869v1",
+    "length": 21474
+  },
+  {
+    "name": "chrUn_KN150058v1",
+    "length": 21348
+  },
+  {
+    "name": "chrUn_KN149919v1",
+    "length": 21073
+  },
+  {
+    "name": "chrUn_KN150496v1",
+    "length": 21062
+  },
+  {
+    "name": "chrUn_KN149743v1",
+    "length": 21023
+  },
+  {
+    "name": "chrUn_KN150309v1",
+    "length": 20999
+  },
+  {
+    "name": "chrUn_KN150521v1",
+    "length": 20896
+  },
+  {
+    "name": "chrUn_KN150640v1",
+    "length": 20890
+  },
+  {
+    "name": "chrUn_KN150411v1",
+    "length": 20886
+  },
+  {
+    "name": "chrUn_KN150527v1",
+    "length": 20880
+  },
+  {
+    "name": "chrUn_KN150063v1",
+    "length": 20846
+  },
+  {
+    "name": "chrUn_KN150047v1",
+    "length": 20749
+  },
+  {
+    "name": "chrUn_KN150313v1",
+    "length": 20655
+  },
+  {
+    "name": "chrUn_KN149961v1",
+    "length": 20600
+  },
+  {
+    "name": "chrUn_KN149708v1",
+    "length": 20567
+  },
+  {
+    "name": "chrUn_KN150644v1",
+    "length": 20534
+  },
+  {
+    "name": "chrUn_KN150636v1",
+    "length": 20513
+  },
+  {
+    "name": "chrUn_KN150310v1",
+    "length": 20509
+  },
+  {
+    "name": "chrUn_KN150565v1",
+    "length": 20464
+  },
+  {
+    "name": "chrUn_KN150225v1",
+    "length": 20429
+  },
+  {
+    "name": "chrUn_KN150315v1",
+    "length": 20424
+  },
+  {
+    "name": "chrUn_KN149849v1",
+    "length": 20421
+  },
+  {
+    "name": "chrUn_KN150337v1",
+    "length": 20260
+  },
+  {
+    "name": "chrUn_KN149977v1",
+    "length": 20138
+  },
+  {
+    "name": "chrUn_KN150242v1",
+    "length": 20063
+  },
+  {
+    "name": "chrUn_KN150327v1",
+    "length": 19949
+  },
+  {
+    "name": "chrUn_KN150040v1",
+    "length": 19896
+  },
+  {
+    "name": "chrUn_KN150500v1",
+    "length": 19866
+  },
+  {
+    "name": "chrUn_KN149764v1",
+    "length": 19831
+  },
+  {
+    "name": "chrUn_KN149955v1",
+    "length": 19758
+  },
+  {
+    "name": "chrUn_KN149780v1",
+    "length": 19718
+  },
+  {
+    "name": "chrUn_KN150344v1",
+    "length": 19681
+  },
+  {
+    "name": "chrUn_KN149763v1",
+    "length": 19644
+  },
+  {
+    "name": "chrUn_KN150322v1",
+    "length": 19644
+  },
+  {
+    "name": "chrUn_KN150353v1",
+    "length": 19631
+  },
+  {
+    "name": "chrUn_KN150710v1",
+    "length": 19629
+  },
+  {
+    "name": "chrUn_KN150629v1",
+    "length": 19604
+  },
+  {
+    "name": "chrUn_KN149974v1",
+    "length": 19596
+  },
+  {
+    "name": "chrUn_KN150003v1",
+    "length": 19572
+  },
+  {
+    "name": "chrUn_KN150633v1",
+    "length": 19558
+  },
+  {
+    "name": "chrUn_KN150689v1",
+    "length": 19550
+  },
+  {
+    "name": "chrUn_KN150325v1",
+    "length": 19525
+  },
+  {
+    "name": "chrUn_KN150028v1",
+    "length": 19517
+  },
+  {
+    "name": "chrUn_KN150108v1",
+    "length": 19459
+  },
+  {
+    "name": "chrUn_KN149731v1",
+    "length": 19431
+  },
+  {
+    "name": "chrUn_KN150514v1",
+    "length": 19391
+  },
+  {
+    "name": "chrUn_KN150594v1",
+    "length": 19382
+  },
+  {
+    "name": "chrUn_KN150399v1",
+    "length": 19362
+  },
+  {
+    "name": "chrUn_KN150236v1",
+    "length": 19315
+  },
+  {
+    "name": "chrUn_KN150113v1",
+    "length": 19310
+  },
+  {
+    "name": "chrUn_KN150187v1",
+    "length": 19179
+  },
+  {
+    "name": "chrUn_KN149744v1",
+    "length": 19164
+  },
+  {
+    "name": "chrUn_KN150390v1",
+    "length": 19066
+  },
+  {
+    "name": "chrUn_KN149715v1",
+    "length": 19020
+  },
+  {
+    "name": "chrUn_KN150599v1",
+    "length": 19019
+  },
+  {
+    "name": "chrUn_KN150523v1",
+    "length": 19004
+  },
+  {
+    "name": "chrUn_KN150589v1",
+    "length": 18957
+  },
+  {
+    "name": "chrUn_KN150212v1",
+    "length": 18932
+  },
+  {
+    "name": "chrUn_KN150195v1",
+    "length": 18921
+  },
+  {
+    "name": "chrUn_KN150308v1",
+    "length": 18907
+  },
+  {
+    "name": "chrUn_KN149775v1",
+    "length": 18776
+  },
+  {
+    "name": "chrUn_KN150157v1",
+    "length": 18756
+  },
+  {
+    "name": "chrUn_KN150624v1",
+    "length": 18713
+  },
+  {
+    "name": "chrUn_KN150115v1",
+    "length": 18676
+  },
+  {
+    "name": "chrUn_KN150301v1",
+    "length": 18664
+  },
+  {
+    "name": "chrUn_KN150234v1",
+    "length": 18511
+  },
+  {
+    "name": "chrUn_KN150574v1",
+    "length": 18499
+  },
+  {
+    "name": "chrUn_KN150368v1",
+    "length": 18491
+  },
+  {
+    "name": "chrUn_KN150454v1",
+    "length": 18479
+  },
+  {
+    "name": "chrUn_KN150654v1",
+    "length": 18414
+  },
+  {
+    "name": "chrUn_KN150248v1",
+    "length": 18273
+  },
+  {
+    "name": "chrUn_KN150290v1",
+    "length": 18248
+  },
+  {
+    "name": "chrUn_KN149914v1",
+    "length": 18241
+  },
+  {
+    "name": "chrUn_KN150198v1",
+    "length": 18196
+  },
+  {
+    "name": "chrUn_KN149920v1",
+    "length": 18168
+  },
+  {
+    "name": "chrUn_KN150404v1",
+    "length": 18160
+  },
+  {
+    "name": "chrUn_KN150323v1",
+    "length": 18137
+  },
+  {
+    "name": "chrUn_KN150284v1",
+    "length": 18131
+  },
+  {
+    "name": "chrUn_KN150652v1",
+    "length": 18075
+  },
+  {
+    "name": "chrUn_KN149762v1",
+    "length": 17936
+  },
+  {
+    "name": "chrUn_KN150536v1",
+    "length": 17908
+  },
+  {
+    "name": "chrUn_KN149983v1",
+    "length": 17884
+  },
+  {
+    "name": "chrUn_KN150160v1",
+    "length": 17824
+  },
+  {
+    "name": "chrUn_KN150662v1",
+    "length": 17820
+  },
+  {
+    "name": "chrUn_KN150436v1",
+    "length": 17739
+  },
+  {
+    "name": "chrUn_KN150009v1",
+    "length": 17727
+  },
+  {
+    "name": "chrUn_KN150564v1",
+    "length": 17709
+  },
+  {
+    "name": "chrUn_KN150429v1",
+    "length": 17683
+  },
+  {
+    "name": "chrUn_KN149768v1",
+    "length": 17671
+  },
+  {
+    "name": "chrUn_KN150534v1",
+    "length": 17661
+  },
+  {
+    "name": "chrUn_KN149842v1",
+    "length": 17614
+  },
+  {
+    "name": "chrUn_KN150549v1",
+    "length": 17599
+  },
+  {
+    "name": "chrUn_KN150488v1",
+    "length": 17582
+  },
+  {
+    "name": "chrUn_KN150545v1",
+    "length": 17546
+  },
+  {
+    "name": "chrUn_KN150475v1",
+    "length": 17517
+  },
+  {
+    "name": "chrUn_KN149970v1",
+    "length": 17511
+  },
+  {
+    "name": "chrUn_KN150458v1",
+    "length": 17481
+  },
+  {
+    "name": "chrUn_KN150002v1",
+    "length": 17430
+  },
+  {
+    "name": "chrUn_KN150328v1",
+    "length": 17410
+  },
+  {
+    "name": "chrUn_KN149860v1",
+    "length": 17408
+  },
+  {
+    "name": "chrUn_KN150256v1",
+    "length": 17390
+  },
+  {
+    "name": "chrUn_KN150586v1",
+    "length": 17388
+  },
+  {
+    "name": "chrUn_KN149834v1",
+    "length": 17343
+  },
+  {
+    "name": "chrUn_KN150483v1",
+    "length": 17332
+  },
+  {
+    "name": "chrUn_KN150397v1",
+    "length": 17295
+  },
+  {
+    "name": "chrUn_KN150312v1",
+    "length": 17282
+  },
+  {
+    "name": "chrUn_KN149791v1",
+    "length": 17273
+  },
+  {
+    "name": "chrUn_KN150406v1",
+    "length": 17215
+  },
+  {
+    "name": "chrUn_KN150362v1",
+    "length": 17145
+  },
+  {
+    "name": "chrUn_KN150394v1",
+    "length": 17139
+  },
+  {
+    "name": "chrUn_KN149888v1",
+    "length": 17117
+  },
+  {
+    "name": "chrUn_KN150141v1",
+    "length": 17117
+  },
+  {
+    "name": "chrUn_KN150228v1",
+    "length": 17061
+  },
+  {
+    "name": "chrUn_KN150345v1",
+    "length": 17012
+  },
+  {
+    "name": "chrUn_KN150264v1",
+    "length": 16955
+  },
+  {
+    "name": "chrUn_KN150707v1",
+    "length": 16938
+  },
+  {
+    "name": "chrUn_KN149993v1",
+    "length": 16921
+  },
+  {
+    "name": "chrUn_KN150683v1",
+    "length": 16822
+  },
+  {
+    "name": "chrUn_KN149978v1",
+    "length": 16801
+  },
+  {
+    "name": "chrUn_KN150219v1",
+    "length": 16672
+  },
+  {
+    "name": "chrUn_KN150139v1",
+    "length": 16647
+  },
+  {
+    "name": "chrUn_KN149752v1",
+    "length": 16628
+  },
+  {
+    "name": "chrUn_KN150059v1",
+    "length": 16588
+  },
+  {
+    "name": "chrUn_KN150199v1",
+    "length": 16564
+  },
+  {
+    "name": "chrUn_KN150571v1",
+    "length": 16505
+  },
+  {
+    "name": "chrUn_KN149913v1",
+    "length": 16487
+  },
+  {
+    "name": "chrUn_KN150430v1",
+    "length": 16452
+  },
+  {
+    "name": "chrUn_KN150211v1",
+    "length": 16386
+  },
+  {
+    "name": "chrUn_KN150705v1",
+    "length": 16373
+  },
+  {
+    "name": "chrUn_KN150184v1",
+    "length": 16312
+  },
+  {
+    "name": "chrUn_KN149747v1",
+    "length": 16275
+  },
+  {
+    "name": "chrUn_KN150517v1",
+    "length": 16171
+  },
+  {
+    "name": "chrUn_KN149757v1",
+    "length": 16145
+  },
+  {
+    "name": "chrUn_KN150054v1",
+    "length": 16143
+  },
+  {
+    "name": "chrUn_KN150213v1",
+    "length": 16101
+  },
+  {
+    "name": "chrUn_KN149936v1",
+    "length": 16058
+  },
+  {
+    "name": "chrUn_KN150142v1",
+    "length": 16050
+  },
+  {
+    "name": "chrUn_KN149902v1",
+    "length": 16044
+  },
+  {
+    "name": "chrUn_KN149732v1",
+    "length": 16041
+  },
+  {
+    "name": "chrUn_KN150634v1",
+    "length": 16020
+  },
+  {
+    "name": "chrUn_KN149803v1",
+    "length": 16018
+  },
+  {
+    "name": "chrUn_KN150052v1",
+    "length": 15943
+  },
+  {
+    "name": "chrUn_KN150352v1",
+    "length": 15907
+  },
+  {
+    "name": "chrUn_KN149751v1",
+    "length": 15848
+  },
+  {
+    "name": "chrUn_KN150622v1",
+    "length": 15811
+  },
+  {
+    "name": "chrUn_KN150319v1",
+    "length": 15807
+  },
+  {
+    "name": "chrUn_KN150311v1",
+    "length": 15747
+  },
+  {
+    "name": "chrUn_KN150613v1",
+    "length": 15739
+  },
+  {
+    "name": "chrUn_KN150360v1",
+    "length": 15639
+  },
+  {
+    "name": "chrUn_KN150008v1",
+    "length": 15572
+  },
+  {
+    "name": "chrUn_KN150526v1",
+    "length": 15513
+  },
+  {
+    "name": "chrUn_KN150116v1",
+    "length": 15497
+  },
+  {
+    "name": "chrUn_KN149808v1",
+    "length": 15454
+  },
+  {
+    "name": "chrUn_KN150202v1",
+    "length": 15451
+  },
+  {
+    "name": "chrUn_KN150246v1",
+    "length": 15365
+  },
+  {
+    "name": "chrUn_KN150218v1",
+    "length": 15354
+  },
+  {
+    "name": "chrUn_KN150669v1",
+    "length": 15325
+  },
+  {
+    "name": "chrUn_KN150540v1",
+    "length": 15288
+  },
+  {
+    "name": "chrUn_KN150268v1",
+    "length": 15280
+  },
+  {
+    "name": "chrUn_KN150423v1",
+    "length": 15221
+  },
+  {
+    "name": "chrUn_KN150387v1",
+    "length": 15215
+  },
+  {
+    "name": "chrUn_KN150682v1",
+    "length": 15190
+  },
+  {
+    "name": "chrUn_KN149806v1",
+    "length": 15157
+  },
+  {
+    "name": "chrUn_KN150531v1",
+    "length": 15090
+  },
+  {
+    "name": "chrUn_KN150364v1",
+    "length": 15084
+  },
+  {
+    "name": "chrUn_KN150413v1",
+    "length": 15078
+  },
+  {
+    "name": "chrUn_KN149894v1",
+    "length": 15058
+  },
+  {
+    "name": "chrUn_KN150422v1",
+    "length": 15053
+  },
+  {
+    "name": "chrUn_KN149810v1",
+    "length": 15043
+  },
+  {
+    "name": "chrUn_KN150144v1",
+    "length": 14974
+  },
+  {
+    "name": "chrUn_KN150484v1",
+    "length": 14965
+  },
+  {
+    "name": "chrUn_KN150071v1",
+    "length": 14960
+  },
+  {
+    "name": "chrUn_KN150421v1",
+    "length": 14951
+  },
+  {
+    "name": "chrUn_KN150647v1",
+    "length": 14938
+  },
+  {
+    "name": "chrUn_KN150418v1",
+    "length": 14930
+  },
+  {
+    "name": "chrUn_KN150451v1",
+    "length": 14920
+  },
+  {
+    "name": "chrUn_KN150550v1",
+    "length": 14915
+  },
+  {
+    "name": "chrUn_KN150482v1",
+    "length": 14895
+  },
+  {
+    "name": "chrUn_KN150317v1",
+    "length": 14866
+  },
+  {
+    "name": "chrUn_KN150410v1",
+    "length": 14841
+  },
+  {
+    "name": "chrUn_KN150695v1",
+    "length": 14840
+  },
+  {
+    "name": "chrUn_KN149730v1",
+    "length": 14804
+  },
+  {
+    "name": "chrUn_KN149761v1",
+    "length": 14795
+  },
+  {
+    "name": "chrUn_KN149965v1",
+    "length": 14790
+  },
+  {
+    "name": "chrUn_KN150641v1",
+    "length": 14778
+  },
+  {
+    "name": "chrUn_KN149866v1",
+    "length": 14752
+  },
+  {
+    "name": "chrUn_KN150093v1",
+    "length": 14738
+  },
+  {
+    "name": "chrUn_KN150010v1",
+    "length": 14703
+  },
+  {
+    "name": "chrUn_KN149766v1",
+    "length": 14664
+  },
+  {
+    "name": "chrUn_KN150469v1",
+    "length": 14614
+  },
+  {
+    "name": "chrUn_KN150064v1",
+    "length": 14598
+  },
+  {
+    "name": "chrUn_KN150472v1",
+    "length": 14586
+  },
+  {
+    "name": "chrUn_KN150713v1",
+    "length": 14579
+  },
+  {
+    "name": "chrUn_KN150092v1",
+    "length": 14544
+  },
+  {
+    "name": "chrUn_KN150197v1",
+    "length": 14532
+  },
+  {
+    "name": "chrUn_KN150076v1",
+    "length": 14425
+  },
+  {
+    "name": "chrUn_KN150138v1",
+    "length": 14383
+  },
+  {
+    "name": "chrUn_KN150593v1",
+    "length": 14353
+  },
+  {
+    "name": "chrUn_KN149861v1",
+    "length": 14336
+  },
+  {
+    "name": "chrUn_KN150506v1",
+    "length": 14319
+  },
+  {
+    "name": "chrUn_KN149928v1",
+    "length": 14297
+  },
+  {
+    "name": "chrUn_KN150420v1",
+    "length": 14290
+  },
+  {
+    "name": "chrUn_KN149771v1",
+    "length": 14151
+  },
+  {
+    "name": "chrUn_KN150419v1",
+    "length": 14114
+  },
+  {
+    "name": "chrUn_KN149937v1",
+    "length": 14110
+  },
+  {
+    "name": "chrUn_KN150588v1",
+    "length": 14103
+  },
+  {
+    "name": "chrUn_KN150382v1",
+    "length": 14074
+  },
+  {
+    "name": "chrUn_KN149999v1",
+    "length": 14071
+  },
+  {
+    "name": "chrUn_KN150070v1",
+    "length": 14070
+  },
+  {
+    "name": "chrUn_KN150679v1",
+    "length": 14065
+  },
+  {
+    "name": "chrUn_KN149905v1",
+    "length": 14056
+  },
+  {
+    "name": "chrUn_KN150073v1",
+    "length": 14052
+  },
+  {
+    "name": "chrUn_KN149897v1",
+    "length": 14044
+  },
+  {
+    "name": "chrUn_KN149823v1",
+    "length": 14034
+  },
+  {
+    "name": "chrUn_KN150553v1",
+    "length": 14032
+  },
+  {
+    "name": "chrUn_KN150512v1",
+    "length": 14003
+  },
+  {
+    "name": "chrUn_KN150132v1",
+    "length": 13999
+  },
+  {
+    "name": "chrUn_KN150674v1",
+    "length": 13959
+  },
+  {
+    "name": "chrUn_KN150283v1",
+    "length": 13933
+  },
+  {
+    "name": "chrUn_KN149750v1",
+    "length": 13928
+  },
+  {
+    "name": "chrUn_KN149703v1",
+    "length": 13902
+  },
+  {
+    "name": "chrUn_KN150075v1",
+    "length": 13883
+  },
+  {
+    "name": "chrUn_KN150217v1",
+    "length": 13840
+  },
+  {
+    "name": "chrUn_KN150371v1",
+    "length": 13836
+  },
+  {
+    "name": "chrUn_KN150275v1",
+    "length": 13800
+  },
+  {
+    "name": "chrUn_KN150577v1",
+    "length": 13719
+  },
+  {
+    "name": "chrUn_KN149969v1",
+    "length": 13714
+  },
+  {
+    "name": "chrUn_KN150235v1",
+    "length": 13664
+  },
+  {
+    "name": "chrUn_KN149899v1",
+    "length": 13632
+  },
+  {
+    "name": "chrUn_KN150194v1",
+    "length": 13629
+  },
+  {
+    "name": "chrUn_KN149941v1",
+    "length": 13607
+  },
+  {
+    "name": "chrUn_KN150453v1",
+    "length": 13591
+  },
+  {
+    "name": "chrUn_KN150014v1",
+    "length": 13588
+  },
+  {
+    "name": "chrUn_KN150250v1",
+    "length": 13560
+  },
+  {
+    "name": "chrUn_KN149827v1",
+    "length": 13555
+  },
+  {
+    "name": "chrUn_KN150302v1",
+    "length": 13538
+  },
+  {
+    "name": "chrUn_KN150671v1",
+    "length": 13526
+  },
+  {
+    "name": "chrUn_KN150694v1",
+    "length": 13510
+  },
+  {
+    "name": "chrUn_KN150660v1",
+    "length": 13470
+  },
+  {
+    "name": "chrUn_KN150167v1",
+    "length": 13466
+  },
+  {
+    "name": "chrUn_KN150174v1",
+    "length": 13450
+  },
+  {
+    "name": "chrUn_KN149933v1",
+    "length": 13433
+  },
+  {
+    "name": "chrUn_KN149722v1",
+    "length": 13397
+  },
+  {
+    "name": "chrUn_KN150680v1",
+    "length": 13379
+  },
+  {
+    "name": "chrUn_KN149875v1",
+    "length": 13354
+  },
+  {
+    "name": "chrUn_KN150072v1",
+    "length": 13309
+  },
+  {
+    "name": "chrUn_KN150685v1",
+    "length": 13309
+  },
+  {
+    "name": "chrUn_KN149793v1",
+    "length": 13298
+  },
+  {
+    "name": "chrUn_KN150329v1",
+    "length": 13297
+  },
+  {
+    "name": "chrUn_KN150687v1",
+    "length": 13294
+  },
+  {
+    "name": "chrUn_KN149772v1",
+    "length": 13273
+  },
+  {
+    "name": "chrUn_KN150510v1",
+    "length": 13237
+  },
+  {
+    "name": "chrUn_KN150528v1",
+    "length": 13138
+  },
+  {
+    "name": "chrUn_KN150373v1",
+    "length": 13130
+  },
+  {
+    "name": "chrUn_KN150089v1",
+    "length": 13104
+  },
+  {
+    "name": "chrUn_KN149896v1",
+    "length": 13102
+  },
+  {
+    "name": "chrUn_KN150007v1",
+    "length": 13072
+  },
+  {
+    "name": "chrUn_KN150502v1",
+    "length": 13027
+  },
+  {
+    "name": "chrUn_KN150491v1",
+    "length": 13001
+  },
+  {
+    "name": "chrUn_KN149839v1",
+    "length": 12998
+  },
+  {
+    "name": "chrUn_KN150011v1",
+    "length": 12995
+  },
+  {
+    "name": "chrUn_KN149789v1",
+    "length": 12990
+  },
+  {
+    "name": "chrUn_KN150276v1",
+    "length": 12942
+  },
+  {
+    "name": "chrUn_KN149864v1",
+    "length": 12929
+  },
+  {
+    "name": "chrUn_KN150081v1",
+    "length": 12836
+  },
+  {
+    "name": "chrUn_KN149853v1",
+    "length": 12817
+  },
+  {
+    "name": "chrUn_KN149981v1",
+    "length": 12811
+  },
+  {
+    "name": "chrUn_KN149908v1",
+    "length": 12800
+  },
+  {
+    "name": "chrUn_KN150069v1",
+    "length": 12799
+  },
+  {
+    "name": "chrUn_KN150257v1",
+    "length": 12735
+  },
+  {
+    "name": "chrUn_KN150697v1",
+    "length": 12709
+  },
+  {
+    "name": "chrUn_KN150161v1",
+    "length": 12647
+  },
+  {
+    "name": "chrUn_KN150271v1",
+    "length": 12637
+  },
+  {
+    "name": "chrUn_KN150507v1",
+    "length": 12629
+  },
+  {
+    "name": "chrUn_KN150692v1",
+    "length": 12590
+  },
+  {
+    "name": "chrUn_KN150193v1",
+    "length": 12580
+  },
+  {
+    "name": "chrUn_KN150210v1",
+    "length": 12550
+  },
+  {
+    "name": "chrUn_KN149922v1",
+    "length": 12529
+  },
+  {
+    "name": "chrUn_KN149807v1",
+    "length": 12512
+  },
+  {
+    "name": "chrUn_KN150595v1",
+    "length": 12507
+  },
+  {
+    "name": "chrUn_KN150598v1",
+    "length": 12499
+  },
+  {
+    "name": "chrUn_KN150288v1",
+    "length": 12496
+  },
+  {
+    "name": "chrUn_KN149832v1",
+    "length": 12483
+  },
+  {
+    "name": "chrUn_KN149938v1",
+    "length": 12455
+  },
+  {
+    "name": "chrUn_KN150314v1",
+    "length": 12455
+  },
+  {
+    "name": "chrUn_KN149934v1",
+    "length": 12451
+  },
+  {
+    "name": "chrUn_KN150446v1",
+    "length": 12446
+  },
+  {
+    "name": "chrUn_KN150441v1",
+    "length": 12439
+  },
+  {
+    "name": "chrUn_KN149883v1",
+    "length": 12434
+  },
+  {
+    "name": "chrUn_KN149805v1",
+    "length": 12432
+  },
+  {
+    "name": "chrUn_KN150585v1",
+    "length": 12430
+  },
+  {
+    "name": "chrUn_KN150029v1",
+    "length": 12415
+  },
+  {
+    "name": "chrUn_KN150582v1",
+    "length": 12396
+  },
+  {
+    "name": "chrUn_KN150581v1",
+    "length": 12355
+  },
+  {
+    "name": "chrUn_KN149774v1",
+    "length": 12337
+  },
+  {
+    "name": "chrUn_KN150541v1",
+    "length": 12323
+  },
+  {
+    "name": "chrUn_KN150260v1",
+    "length": 12318
+  },
+  {
+    "name": "chrUn_KN150333v1",
+    "length": 12275
+  },
+  {
+    "name": "chrUn_KN150128v1",
+    "length": 12262
+  },
+  {
+    "name": "chrUn_KN150249v1",
+    "length": 12261
+  },
+  {
+    "name": "chrUn_KN150274v1",
+    "length": 12247
+  },
+  {
+    "name": "chrUn_KN149872v1",
+    "length": 12222
+  },
+  {
+    "name": "chrUn_KN150542v1",
+    "length": 12167
+  },
+  {
+    "name": "chrUn_KN150254v1",
+    "length": 12144
+  },
+  {
+    "name": "chrUn_KN150380v1",
+    "length": 12144
+  },
+  {
+    "name": "chrUn_KN150538v1",
+    "length": 12119
+  },
+  {
+    "name": "chrUn_KN150558v1",
+    "length": 12115
+  },
+  {
+    "name": "chrUn_KN150078v1",
+    "length": 12098
+  },
+  {
+    "name": "chrUn_KN149851v1",
+    "length": 12094
+  },
+  {
+    "name": "chrUn_KN150504v1",
+    "length": 12094
+  },
+  {
+    "name": "chrUn_KN150393v1",
+    "length": 12073
+  },
+  {
+    "name": "chrUn_KN150445v1",
+    "length": 12072
+  },
+  {
+    "name": "chrUn_KN150392v1",
+    "length": 12069
+  },
+  {
+    "name": "chrUn_KN150434v1",
+    "length": 12053
+  },
+  {
+    "name": "chrUn_KN149770v1",
+    "length": 12046
+  },
+  {
+    "name": "chrUn_KN150522v1",
+    "length": 12046
+  },
+  {
+    "name": "chrUn_KN149890v1",
+    "length": 12029
+  },
+  {
+    "name": "chrUn_KN150090v1",
+    "length": 12028
+  },
+  {
+    "name": "chrUn_KN149995v1",
+    "length": 12015
+  },
+  {
+    "name": "chrUn_KN150012v1",
+    "length": 11998
+  },
+  {
+    "name": "chrUn_KN149862v1",
+    "length": 11987
+  },
+  {
+    "name": "chrUn_KN150519v1",
+    "length": 11974
+  },
+  {
+    "name": "chrUn_KN149887v1",
+    "length": 11971
+  },
+  {
+    "name": "chrUn_KN149863v1",
+    "length": 11955
+  },
+  {
+    "name": "chrUn_KN149927v1",
+    "length": 11950
+  },
+  {
+    "name": "chrUn_KN150686v1",
+    "length": 11947
+  },
+  {
+    "name": "chrUn_KN150665v1",
+    "length": 11944
+  },
+  {
+    "name": "chrUn_KN149755v1",
+    "length": 11941
+  },
+  {
+    "name": "chrUn_KN150711v1",
+    "length": 11940
+  },
+  {
+    "name": "chrUn_KN150424v1",
+    "length": 11928
+  },
+  {
+    "name": "chrUn_KN150020v1",
+    "length": 11925
+  },
+  {
+    "name": "chrUn_KN149879v1",
+    "length": 11893
+  },
+  {
+    "name": "chrUn_KN149783v1",
+    "length": 11892
+  },
+  {
+    "name": "chrUn_KN149940v1",
+    "length": 11887
+  },
+  {
+    "name": "chrUn_KN149976v1",
+    "length": 11858
+  },
+  {
+    "name": "chrUn_KN150287v1",
+    "length": 11856
+  },
+  {
+    "name": "chrUn_KN149724v1",
+    "length": 11849
+  },
+  {
+    "name": "chrUn_KN150509v1",
+    "length": 11846
+  },
+  {
+    "name": "chrUn_KN150499v1",
+    "length": 11840
+  },
+  {
+    "name": "chrUn_KN150443v1",
+    "length": 11834
+  },
+  {
+    "name": "chrUn_KN150444v1",
+    "length": 11830
+  },
+  {
+    "name": "chrUn_KN150659v1",
+    "length": 11827
+  },
+  {
+    "name": "chrUn_KN149756v1",
+    "length": 11785
+  },
+  {
+    "name": "chrUn_KN150182v1",
+    "length": 11735
+  },
+  {
+    "name": "chrUn_KN150097v1",
+    "length": 11690
+  },
+  {
+    "name": "chrUn_KN150632v1",
+    "length": 11627
+  },
+  {
+    "name": "chrUn_KN149964v1",
+    "length": 11592
+  },
+  {
+    "name": "chrUn_KN150096v1",
+    "length": 11550
+  },
+  {
+    "name": "chrUn_KN150563v1",
+    "length": 11540
+  },
+  {
+    "name": "chrUn_KN150316v1",
+    "length": 11489
+  },
+  {
+    "name": "chrUn_KN149711v1",
+    "length": 11473
+  },
+  {
+    "name": "chrUn_KN150369v1",
+    "length": 11460
+  },
+  {
+    "name": "chrUn_KN150004v1",
+    "length": 11444
+  },
+  {
+    "name": "chrUn_KN149828v1",
+    "length": 11414
+  },
+  {
+    "name": "chrUn_KN150279v1",
+    "length": 11402
+  },
+  {
+    "name": "chrUn_KN150190v1",
+    "length": 11399
+  },
+  {
+    "name": "chrUn_KN149903v1",
+    "length": 11318
+  },
+  {
+    "name": "chrUn_KN150164v1",
+    "length": 11300
+  },
+  {
+    "name": "chrUn_KN149876v1",
+    "length": 11298
+  },
+  {
+    "name": "chrUn_KN149971v1",
+    "length": 11275
+  },
+  {
+    "name": "chrUn_KN149792v1",
+    "length": 11232
+  },
+  {
+    "name": "chrUn_KN150467v1",
+    "length": 11202
+  },
+  {
+    "name": "chrUn_KN150601v1",
+    "length": 11167
+  },
+  {
+    "name": "chrUn_KN149911v1",
+    "length": 11128
+  },
+  {
+    "name": "chrUn_KN149817v1",
+    "length": 11116
+  },
+  {
+    "name": "chrUn_KN150575v1",
+    "length": 11084
+  },
+  {
+    "name": "chrUn_KN150087v1",
+    "length": 11020
+  },
+  {
+    "name": "chrUn_KN149900v1",
+    "length": 11016
+  },
+  {
+    "name": "chrUn_KN150162v1",
+    "length": 10930
+  },
+  {
+    "name": "chrUn_KN149746v1",
+    "length": 10900
+  },
+  {
+    "name": "chrUn_KN150546v1",
+    "length": 10851
+  },
+  {
+    "name": "chrUn_KN150365v1",
+    "length": 10769
+  },
+  {
+    "name": "chrUn_KN149891v1",
+    "length": 10762
+  },
+  {
+    "name": "chrUn_KN149881v1",
+    "length": 10736
+  },
+  {
+    "name": "chrUn_KN150057v1",
+    "length": 10736
+  },
+  {
+    "name": "chrUn_KN149738v1",
+    "length": 10603
+  },
+  {
+    "name": "chrUn_KN150610v1",
+    "length": 10565
+  },
+  {
+    "name": "chrUn_KN150006v1",
+    "length": 10518
+  },
+  {
+    "name": "chrUn_KN149901v1",
+    "length": 10512
+  },
+  {
+    "name": "chrUn_KN150280v1",
+    "length": 10487
+  },
+  {
+    "name": "chrUn_KN149915v1",
+    "length": 10395
+  },
+  {
+    "name": "chrUn_KN150439v1",
+    "length": 10343
+  },
+  {
+    "name": "chrUn_KN149848v1",
+    "length": 10341
+  },
+  {
+    "name": "chrUn_KN150389v1",
+    "length": 10334
+  },
+  {
+    "name": "chrUn_KN150155v1",
+    "length": 10282
+  },
+  {
+    "name": "chrUn_KN150296v1",
+    "length": 10238
+  },
+  {
+    "name": "chrUn_KN150513v1",
+    "length": 10220
+  },
+  {
+    "name": "chrUn_KN149720v1",
+    "length": 10211
+  },
+  {
+    "name": "chrUn_KN149819v1",
+    "length": 10210
+  },
+  {
+    "name": "chrUn_KN149844v1",
+    "length": 10201
+  },
+  {
+    "name": "chrUn_KN149889v1",
+    "length": 10166
+  },
+  {
+    "name": "chrUn_KN149804v1",
+    "length": 10148
+  },
+  {
+    "name": "chrUn_KN149857v1",
+    "length": 10132
+  },
+  {
+    "name": "chrUn_KN149816v1",
+    "length": 10128
+  },
+  {
+    "name": "chrUn_KN150494v1",
+    "length": 10108
+  },
+  {
+    "name": "chrUn_KN149713v1",
+    "length": 10094
+  },
+  {
+    "name": "chrUn_KN149841v1",
+    "length": 10085
+  },
+  {
+    "name": "chrUn_KN150401v1",
+    "length": 10081
+  },
+  {
+    "name": "chrUn_KN150366v1",
+    "length": 10057
+  },
+  {
+    "name": "chrUn_KN150304v1",
+    "length": 10004
+  },
+  {
+    "name": "chrUn_KN149945v1",
+    "length": 9994
+  },
+  {
+    "name": "chrUn_KN150292v1",
+    "length": 9984
+  },
+  {
+    "name": "chrUn_KN150145v1",
+    "length": 9970
+  },
+  {
+    "name": "chrUn_KN149781v1",
+    "length": 9962
+  },
+  {
+    "name": "chrUn_KN150358v1",
+    "length": 9951
+  },
+  {
+    "name": "chrUn_KN150524v1",
+    "length": 9948
+  },
+  {
+    "name": "chrUn_KN149988v1",
+    "length": 9944
+  },
+  {
+    "name": "chrUn_KN150555v1",
+    "length": 9941
+  },
+  {
+    "name": "chrUn_KN150130v1",
+    "length": 9925
+  },
+  {
+    "name": "chrUn_KN150615v1",
+    "length": 9878
+  },
+  {
+    "name": "chrUn_KN149991v1",
+    "length": 9871
+  },
+  {
+    "name": "chrUn_KN149907v1",
+    "length": 9870
+  },
+  {
+    "name": "chrUn_KN150065v1",
+    "length": 9859
+  },
+  {
+    "name": "chrUn_KN150188v1",
+    "length": 9856
+  },
+  {
+    "name": "chrUn_KN150110v1",
+    "length": 9804
+  },
+  {
+    "name": "chrUn_KN150395v1",
+    "length": 9792
+  },
+  {
+    "name": "chrUn_KN150150v1",
+    "length": 9780
+  },
+  {
+    "name": "chrUn_KN150374v1",
+    "length": 9775
+  },
+  {
+    "name": "chrUn_KN150146v1",
+    "length": 9714
+  },
+  {
+    "name": "chrUn_KN150412v1",
+    "length": 9605
+  },
+  {
+    "name": "chrUn_KN150664v1",
+    "length": 9590
+  },
+  {
+    "name": "chrUn_KN150607v1",
+    "length": 9531
+  },
+  {
+    "name": "chrUn_KN149942v1",
+    "length": 9522
+  },
+  {
+    "name": "chrUn_KN149758v1",
+    "length": 9515
+  },
+  {
+    "name": "chrUn_KN150300v1",
+    "length": 9489
+  },
+  {
+    "name": "chrUn_KN150201v1",
+    "length": 9480
+  },
+  {
+    "name": "chrUn_KN150238v1",
+    "length": 9450
+  },
+  {
+    "name": "chrUn_KN149728v1",
+    "length": 9442
+  },
+  {
+    "name": "chrUn_KN150551v1",
+    "length": 9435
+  },
+  {
+    "name": "chrUn_KN150152v1",
+    "length": 9348
+  },
+  {
+    "name": "chrUn_KN150556v1",
+    "length": 9286
+  },
+  {
+    "name": "chrUn_KN150554v1",
+    "length": 9251
+  },
+  {
+    "name": "chrUn_KN150350v1",
+    "length": 9245
+  },
+  {
+    "name": "chrUn_KN150100v1",
+    "length": 9237
+  },
+  {
+    "name": "chrUn_KN149960v1",
+    "length": 9235
+  },
+  {
+    "name": "chrUn_KN149935v1",
+    "length": 9230
+  },
+  {
+    "name": "chrUn_KN150095v1",
+    "length": 9204
+  },
+  {
+    "name": "chrUn_KN150307v1",
+    "length": 9167
+  },
+  {
+    "name": "chrUn_KN150044v1",
+    "length": 9097
+  },
+  {
+    "name": "chrUn_KN150286v1",
+    "length": 9068
+  },
+  {
+    "name": "chrUn_KN150614v1",
+    "length": 9019
+  },
+  {
+    "name": "chrUn_KN150591v1",
+    "length": 8817
+  },
+  {
+    "name": "chrUn_KN150245v1",
+    "length": 8814
+  },
+  {
+    "name": "chrUn_KN149986v1",
+    "length": 8801
+  },
+  {
+    "name": "chrUn_KN149788v1",
+    "length": 8794
+  },
+  {
+    "name": "chrUn_KN150082v1",
+    "length": 8788
+  },
+  {
+    "name": "chrUn_KN149811v1",
+    "length": 8720
+  },
+  {
+    "name": "chrUn_KN150185v1",
+    "length": 8651
+  },
+  {
+    "name": "chrUn_KN149967v1",
+    "length": 8612
+  },
+  {
+    "name": "chrUn_KN150381v1",
+    "length": 8595
+  },
+  {
+    "name": "chrUn_KN150486v1",
+    "length": 8572
+  },
+  {
+    "name": "chrUn_KN150013v1",
+    "length": 8488
+  },
+  {
+    "name": "chrUn_KN150587v1",
+    "length": 8461
+  },
+  {
+    "name": "chrUn_KN150121v1",
+    "length": 8447
+  },
+  {
+    "name": "chrUn_KN150452v1",
+    "length": 8345
+  },
+  {
+    "name": "chrUn_KN150433v1",
+    "length": 8322
+  },
+  {
+    "name": "chrUn_KN150706v1",
+    "length": 8278
+  },
+  {
+    "name": "chrUn_KN150050v1",
+    "length": 8203
+  },
+  {
+    "name": "chrUn_KN150396v1",
+    "length": 8176
+  },
+  {
+    "name": "chrUn_KN149745v1",
+    "length": 8150
+  },
+  {
+    "name": "chrUn_KN150655v1",
+    "length": 8089
+  },
+  {
+    "name": "chrUn_KN149837v1",
+    "length": 8007
+  },
+  {
+    "name": "chrUn_KN149980v1",
+    "length": 7980
+  },
+  {
+    "name": "chrUn_KN150147v1",
+    "length": 7977
+  },
+  {
+    "name": "chrUn_KN150094v1",
+    "length": 7824
+  },
+  {
+    "name": "chrUn_KN150383v1",
+    "length": 7777
+  },
+  {
+    "name": "chrUn_KN149882v1",
+    "length": 7649
+  },
+  {
+    "name": "chrUn_KN150438v1",
+    "length": 7619
+  },
+  {
+    "name": "chrUn_KN150678v1",
+    "length": 7552
+  },
+  {
+    "name": "chrUn_KN149878v1",
+    "length": 7547
+  },
+  {
+    "name": "chrUn_KN150485v1",
+    "length": 7348
+  },
+  {
+    "name": "chrUn_KN150530v1",
+    "length": 7299
+  },
+  {
+    "name": "chrUn_KN150169v1",
+    "length": 7260
+  },
+  {
+    "name": "chrUn_KN150135v1",
+    "length": 6944
+  },
+  {
+    "name": "chrUn_KN150447v1",
+    "length": 6779
+  },
+  {
+    "name": "chrUn_KN150355v1",
+    "length": 6731
+  },
+  {
+    "name": "chrUn_KN149931v1",
+    "length": 6703
+  },
+  {
+    "name": "chrUn_KN149854v1",
+    "length": 6367
+  },
+  {
+    "name": "chrUn_KN149997v1",
+    "length": 6296
+  },
+  {
+    "name": "chrUn_KN149734v1",
+    "length": 6288
+  },
+  {
+    "name": "chrUn_KN149918v1",
+    "length": 6170
+  },
+  {
+    "name": "chrUn_KN149707v1",
+    "length": 6001
+  },
+  {
+    "name": "chrUn_KN149950v1",
+    "length": 5952
+  },
+  {
+    "name": "chrUn_KN150590v1",
+    "length": 5798
+  },
+  {
+    "name": "chrUn_KN149735v1",
+    "length": 5747
+  },
+  {
+    "name": "chrUn_KN150377v1",
+    "length": 5727
+  },
+  {
+    "name": "chrUn_KN149729v1",
+    "length": 5608
+  },
+  {
+    "name": "chrUn_KN150261v1",
+    "length": 5601
+  },
+  {
+    "name": "chrUn_KN150109v1",
+    "length": 5564
+  },
+  {
+    "name": "chrUn_KN150295v1",
+    "length": 5486
+  },
+  {
+    "name": "chrUn_KN149874v1",
+    "length": 5295
+  },
+  {
+    "name": "chrUn_KN149951v1",
+    "length": 5000
+  },
+  {
+    "name": "chrUn_KN150143v1",
+    "length": 4977
+  },
+  {
+    "name": "chrUn_KN149898v1",
+    "length": 4537
+  },
+  {
+    "name": "chrUn_KN149801v1",
+    "length": 4454
+  },
+  {
+    "name": "chrUn_KN150036v1",
+    "length": 4412
+  },
+  {
+    "name": "chrUn_KN150209v1",
+    "length": 4398
+  },
+  {
+    "name": "chrUn_KN149916v1",
+    "length": 4293
+  },
+  {
+    "name": "chrUn_KN150378v1",
+    "length": 4206
+  },
+  {
+    "name": "chrUn_KN150103v1",
+    "length": 4090
+  },
+  {
+    "name": "chrUn_KN149917v1",
+    "length": 3831
+  },
+  {
+    "name": "chrUn_KN149802v1",
+    "length": 3818
+  },
+  {
+    "name": "chrUn_KN150149v1",
+    "length": 3784
+  },
+  {
+    "name": "chrUn_KN150281v1",
+    "length": 3763
+  },
+  {
+    "name": "chrUn_KN149701v1",
+    "length": 3760
+  },
+  {
+    "name": "chrUn_KN150448v1",
+    "length": 3709
+  },
+  {
+    "name": "chrUn_KN149926v1",
+    "length": 3688
+  },
+  {
+    "name": "chrUn_KN150039v1",
+    "length": 3463
+  },
+  {
+    "name": "chrUn_KN150112v1",
+    "length": 3423
+  },
+  {
+    "name": "chrUn_KN149845v1",
+    "length": 3367
+  },
+  {
+    "name": "chrUn_KN150673v1",
+    "length": 3357
+  },
+  {
+    "name": "chrUn_KN150253v1",
+    "length": 3149
+  },
+  {
+    "name": "chrUn_KN150321v1",
+    "length": 3079
+  },
+  {
+    "name": "chrUn_KN150650v1",
+    "length": 3012
+  },
+  {
+    "name": "chrUn_KN149776v1",
+    "length": 2919
+  },
+  {
+    "name": "chrUn_KN150037v1",
+    "length": 2866
+  },
+  {
+    "name": "chrUn_KN150612v1",
+    "length": 2865
+  },
+  {
+    "name": "chrUn_KN149833v1",
+    "length": 2778
+  },
+  {
+    "name": "chrUn_KN149742v1",
+    "length": 2671
+  },
+  {
+    "name": "chrUn_KN150205v1",
+    "length": 2620
+  },
+  {
+    "name": "chrUn_KN150318v1",
+    "length": 2580
+  },
+  {
+    "name": "chrUn_KN149822v1",
+    "length": 2460
+  },
+  {
+    "name": "chrUn_KN149824v1",
+    "length": 2357
+  },
+  {
+    "name": "chrUn_KN150543v1",
+    "length": 2343
+  },
+  {
+    "name": "chrUn_KN150231v1",
+    "length": 2322
+  },
+  {
+    "name": "chrUn_KN150535v1",
+    "length": 2315
+  },
+  {
+    "name": "chrUn_KN150560v1",
+    "length": 2301
+  },
+  {
+    "name": "chrUn_KN150417v1",
+    "length": 2254
+  },
+  {
+    "name": "chrUn_KN150233v1",
+    "length": 2246
+  },
+  {
+    "name": "chrUn_KN150693v1",
+    "length": 2190
+  },
+  {
+    "name": "chrUn_KN150027v1",
+    "length": 2148
+  },
+  {
+    "name": "chrUn_KN149726v1",
+    "length": 2146
+  },
+  {
+    "name": "chrUn_KN150597v1",
+    "length": 2137
+  },
+  {
+    "name": "chrUn_KN150648v1",
+    "length": 2077
+  },
+  {
+    "name": "chrUn_KN150206v1",
+    "length": 2052
+  },
+  {
+    "name": "chrUn_KN149975v1",
+    "length": 2035
+  },
+  {
+    "name": "chrUn_KN150470v1",
+    "length": 2027
+  },
+  {
+    "name": "chrUn_KN149809v1",
+    "length": 2001
+  },
+  {
+    "name": "chrUn_KN150051v1",
+    "length": 1995
+  },
+  {
+    "name": "chrUn_KN149798v1",
+    "length": 1990
+  },
+  {
+    "name": "chrUn_KN150277v1",
+    "length": 1954
+  },
+  {
+    "name": "chrUn_KN149954v1",
+    "length": 1953
+  },
+  {
+    "name": "chrUn_KN150034v1",
+    "length": 1919
+  },
+  {
+    "name": "chrUn_KN150192v1",
+    "length": 1918
+  },
+  {
+    "name": "chrUn_KN150583v1",
+    "length": 1918
+  },
+  {
+    "name": "chrUn_KN150688v1",
+    "length": 1917
+  },
+  {
+    "name": "chrUn_KN149956v1",
+    "length": 1889
+  },
+  {
+    "name": "chrUn_KN150180v1",
+    "length": 1872
+  },
+  {
+    "name": "chrUn_KN150503v1",
+    "length": 1834
+  },
+  {
+    "name": "chrUn_KN150515v1",
+    "length": 1813
+  },
+  {
+    "name": "chrUn_KN150465v1",
+    "length": 1765
+  },
+  {
+    "name": "chrUn_KN150026v1",
+    "length": 1755
+  },
+  {
+    "name": "chrUn_KN149786v1",
+    "length": 1745
+  },
+  {
+    "name": "chrUn_KN150237v1",
+    "length": 1732
+  },
+  {
+    "name": "chrUn_KN150409v1",
+    "length": 1729
+  },
+  {
+    "name": "chrUn_KN150024v1",
+    "length": 1714
+  },
+  {
+    "name": "chrUn_KN150611v1",
+    "length": 1697
+  },
+  {
+    "name": "chrUn_KN149736v1",
+    "length": 1649
+  },
+  {
+    "name": "chrUn_KN150086v1",
+    "length": 1639
+  },
+  {
+    "name": "chrUn_KN149886v1",
+    "length": 1633
+  },
+  {
+    "name": "chrUn_KN150294v1",
+    "length": 1627
+  },
+  {
+    "name": "chrUn_KN149785v1",
+    "length": 1577
+  },
+  {
+    "name": "chrUn_KN149777v1",
+    "length": 1553
+  },
+  {
+    "name": "chrUn_KN150153v1",
+    "length": 1545
+  },
+  {
+    "name": "chrUn_KN149867v1",
+    "length": 1514
+  },
+  {
+    "name": "chrUn_KN150354v1",
+    "length": 1452
+  },
+  {
+    "name": "chrUn_KN150480v1",
+    "length": 1422
+  },
+  {
+    "name": "chrUn_KN149972v1",
+    "length": 1358
+  },
+  {
+    "name": "chrUn_KN149985v1",
+    "length": 1354
+  },
+  {
+    "name": "chrUn_KN149885v1",
+    "length": 1347
+  },
+  {
+    "name": "chrUn_KN150370v1",
+    "length": 1323
+  },
+  {
+    "name": "chrUn_KN150298v1",
+    "length": 1322
+  },
+  {
+    "name": "chrUn_KN149773v1",
+    "length": 1302
+  },
+  {
+    "name": "chrUn_KN150473v1",
+    "length": 1285
+  },
+  {
+    "name": "chrUn_KN149820v1",
+    "length": 1281
+  },
+  {
+    "name": "chrUn_KN149740v1",
+    "length": 1265
+  },
+  {
+    "name": "chrUn_KN150437v1",
+    "length": 1262
+  },
+  {
+    "name": "chrUn_KN150229v1",
+    "length": 1251
+  },
+  {
+    "name": "chrUn_KN150320v1",
+    "length": 1241
+  },
+  {
+    "name": "chrUn_KN150215v1",
+    "length": 1237
+  },
+  {
+    "name": "chrUn_KN150704v1",
+    "length": 1233
+  },
+  {
+    "name": "chrUn_KN150533v1",
+    "length": 1222
+  },
+  {
+    "name": "chrUn_KN150621v1",
+    "length": 1204
+  },
+  {
+    "name": "chrUn_KN150544v1",
+    "length": 1198
+  },
+  {
+    "name": "chrUn_KN150440v1",
+    "length": 1193
+  },
+  {
+    "name": "chrUn_KN150356v1",
+    "length": 1177
+  },
+  {
+    "name": "chrUn_KN149873v1",
+    "length": 1146
+  },
+  {
+    "name": "chrUn_KN150119v1",
+    "length": 1143
+  },
+  {
+    "name": "chrUn_KN150338v1",
+    "length": 1142
+  },
+  {
+    "name": "chrUn_KN150223v1",
+    "length": 1141
+  },
+  {
+    "name": "chrUn_KN149994v1",
+    "length": 1137
+  },
+  {
+    "name": "chrUn_KN150701v1",
+    "length": 1133
+  },
+  {
+    "name": "chrUn_KN150623v1",
+    "length": 1126
+  },
+  {
+    "name": "chrUn_KN149712v1",
+    "length": 1115
+  },
+  {
+    "name": "chrUn_KN150367v1",
+    "length": 1114
+  },
+  {
+    "name": "chrUn_KN149957v1",
+    "length": 1094
+  },
+  {
+    "name": "chrUn_KN150163v1",
+    "length": 1082
+  },
+  {
+    "name": "chrUn_KN150457v1",
+    "length": 1076
+  },
+  {
+    "name": "chrUn_KN150018v1",
+    "length": 1063
+  },
+  {
+    "name": "chrUn_KN150216v1",
+    "length": 1020
+  },
+  {
+    "name": "chrUn_KN150481v1",
+    "length": 1008
+  },
+  {
+    "name": "chrUn_KN150657v1",
+    "length": 1007
+  },
+  {
+    "name": "chrUn_KN150461v1",
+    "length": 1000
+  },
+  {
+    "name": "chrUn_KN150247v1",
+    "length": 728
+  },
+  {
+    "name": "chrUn_KN150525v1",
+    "length": 650
+  }
+]

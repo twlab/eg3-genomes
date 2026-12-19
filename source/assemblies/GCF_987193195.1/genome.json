@@ -1,0 +1,31 @@
+{
+  "id": "GCF_987193195.1",
+  "name": "Common pheasant",
+  "defaultRegion": "NC_143436.1:65989526-65999526",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/987/193/195/GCF_987193195.1/GCF_987193195.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/987/193/195/GCF_987193195.1/bbi/GCF_987193195.1_bPhaCol1.hap1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/987/193/195/GCF_987193195.1/ixIxx/GCF_987193195.1_bPhaCol1.hap1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/987/193/195/GCF_987193195.1/bbi/GCF_987193195.1_bPhaCol1.hap1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

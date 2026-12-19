@@ -1,0 +1,31 @@
+{
+  "id": "GCF_965231335.1",
+  "name": "Canada goose",
+  "defaultRegion": "NC_138615.1:71220110-71230110",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/965/231/335/GCF_965231335.1/GCF_965231335.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/965/231/335/GCF_965231335.1/bbi/GCF_965231335.1_bBraCan1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/965/231/335/GCF_965231335.1/ixIxx/GCF_965231335.1_bBraCan1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/965/231/335/GCF_965231335.1/bbi/GCF_965231335.1_bBraCan1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

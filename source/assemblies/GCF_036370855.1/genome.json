@@ -1,0 +1,31 @@
+{
+  "id": "GCF_036370855.1",
+  "name": "Emu",
+  "defaultRegion": "NC_088098.1:73176600-73186600",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/370/855/GCF_036370855.1/GCF_036370855.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/370/855/GCF_036370855.1/bbi/GCF_036370855.1_bDroNov1.hap1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/370/855/GCF_036370855.1/ixIxx/GCF_036370855.1_bDroNov1.hap1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/036/370/855/GCF_036370855.1/bbi/GCF_036370855.1_bDroNov1.hap1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

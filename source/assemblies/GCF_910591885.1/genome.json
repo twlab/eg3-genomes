@@ -1,0 +1,31 @@
+{
+  "id": "GCF_910591885.1",
+  "name": "Buff-tailed bumblebee",
+  "defaultRegion": "NC_063275.1:8508084-8518084",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/910/591/885/GCF_910591885.1/GCF_910591885.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/910/591/885/GCF_910591885.1/bbi/GCF_910591885.1_iyBomTerr1.2.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/910/591/885/GCF_910591885.1/ixIxx/GCF_910591885.1_iyBomTerr1.2.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/910/591/885/GCF_910591885.1/bbi/GCF_910591885.1_iyBomTerr1.2.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

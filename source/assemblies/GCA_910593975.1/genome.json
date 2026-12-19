@@ -1,0 +1,28 @@
+{
+  "id": "GCA_910593975.1",
+  "name": "Maize",
+  "defaultRegion": "OU343067.1:102609017-102619017",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCA/910/593/975/GCA_910593975.1/GCA_910593975.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/910/593/975/GCA_910593975.1/bbi/GCA_910593975.1_Zm-B104-REFERENCE-CORTEVA-1.0.augustus.bb"
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/910/593/975/GCA_910593975.1/bbi/GCA_910593975.1_Zm-B104-REFERENCE-CORTEVA-1.0.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

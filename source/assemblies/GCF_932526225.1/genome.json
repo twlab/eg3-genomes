@@ -1,0 +1,31 @@
+{
+  "id": "GCF_932526225.1",
+  "name": "Starlet sea anemone",
+  "defaultRegion": "NC_064034.1:7389543-7399543",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/932/526/225/GCF_932526225.1/GCF_932526225.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/932/526/225/GCF_932526225.1/bbi/GCF_932526225.1_jaNemVect1.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/932/526/225/GCF_932526225.1/ixIxx/GCF_932526225.1_jaNemVect1.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/932/526/225/GCF_932526225.1/bbi/GCF_932526225.1_jaNemVect1.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

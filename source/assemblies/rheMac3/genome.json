@@ -1,0 +1,23 @@
+{
+  "id": "rheMac3",
+  "name": "rheMac3",
+  "defaultRegion": "chr16:34702809-34709639",
+  "twoBitURL": "https://vizhub.wustl.edu/public/rheMac3/rheMac3.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "rheMac3",
+      "type": "geneannotation",
+      "label": "refGenes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/rheMac3/rheMac3_rmsk.bb"
+    }
+  ]
+}

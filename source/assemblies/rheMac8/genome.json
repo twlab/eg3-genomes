@@ -1,0 +1,22 @@
+{
+  "id": "rheMac8",
+  "name": "rheMac8",
+  "defaultRegion": "chr16:41269989-41277524",
+  "twoBitURL": "https://vizhub.wustl.edu/public/rheMac8/rheMac8.2bit",
+  "defaultTracks": [
+    {
+      "name": "refGene",
+      "genome": "rheMac8",
+      "type": "geneannotation"
+    },
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/rheMac8/rmsk16.bb"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "GCF_053564925.1",
+  "name": "Japanese medaka",
+  "defaultRegion": "NC_136238.1:17336628-17346628",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/053/564/925/GCF_053564925.1/GCF_053564925.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/053/564/925/GCF_053564925.1/bbi/GCF_053564925.1_Olatipes_Hd-rR_3.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/053/564/925/GCF_053564925.1/ixIxx/GCF_053564925.1_Olatipes_Hd-rR_3.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/053/564/925/GCF_053564925.1/bbi/GCF_053564925.1_Olatipes_Hd-rR_3.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

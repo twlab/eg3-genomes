@@ -1,0 +1,28 @@
+{
+  "id": "GCA_057428545.1",
+  "name": "Goat",
+  "defaultRegion": "CM171921.1:54630119-54640119",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/GCA_057428545.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/bbi/GCA_057428545.1_Saanen_maternal_haplotype.augustus.bb"
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/057/428/545/GCA_057428545.1/bbi/GCA_057428545.1_Saanen_maternal_haplotype.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

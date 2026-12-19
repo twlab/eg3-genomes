@@ -1,0 +1,27 @@
+{
+  "id": "PAN010Mat",
+  "name": "PAN010Mat",
+  "defaultRegion": "chr7:27053397-27373765",
+  "twoBitURL": "https://wangcluster.wustl.edu/~sdong/sdong/refGenome/ipsc_indvidual_genome_from_MigaLab/correct_POR/washu_browser/prep_for_WashuEpiBro_PAN010Mat/PAN010Mat.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "pan010MatRefbed",
+      "type": "refbed",
+      "url": "https://wangcluster.wustl.edu/~sdong/sdong/refGenome/ipsc_indvidual_genome_from_MigaLab/correct_POR/washu_browser/prep_for_WashuEpiBro_PAN010Mat/PAN010Mat.refbed.gz"
+    },
+    {
+      "name": "pan010MatRepeatMasker",
+      "type": "bigbedcolor",
+      "url": "https://wangcluster.wustl.edu/~sdong/sdong/refGenome/ipsc_indvidual_genome_from_MigaLab/correct_POR/washu_browser/prep_for_WashuEpiBro_PAN010Mat/PAN010Mat_repeatMasker.bb"
+    },
+    {
+      "name": "PAN010Mat_cenSat",
+      "type": "bigbedcolor",
+      "url": "https://wangcluster.wustl.edu/~sdong/sdong/refGenome/ipsc_indvidual_genome_from_MigaLab/correct_POR/washu_browser/prep_for_WashuEpiBro_PAN010Mat/PAN010Mat_cenSat.bb"
+    }
+  ]
+}

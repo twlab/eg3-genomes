@@ -1,0 +1,31 @@
+{
+  "id": "GCF_043159975.1",
+  "name": "Pig-tailed macaque",
+  "defaultRegion": "NC_092125.1:77784843-77794843",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/043/159/975/GCF_043159975.1/GCF_043159975.1.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/043/159/975/GCF_043159975.1/bbi/GCF_043159975.1_mMacNem.hap1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/043/159/975/GCF_043159975.1/ixIxx/GCF_043159975.1_mMacNem.hap1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/043/159/975/GCF_043159975.1/bbi/GCF_043159975.1_mMacNem.hap1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

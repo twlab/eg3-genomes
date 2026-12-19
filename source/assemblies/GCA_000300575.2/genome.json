@@ -1,0 +1,28 @@
+{
+  "id": "GCA_000300575.2",
+  "name": "Button mushroom",
+  "defaultRegion": "CP015457.1:1183401-1193401",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCA/000/300/575/GCA_000300575.2/GCA_000300575.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "augustus",
+      "label": "Augustus predictions",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/000/300/575/GCA_000300575.2/bbi/GCA_000300575.2_ASM30057v2.augustus.bb"
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCA/000/300/575/GCA_000300575.2/bbi/GCA_000300575.2_ASM30057v2.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

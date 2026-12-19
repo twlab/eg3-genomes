@@ -1,0 +1,29 @@
+{
+  "id": "rheMac10",
+  "name": "rheMac10",
+  "defaultRegion": "chr3:87946311-88004460",
+  "twoBitURL": "https://vizhub.wustl.edu/public/rheMac10/rheMac10.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "refGene",
+      "genome": "rheMac10",
+      "type": "geneannotation",
+      "label": "RefSeq genes"
+    },
+    {
+      "name": "ncbiGene",
+      "genome": "rheMac10",
+      "type": "geneannotation",
+      "label": "NCBI genes"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/rheMac10/rmsk16.bb"
+    }
+  ]
+}

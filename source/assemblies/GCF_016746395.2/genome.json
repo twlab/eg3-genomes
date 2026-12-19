@@ -1,0 +1,31 @@
+{
+  "id": "GCF_016746395.2",
+  "name": "Fruit fly (D. simulans)",
+  "defaultRegion": "NC_052523.2:9383195-9393195",
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/016/746/395/GCF_016746395.2/GCF_016746395.2.2bit",
+  "defaultTracks": [
+    {
+      "type": "ruler",
+      "name": "Ruler"
+    },
+    {
+      "type": "biggenepred",
+      "name": "ncbiRefSeq",
+      "label": "RefSeq",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/016/746/395/GCF_016746395.2/bbi/GCF_016746395.2_Prin_Dsim_3.1.ncbiRefSeq.bb",
+      "options": {
+        "searchTrix": "https://hgdownload.soe.ucsc.edu/hubs/GCF/016/746/395/GCF_016746395.2/ixIxx/GCF_016746395.2_Prin_Dsim_3.1.ncbiRefSeq.ix"
+      }
+    },
+    {
+      "type": "bigbed",
+      "name": "simpleRepeat",
+      "label": "Simple repeats",
+      "url": "https://hgdownload.soe.ucsc.edu/hubs/GCF/016/746/395/GCF_016746395.2/bbi/GCF_016746395.2_Prin_Dsim_3.1.simpleRepeat.bb",
+      "options": {
+        "color": "#395ca9",
+        "height": 40
+      }
+    }
+  ]
+}

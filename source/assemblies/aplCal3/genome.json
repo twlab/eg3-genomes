@@ -1,0 +1,22 @@
+{
+  "id": "aplCal3",
+  "name": "aplCal3",
+  "defaultRegion": "NW_004797271.1:1373953-1413093",
+  "twoBitURL": "https://vizhub.wustl.edu/public/aplCal3/aplCal3.2bit",
+  "defaultTracks": [
+    {
+      "name": "Ruler",
+      "type": "ruler"
+    },
+    {
+      "name": "ncbiGene",
+      "type": "refbed",
+      "url": "https://vizhub.wustl.edu/public/aplCal3/AplCal3.sort.refbed.gz"
+    },
+    {
+      "name": "RepeatMasker",
+      "type": "repeatmasker",
+      "url": "https://vizhub.wustl.edu/public/aplCal3/aplCal3.bb"
+    }
+  ]
+}
