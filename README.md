@@ -21,6 +21,15 @@ This repository is the editable source for the [WashU Epigenome Browser](https:/
 
 Keep assembly IDs stable for existing links and saved sessions. Give a new coordinate system its own ID. A single assembly can appear in multiple hubs. Add a species to a hub and its assembly directory in the same change. Keep credentials, signed URLs and private datasets out of this public repository.
 
+## Explore UCSC GenArk
+
+[The GenArk hub](source/hubs/genark.json) has `"ucscGenArk": true`. In compatible EG3 versions, **Explore UCSC GenArk** opens the [UCSC directory](https://hgdownload.soe.ucsc.edu/hubs/) on demand. Users can search locally by common or scientific name, assembly name or accession, then filter by group. For example, search for `giant panda`, select **Mammals** and open `GCF_002007445.2`.
+
+- Site collections and their assembly files stay curated here. For the same accession, the site definition always wins. A missing site file remains an error so saved views cannot silently change.
+- Other accessions come from UCSC. The browser loads the directory when a visitor chooses to explore it or follows a directory-only link. It checks the accession against the listing and requests the selected assembly's hub and chromosome sizes. Gene tracks follow the same priority as the importer below. UCSC availability and annotation support vary.
+- New UCSC entries appear when a new page next reads the directory. They require no repository update, S3 upload or scheduled job. To pin a definition or change tracks, import it into the catalog below. Keep the versioned ID and verify its coordinates before publishing.
+- A mirror can remove the field or set it to `false` and rebuild the index to disable discovery. This also disables links and sessions that depend on directory-only entries. Older EG3 versions ignore the field.
+
 ## Configure SNP search
 
 Edit the top-level `snpSearch` field in [hg38/genome.json](source/assemblies/hg38/genome.json) or [hg19/genome.json](source/assemblies/hg19/genome.json). EG3 reads this setting in **Find a region**. Set it to `false` to hide the field, including on hg19 and hg38. Omitting it keeps the built-in defaults on those two assemblies for older catalogs.

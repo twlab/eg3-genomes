@@ -14816,6 +14816,104 @@ var import_node_fs2 = require("node:fs");
 var import_node_path2 = require("node:path");
 var import_promises = require("node:timers/promises");
 
+// eg-tracks/src/genome-hub/genark.mjs
+var accession = /^(GC[AF])_(\d{3})(\d{3})(\d{3})\.[1-9]\d{0,8}$/;
+function genArkBase(id) {
+  const parts = accession.exec(id);
+  if (!parts) throw new Error("Expected a versioned GCA or GCF accession");
+  return "https://hgdownload.soe.ucsc.edu/hubs/" + parts.slice(1).join("/") + "/" + id + "/";
+}
+var intervals = /* @__PURE__ */ new Map([
+  ["simpleRepeat", ["Simple repeats", "#395ca9"]],
+  ["cpgIslandExt", ["CpG islands", "#00865c"]],
+  ["cpgIslandExtUnmasked", ["Unmasked CpG islands", "#127474"]],
+  ["assembly", ["Assembly", "#26745a"]],
+  ["gap", ["Assembly gaps", "#b76b30"]],
+  ["allGaps", ["All gaps", "#b76b30"]],
+  ["windowMasker", ["WindowMasker", "#776396"]]
+]);
+var geneModels = /* @__PURE__ */ new Map([
+  ["ncbiRefSeq", "RefSeq"],
+  ["ncbiGene", "NCBI GenBank"],
+  ["ensGene", "Ensembl"],
+  ["augustus", "Augustus predictions"]
+]);
+function stanzas(text) {
+  return text.trim().split(/\r?\n[ \t]*\r?\n/).map((block) => {
+    const result = /* @__PURE__ */ Object.create(null);
+    for (const line of block.split(/\r?\n/)) {
+      const match = /^(\S+)\s+(.+)$/.exec(line.trim());
+      if (match && !match[1].startsWith("#")) result[match[1]] = match[2];
+    }
+    return result;
+  }).filter((item) => Object.keys(item).length);
+}
+function bigBedStanza(id, lines, name) {
+  const data = lines.find((item) => item.track === name && item.bigDataUrl);
+  if (!data || data.syntheticTrack === "on") return;
+  const path = data.bigDataUrl;
+  if (/^bbi\/[A-Za-z0-9_.+-]+\.bb$/.test(path) && path.startsWith("bbi/" + id + "_")) return data;
+}
+function geneTracks(id, lines) {
+  const tracks = [];
+  for (const [name, label2] of geneModels) {
+    const data = bigBedStanza(id, lines, name);
+    if (data?.type !== "bigGenePred" || !data.bigDataUrl.endsWith("." + name + ".bb")) continue;
+    const track2 = { type: "biggenepred", name, label: label2, url: genArkBase(id) + data.bigDataUrl };
+    const trix = data.bigDataUrl.replace(/^bbi\//, "ixIxx/").replace(/\.bb$/, ".ix");
+    if (data.searchIndex?.split(",").includes("name") && data.searchTrix === trix) {
+      track2.options = { searchTrix: genArkBase(id) + trix };
+    }
+    tracks.push(track2);
+  }
+  return tracks;
+}
+function annotationTracks(id, lines) {
+  const tracks = [];
+  for (const [name, [label2, color]] of intervals) {
+    const data = bigBedStanza(id, lines, name);
+    if (!data || !/^bigBed [3-6](?:\s|$)/.test(data.type)) continue;
+    tracks.push({ type: "bigbed", name, label: label2, url: genArkBase(id) + data.bigDataUrl, options: { color, height: 40 } });
+  }
+  return tracks;
+}
+async function readGenArkAssembly(read2, id, label2) {
+  const [header, genome68, ...lines] = stanzas(await read2(id));
+  if (header?.useOneFile !== "on" || genome68?.genome !== id || lines.some((s) => s.genome) || genome68.twoBitPath !== id + ".2bit" || genome68.chromSizes !== id + ".chrom.sizes.txt") {
+    throw new Error("Expected the version-matched GenArk hub, sequence and chromosome map");
+  }
+  const raw = await read2(id, true);
+  const chromosomes = raw.trim().split(/\r?\n/).map((line, i) => {
+    const match = /^(\S+)\s+(\d+)$/.exec(line.trim());
+    if (!match) throw new Error("Invalid chromosome sizes at line " + (i + 1));
+    return { name: match[1], length: Number(match[2]) };
+  });
+  const name = label2 || header.shortLabel || genome68.description || id;
+  const ruler = { type: "ruler", name: "Ruler" };
+  const tracks = annotationTracks(id, lines);
+  const genes = geneTracks(id, lines);
+  const defaultTracks68 = [
+    ruler,
+    ...genes.slice(0, 1),
+    ...tracks.filter((track2) => track2.name === "simpleRepeat")
+  ];
+  return {
+    species: { name, scientificName: genome68.scientificName, assemblies: [id] },
+    data: {
+      id,
+      name,
+      defaultRegion: genome68.defaultPos,
+      chromosomes,
+      twoBitURL: genArkBase(id) + genome68.twoBitPath,
+      defaultTracks: defaultTracks68,
+      annotationTracks: { Ruler: [ruler], ...genes.length ? { Genes: genes } : {}, "Genome Annotation": tracks },
+      publicHubList: [],
+      publicHubData: {},
+      cytobands: {}
+    }
+  };
+}
+
 // scripts/genomehub/catalog.mjs
 var import_node_fs = require("node:fs");
 var import_node_path = require("node:path");
@@ -34555,7 +34653,7 @@ var defaultTracks26 = [
     }
   })
 ];
-var annotationTracks = {
+var annotationTracks2 = {
   Ruler: [
     {
       type: "ruler",
@@ -34601,7 +34699,7 @@ var Ebola = {
   defaultRegion: defaultRegion26,
   defaultTracks: defaultTracks26,
   twoBitURL: "https://vizhub.wustl.edu/public/virus/Ebola.2bit",
-  annotationTracks
+  annotationTracks: annotationTracks2
 };
 var ebola_default = Ebola;
 
@@ -34644,7 +34742,7 @@ var defaultTracks27 = [
     }
   })
 ];
-var annotationTracks2 = {
+var annotationTracks3 = {
   Ruler: [
     {
       type: "ruler",
@@ -34705,7 +34803,7 @@ var SARS = {
   defaultRegion: defaultRegion27,
   defaultTracks: defaultTracks27,
   twoBitURL: "https://vizhub.wustl.edu/public/virus/SARS.2bit",
-  annotationTracks: annotationTracks2
+  annotationTracks: annotationTracks3
 };
 var sars_default = SARS;
 
@@ -34747,7 +34845,7 @@ var defaultTracks28 = [
     }
   })
 ];
-var annotationTracks3 = {
+var annotationTracks4 = {
   Ruler: [
     {
       type: "ruler",
@@ -34809,7 +34907,7 @@ var MERS = {
   defaultRegion: defaultRegion28,
   defaultTracks: defaultTracks28,
   twoBitURL: "https://vizhub.wustl.edu/public/virus/MERS.2bit",
-  annotationTracks: annotationTracks3
+  annotationTracks: annotationTracks4
 };
 var mers_default = MERS;
 
@@ -34829,7 +34927,7 @@ var defaultTracks29 = [
     name: "Ruler"
   })
 ];
-var annotationTracks4 = {
+var annotationTracks5 = {
   Ruler: [
     {
       type: "ruler",
@@ -34852,7 +34950,7 @@ var hpv16 = {
   defaultRegion: defaultRegion29,
   defaultTracks: defaultTracks29,
   twoBitURL: "https://vizhub.wustl.edu/public/virus/hpv16.2bit",
-  annotationTracks: annotationTracks4
+  annotationTracks: annotationTracks5
 };
 var hpv16_default = hpv16;
 
@@ -35201,7 +35299,7 @@ var defaultTracks30 = [
   //     showOnHubLoad: true,
   // }),
 ];
-var annotationTracks5 = {
+var annotationTracks6 = {
   Ruler: [
     {
       type: "ruler",
@@ -35979,7 +36077,7 @@ var nCoV2019 = {
   defaultRegion: defaultRegion30,
   defaultTracks: defaultTracks30,
   twoBitURL: "https://vizhub.wustl.edu/public/virus/nCoV2019.2bit",
-  annotationTracks: annotationTracks5,
+  annotationTracks: annotationTracks6,
   publicHubData: publicHubData8,
   publicHubList: publicHubList9
 };
@@ -86520,7 +86618,7 @@ var defaultTracks45 = [
     name: "Ruler"
   })
 ];
-var annotationTracks6 = {
+var annotationTracks7 = {
   Ruler: [
     {
       type: "ruler",
@@ -86544,7 +86642,7 @@ var TbruceiTREU927 = {
   defaultRegion: defaultRegion45,
   defaultTracks: defaultTracks45,
   twoBitURL: "https://vizhub.wustl.edu/public/trypanosome/TriTrypDB-51_TbruceiTREU927_Genome.2bit",
-  annotationTracks: annotationTracks6
+  annotationTracks: annotationTracks7
 };
 var TbruceiTREU927_default = TbruceiTREU927;
 
@@ -86662,7 +86760,7 @@ var defaultTracks46 = [
     name: "Ruler"
   })
 ];
-var annotationTracks7 = {
+var annotationTracks8 = {
   Ruler: [
     {
       type: "ruler",
@@ -86686,7 +86784,7 @@ var TbruceiLister427 = {
   defaultRegion: defaultRegion46,
   defaultTracks: defaultTracks46,
   twoBitURL: "https://vizhub.wustl.edu/public/trypanosome/TriTrypDB-51_TbruceiLister427_2018_Genome.2bit",
-  annotationTracks: annotationTracks7
+  annotationTracks: annotationTracks8
 };
 var TbruceiLister427_default = TbruceiLister427;
 
@@ -89100,11 +89198,11 @@ function isSnpSearchConfig(value, id) {
   if (!value || typeof value !== "object" || Array.isArray(value)) return false;
   const keys = Object.keys(value);
   if (keys.length !== 2 || !keys.includes("species") || !keys.includes("assembly")) return false;
-  const { species, assembly: assembly2 } = value;
-  if (typeof species !== "string" || !speciesName.test(species) || typeof assembly2 !== "string" || !assemblyName.test(assembly2)) return false;
-  if (id === "hg19" && assembly2 !== "GRCh37") return false;
-  if (id === "hg38" && assembly2 !== "GRCh38") return false;
-  if (assembly2 === "GRCh37" || assembly2 === "GRCh38") {
+  const { species, assembly } = value;
+  if (typeof species !== "string" || !speciesName.test(species) || typeof assembly !== "string" || !assemblyName.test(assembly)) return false;
+  if (id === "hg19" && assembly !== "GRCh37") return false;
+  if (id === "hg38" && assembly !== "GRCh38") return false;
+  if (assembly === "GRCh37" || assembly === "GRCh38") {
     return species === "human" || species === "homo_sapiens";
   }
   return true;
@@ -89517,9 +89615,14 @@ function parseGenomeIndex(index, legacyCollections) {
   const collections = /* @__PURE__ */ Object.create(null);
   const labels = /* @__PURE__ */ Object.create(null);
   const ids = /* @__PURE__ */ new Set();
+  let ucscGenArk = false;
   for (const hub2 of hubs) {
     if (!object(hub2) || !isSiteAssemblyId(hub2.id) || hub2.id === "CUSTOM_GENOMES" || hub2.id in collections || !label(hub2.label) || !Array.isArray(hub2.species) || !hub2.species.length) {
       throw new Error("Invalid or repeated genome hub");
+    }
+    if (!legacy && hub2.ucscGenArk !== void 0) {
+      if (typeof hub2.ucscGenArk !== "boolean") throw new Error("Expected a boolean ucscGenArk setting");
+      if (hub2.ucscGenArk) ucscGenArk = true;
     }
     const seen = /* @__PURE__ */ new Set();
     const species = hub2.species.map((item) => readSpecies(item, seen, legacy));
@@ -89542,7 +89645,7 @@ function parseGenomeIndex(index, legacyCollections) {
   if (typeof defaultHubId !== "string" || !(defaultHubId in collections)) {
     throw new Error("Unknown default hub");
   }
-  return { collections, labels, defaultHubId, ids };
+  return { collections, labels, defaultHubId, ids, ucscGenArk };
 }
 
 // eg-browser/src/lib/genomeHubIndex.ts
@@ -89826,11 +89929,6 @@ async function appendToHub(source, hubId, label2, requests2, load) {
 
 // scripts/genomehub/genark.mjs
 var limit2 = 8 * 1024 * 1024;
-function genArkBase(id) {
-  const parts = /^(GC[AF])_(\d{3})(\d{3})(\d{3})\.[1-9]\d{0,8}$/.exec(id);
-  if (!parts) throw new Error("Expected a versioned GCA or GCF accession");
-  return "https://hgdownload.soe.ucsc.edu/hubs/" + parts.slice(1).join("/") + "/" + id + "/";
-}
 function localFile(path) {
   const stat = (0, import_node_fs2.lstatSync)(path, { throwIfNoEntry: false });
   if (!stat) return void 0;
@@ -89905,96 +90003,6 @@ function requests(input) {
   if (!result.size) throw new Error("Empty accession list");
   return result;
 }
-var intervals = /* @__PURE__ */ new Map([
-  ["simpleRepeat", ["Simple repeats", "#395ca9"]],
-  ["cpgIslandExt", ["CpG islands", "#00865c"]],
-  ["cpgIslandExtUnmasked", ["Unmasked CpG islands", "#127474"]],
-  ["assembly", ["Assembly", "#26745a"]],
-  ["gap", ["Assembly gaps", "#b76b30"]],
-  ["allGaps", ["All gaps", "#b76b30"]],
-  ["windowMasker", ["WindowMasker", "#776396"]]
-]);
-var geneModels = /* @__PURE__ */ new Map([
-  ["ncbiRefSeq", "RefSeq"],
-  ["ncbiGene", "NCBI GenBank"],
-  ["ensGene", "Ensembl"],
-  ["augustus", "Augustus predictions"]
-]);
-function stanzas(text) {
-  return text.trim().split(/\r?\n[ \t]*\r?\n/).map((block) => {
-    const result = /* @__PURE__ */ Object.create(null);
-    for (const line of block.split(/\r?\n/)) {
-      const match = /^(\S+)\s+(.+)$/.exec(line.trim());
-      if (match && !match[1].startsWith("#")) result[match[1]] = match[2];
-    }
-    return result;
-  }).filter((item) => Object.keys(item).length);
-}
-function bigBedStanza(id, lines, name) {
-  const data = lines.find((item) => item.track === name && item.bigDataUrl);
-  if (!data || data.syntheticTrack === "on") return;
-  const path = data.bigDataUrl;
-  if (/^bbi\/[A-Za-z0-9_.+-]+\.bb$/.test(path) && path.startsWith("bbi/" + id + "_")) return data;
-}
-function geneTracks(id, lines) {
-  const tracks = [];
-  for (const [name, label2] of geneModels) {
-    const data = bigBedStanza(id, lines, name);
-    if (data?.type !== "bigGenePred" || !data.bigDataUrl.endsWith("." + name + ".bb")) continue;
-    const track2 = { type: "biggenepred", name, label: label2, url: genArkBase(id) + data.bigDataUrl };
-    const trix = data.bigDataUrl.replace(/^bbi\//, "ixIxx/").replace(/\.bb$/, ".ix");
-    if (data.searchIndex?.split(",").includes("name") && data.searchTrix === trix) {
-      track2.options = { searchTrix: genArkBase(id) + trix };
-    }
-    tracks.push(track2);
-  }
-  return tracks;
-}
-function annotationTracks8(id, lines) {
-  const tracks = [];
-  for (const [name, [label2, color]] of intervals) {
-    const data = bigBedStanza(id, lines, name);
-    if (!data || !/^bigBed [3-6](?:\s|$)/.test(data.type)) continue;
-    tracks.push({ type: "bigbed", name, label: label2, url: genArkBase(id) + data.bigDataUrl, options: { color, height: 40 } });
-  }
-  return tracks;
-}
-async function assembly(read2, id, label2) {
-  const [header, genome68, ...lines] = stanzas(await read2(id));
-  if (header?.useOneFile !== "on" || genome68?.genome !== id || lines.some((s) => s.genome) || genome68.twoBitPath !== id + ".2bit" || genome68.chromSizes !== id + ".chrom.sizes.txt") {
-    throw new Error("Expected the version-matched GenArk hub, sequence and chromosome map");
-  }
-  const raw = await read2(id, true);
-  const chromosomes = raw.trim().split(/\r?\n/).map((line, i) => {
-    const match = /^(\S+)\s+(\d+)$/.exec(line.trim());
-    if (!match) throw new Error("Invalid chromosome sizes at line " + (i + 1));
-    return { name: match[1], length: Number(match[2]) };
-  });
-  const name = label2 || header.shortLabel || genome68.description || id;
-  const ruler = { type: "ruler", name: "Ruler" };
-  const tracks = annotationTracks8(id, lines);
-  const genes = geneTracks(id, lines);
-  const defaultTracks68 = [
-    ruler,
-    ...genes.slice(0, 1),
-    ...tracks.filter((track2) => track2.name === "simpleRepeat")
-  ];
-  return {
-    species: { name, scientificName: genome68.scientificName, assemblies: [id] },
-    data: {
-      id,
-      name,
-      defaultRegion: genome68.defaultPos,
-      chromosomes,
-      twoBitURL: genArkBase(id) + genome68.twoBitPath,
-      defaultTracks: defaultTracks68,
-      annotationTracks: { Ruler: [ruler], ...genes.length ? { Genes: genes } : {}, "Genome Annotation": tracks },
-      publicHubList: [],
-      publicHubData: {},
-      cytobands: {}
-    }
-  };
-}
 async function importGenArk(input, source, mode, cache) {
   const list = requests(input);
   if (cache && ((0, import_node_path2.resolve)(cache) + import_node_path2.sep).startsWith((0, import_node_path2.resolve)(source) + import_node_path2.sep)) {
@@ -90002,7 +90010,7 @@ async function importGenArk(input, source, mode, cache) {
   }
   const { read: read2, save } = metadataReader(cache, mode === "--offline");
   await appendToHub(source, "genark", "GenArk", list, async (id, name) => ({
-    ...await assembly(read2, id, name),
+    ...await readGenArkAssembly(read2, id, name),
     save
   }));
 }
@@ -90048,8 +90056,8 @@ function geneSearchUrls(track2) {
   if (indexUrl) return { kind: "biggenepred", url, namesUrl, indexUrl };
 }
 function matchesGenome(track2, genome68, genomeId) {
-  const assembly2 = track2.metadata?.genome || track2.genome;
-  return !assembly2 || assembly2 === genome68 || assembly2 === genomeId;
+  const assembly = track2.metadata?.genome || track2.genome;
+  return !assembly || assembly === genome68 || assembly === genomeId;
 }
 function searchSources(tracks, genome68, genomeId) {
   const sources = [];

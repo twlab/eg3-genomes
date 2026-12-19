@@ -1,6 +1,7 @@
 {
   "id": "genark",
   "label": "GenArk",
+  "ucscGenArk": true,
   "species": [
     {
       "name": "African savanna elephant",
