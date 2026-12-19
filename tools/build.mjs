@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Offline build. The only deployable files are the JSON files in genomes/.
+import { buildHubFiles } from './track-hubs.mjs';
 import { execFileSync } from 'node:child_process';
 import { appendFileSync, existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -41,18 +42,18 @@ function build() {
   const report = run('build', source, output);
   console.log(report.trim());
   console.log(run('verify', output).trim());
-  const files = new Set([...publishedIds()].map(id => id + '.json').concat('index.json'));
-  for (const file of readdirSync(output, { withFileTypes: true })) {
-    if (!file.isFile() || !files.has(file.name)) throw new Error('Unexpected output: ' + file.name);
-  }
+  const ids = publishedIds();
+  const files = new Set([...ids].map(id => id + '.json').concat('index.json'));
+  const hubCount = buildHubFiles(join(source, 'assemblies'), output, ids);
+  console.log('Validated ' + hubCount + ' public track hubs.');
   if (process.env.GITHUB_STEP_SUMMARY) {
     const changes = report.split('\n').filter(name => files.has(name));
     const summary = [
       '## GenomeHub catalog',
       '',
-      listed.size + ' assemblies in ' + registry.hubs.length + ' hubs. ' + files.size + ' JSON files.',
-      base ? changes.length + (changes.length === 1 ? ' file' : ' files') +
-        ' changed against the previous catalog.' : 'Full build.',
+      listed.size + ' assemblies in ' + registry.hubs.length + ' hubs. ' + hubCount + ' public track hubs.',
+      base ? changes.length + (changes.length === 1 ? ' catalog file' : ' catalog files') +
+        ' changed against the previous catalog (excludes track hub contents).' : 'Full build.',
       '',
       ...changes.map(name => '- `' + name + '`'),
       '',

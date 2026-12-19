@@ -1,0 +1,338 @@
+[
+  {
+    "name": "cerebellar granule neuron - 14 days old · contact matrix [4DNFI916JQ1Y]",
+    "type": "hic",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/3be17688-cbce-4ef9-9b94-8571c20a858e/4DNFI916JQ1Y.hic",
+    "metadata": {
+      "Sample": "cerebellar granule neuron - 14 days old",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "cerebellar granule neuron - 14 days old",
+      "Type": "contact matrix",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFI916JQ1Y",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "cerebellar granule neuron - 14 days old · contact matrix [4DNFI5R1ECZI]",
+    "type": "hic",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/bad90d57-68ae-441f-84b6-3da0e4b3f1b7/4DNFI5R1ECZI.hic",
+    "metadata": {
+      "Sample": "cerebellar granule neuron - 14 days old",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "cerebellar granule neuron - 14 days old",
+      "Type": "contact matrix",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFI5R1ECZI",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "cerebellar granule neuron - 14 days old · compartments [4DNFI73VMJI7]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/0c9136d9-4c29-4a5e-bc0e-3e43e12caceb/4DNFI73VMJI7.bw",
+    "metadata": {
+      "Sample": "cerebellar granule neuron - 14 days old",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "cerebellar granule neuron - 14 days old",
+      "Type": "compartments",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFI73VMJI7",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "cerebellar granule neuron - 14 days old · contact matrix [4DNFISUPDO3A]",
+    "type": "hic",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/78d90bcc-64c1-40c4-83bf-39f981f7d6d4/4DNFISUPDO3A.hic",
+    "metadata": {
+      "Sample": "cerebellar granule neuron - 14 days old",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "cerebellar granule neuron - 14 days old",
+      "Type": "contact matrix",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFISUPDO3A",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "cerebellar granule neuron - 14 days old · contact matrix [4DNFI111EI3K]",
+    "type": "hic",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/fe25da0b-0e94-426f-9e5c-25ea7ac560dc/4DNFI111EI3K.hic",
+    "metadata": {
+      "Sample": "cerebellar granule neuron - 14 days old",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "cerebellar granule neuron - 14 days old",
+      "Type": "contact matrix",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFI111EI3K",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "cerebellar granule neuron - 14 days old · compartments [4DNFILX4NRCB]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/3eadb16b-e809-4a38-b9f9-5971733d7284/4DNFILX4NRCB.bw",
+    "metadata": {
+      "Sample": "cerebellar granule neuron - 14 days old",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "cerebellar granule neuron - 14 days old",
+      "Type": "compartments",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFILX4NRCB",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "mature cerebellar granule neuron - PND11 · contact matrix [4DNFIVWXJQR1]",
+    "type": "hic",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/6db70d70-1248-4ef1-b734-247d39ce3a5a/4DNFIVWXJQR1.hic",
+    "metadata": {
+      "Sample": "mature cerebellar granule neuron - PND11",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "mature cerebellar granule neuron - PND11",
+      "Type": "contact matrix",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFIVWXJQR1",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "mature cerebellar granule neuron - PND11 · compartments [4DNFIFJ72Q5W]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/16185ab1-08f2-4bb5-893e-a97d4d2915d9/4DNFIFJ72Q5W.bw",
+    "metadata": {
+      "Sample": "mature cerebellar granule neuron - PND11",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "mature cerebellar granule neuron - PND11",
+      "Type": "compartments",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFIFJ72Q5W",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "mature cerebellar granule neuron - PND11 · insulation score-diamond [4DNFI2PSZI6C]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/0db0bf5a-7d4c-4beb-8809-97792d51b758/4DNFI2PSZI6C.bw",
+    "metadata": {
+      "Sample": "mature cerebellar granule neuron - PND11",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "mature cerebellar granule neuron - PND11",
+      "Type": "insulation score-diamond",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFI2PSZI6C",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "immature cerebellar granule neuron - PND11 · contact matrix [4DNFI14FXOOU]",
+    "type": "hic",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/3ad46cc4-505e-4a5d-9dee-e8d362f73a9c/4DNFI14FXOOU.hic",
+    "metadata": {
+      "Sample": "immature cerebellar granule neuron - PND11",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "immature cerebellar granule neuron - PND11",
+      "Type": "contact matrix",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFI14FXOOU",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "immature cerebellar granule neuron - PND11 · compartments [4DNFIE3G8D7M]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/560223be-0de3-44d2-8d35-ee42005283a5/4DNFIE3G8D7M.bw",
+    "metadata": {
+      "Sample": "immature cerebellar granule neuron - PND11",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "immature cerebellar granule neuron - PND11",
+      "Type": "compartments",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFIE3G8D7M",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "immature cerebellar granule neuron - PND11 · insulation score-diamond [4DNFIZ5T7ES9]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/5d4ab4df-1af3-43e4-ba59-aea16e352480/4DNFIZ5T7ES9.bw",
+    "metadata": {
+      "Sample": "immature cerebellar granule neuron - PND11",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "immature cerebellar granule neuron - PND11",
+      "Type": "insulation score-diamond",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFIZ5T7ES9",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "immature cerebellar granule neuron - PND6 · contact matrix [4DNFIS1SRPWR]",
+    "type": "hic",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/2334c531-2d0b-46b3-98c6-c7ed35b9f20d/4DNFIS1SRPWR.hic",
+    "metadata": {
+      "Sample": "immature cerebellar granule neuron - PND6",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "immature cerebellar granule neuron - PND6",
+      "Type": "contact matrix",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFIS1SRPWR",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "immature cerebellar granule neuron - PND6 · compartments [4DNFI7XNY6KH]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/12663fd9-4607-4828-96d4-295fc3cc1811/4DNFI7XNY6KH.bw",
+    "metadata": {
+      "Sample": "immature cerebellar granule neuron - PND6",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "immature cerebellar granule neuron - PND6",
+      "Type": "compartments",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFI7XNY6KH",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "immature cerebellar granule neuron - PND6 · insulation score-diamond [4DNFIVTX5119]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/35bf425d-18e6-446e-b5a1-fdcf6856135c/4DNFIVTX5119.bw",
+    "metadata": {
+      "Sample": "immature cerebellar granule neuron - PND6",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "immature cerebellar granule neuron - PND6",
+      "Type": "insulation score-diamond",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFIVTX5119",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "mitotic cerebellar granule neuron precursor - PND6 · contact matrix [4DNFI8LDZDN9]",
+    "type": "hic",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/32278b04-8c3a-4111-9992-1a40a7139731/4DNFI8LDZDN9.hic",
+    "metadata": {
+      "Sample": "mitotic cerebellar granule neuron precursor - PND6",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "mitotic cerebellar granule neuron precursor - PND6",
+      "Type": "contact matrix",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFI8LDZDN9",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "mitotic cerebellar granule neuron precursor - PND6 · compartments [4DNFI221GLS5]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/158890d1-6b3f-42b6-a844-6e56f7980d94/4DNFI221GLS5.bw",
+    "metadata": {
+      "Sample": "mitotic cerebellar granule neuron precursor - PND6",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "mitotic cerebellar granule neuron precursor - PND6",
+      "Type": "compartments",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFI221GLS5",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "mitotic cerebellar granule neuron precursor - PND6 · insulation score-diamond [4DNFITTSY8FH]",
+    "type": "bigwig",
+    "url": "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/61b69824-cb2b-4799-a4f4-baee3a7ff104/4DNFITTSY8FH.bw",
+    "metadata": {
+      "Sample": "mitotic cerebellar granule neuron precursor - PND6",
+      "Assay": "MboI",
+      "Project": "4DN",
+      "Biosource": "mitotic cerebellar granule neuron precursor - PND6",
+      "Type": "insulation score-diamond",
+      "Replicate": "merged replicates",
+      "Dataset": "Hi-C on mouse cerebellar granule neurons - developmental series",
+      "Lab": "Tomoko Yamada, NW",
+      "Accession": "4DNFITTSY8FH",
+      "Publications": "Scrutton Alvarado NJ et al. (2025) PMID:40353744",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  }
+]

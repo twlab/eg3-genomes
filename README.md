@@ -15,7 +15,8 @@ This repository is the editable source for the [WashU Epigenome Browser](https:/
 | [source/hubs/](source/hubs) | Species, assembly IDs, display names and logos in each hub |
 | `source/assemblies/<ID>/genome.json` | Initial position, default tracks, sequence URL and SNP search |
 | `annotationTracks.json` | Annotation menus, gene search and track options |
-| `publicHubs.json` | Public data hubs |
+| `publicHubs.json` | Searchable public data hub listings for this assembly |
+| [`hubs/<slug>.json`](docs/public-track-hubs.md) | Track definitions for each new public data hub |
 | `cytobands.json` | Ideogram bands |
 | `chromosomes.json` | Contig names, lengths and order |
 
@@ -73,7 +74,7 @@ Use Node.js 22 from the repository root. No package installation or cloud creden
 node tools/build.mjs
 ```
 
-The build validates the editable tree, generates `genomes/index.json` and one `genomes/<ID>.json` per assembly, then checks the output with the browser’s parser. Only changed files are rewritten. The generated folder is ignored by Git. A clean build validates all files. Pull requests also compare against their base to catch incompatible coordinates or missing IDs.
+The build validates the editable tree, generates `genomes/index.json` and one `genomes/<ID>.json` per assembly, checks those files with the browser’s parser, then validates and copies the referenced [track hubs](docs/public-track-hubs.md) to `genomes/<ID>/hubs/`. Only changed files are rewritten. The generated folder is ignored by Git. A clean build validates all files. Pull requests also compare against their base to catch incompatible coordinates or missing IDs.
 
 To add a [UCSC GenArk](https://hgdownload.soe.ucsc.edu/hubs/) assembly, replace the example with a new accession, including its version. The elephant example below is already present, so it is safe to try.
 

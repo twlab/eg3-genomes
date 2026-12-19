@@ -1,0 +1,1742 @@
+[
+  {
+    "name": "Marmoset_ASC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/ASC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "ASC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Endo_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/Endo_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "Endo",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L2_3_IT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/L2_3_IT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L2_3_IT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L4_5_IT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/L4_5_IT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L4_5_IT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5_6_NP_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/L5_6_NP_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_6_NP",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5_ET_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/L5_ET_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_ET",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5_IT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/L5_IT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_IT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6_CT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/L6_CT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_CT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6_IT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/L6_IT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_IT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6_IT_CAR3_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/L6_IT_CAR3_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_IT_CAR3",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6b_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/L6b_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_LAMP5_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/LAMP5_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "LAMP5",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_MGC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/MGC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "MGC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_OGC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/OGC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "OGC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_OPC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/OPC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_PVALB_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/PVALB_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "PVALB",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_SNCG_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/SNCG_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "SNCG",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_SST_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/SST_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "SST",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_VIP_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/VIP_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "VIP",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_VLMC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_atac/VLMC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "VLMC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_ASC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/ASC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "ASC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Endo_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/Endo_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "Endo",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L2_3_IT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/L2_3_IT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L2_3_IT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L4_5_IT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/L4_5_IT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L4_5_IT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5_6_NP_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/L5_6_NP_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_6_NP",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5_ET_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/L5_ET_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_ET",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5_IT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/L5_IT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_IT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6_CT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/L6_CT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_CT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6_IT_CAR3_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/L6_IT_CAR3_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_IT_CAR3",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6_IT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/L6_IT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_IT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6b_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/L6b_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_LAMP5_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/LAMP5_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "LAMP5",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_MGC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/MGC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "MGC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_OGC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/OGC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "OGC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_OPC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/OPC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_PVALB_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/PVALB_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "PVALB",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_SNCG_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/SNCG_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "SNCG",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_SST_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/SST_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "SST",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_VIP_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/VIP_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "VIP",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_VLMC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/marmoset_m1_rna/VLMC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "VLMC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Astro",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/Astro.hic",
+    "metadata": {
+      "Sample": "Astro",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_CLA",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/CLA.hic",
+    "metadata": {
+      "Sample": "CLA",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L4",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/L4.hic",
+    "metadata": {
+      "Sample": "L4",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5-ET",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/L5-ET.hic",
+    "metadata": {
+      "Sample": "L5-ET",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5-IT",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/L5-IT.hic",
+    "metadata": {
+      "Sample": "L5-IT",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6-CT",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/L6-CT.hic",
+    "metadata": {
+      "Sample": "L6-CT",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6-IT",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/L6-IT.hic",
+    "metadata": {
+      "Sample": "L6-IT",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6b",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/L6b.hic",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L23",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/L23.hic",
+    "metadata": {
+      "Sample": "L23",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Lamp5",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/Lamp5.hic",
+    "metadata": {
+      "Sample": "Lamp5",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_MG",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/MG.hic",
+    "metadata": {
+      "Sample": "MG",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_NP",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/NP.hic",
+    "metadata": {
+      "Sample": "NP",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_ODC",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/ODC.hic",
+    "metadata": {
+      "Sample": "ODC",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_OPC",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/OPC.hic",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Pvalb-BC",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/Pvalb-BC.hic",
+    "metadata": {
+      "Sample": "Pvalb-BC",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Pvalb-ChC",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/Pvalb-ChC.hic",
+    "metadata": {
+      "Sample": "Pvalb-ChC",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Sncg",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/Sncg.hic",
+    "metadata": {
+      "Sample": "Sncg",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Sst",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/Sst.hic",
+    "metadata": {
+      "Sample": "Sst",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Vip",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/Vip.hic",
+    "metadata": {
+      "Sample": "Vip",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Vsc",
+    "type": "hic",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Marmoset/Vsc.hic",
+    "metadata": {
+      "Sample": "Vsc",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Astro.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Astro.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Astro",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Astro.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Astro.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Astro",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_CLA.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/CLA.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "CLA",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_CLA.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/CLA.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "CLA",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L4.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L4.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L4",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L4.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L4.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L4",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5-ET.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L5-ET.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L5-ET",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5-ET.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L5-ET.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L5-ET",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5-IT.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L5-IT.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L5-IT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L5-IT.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L5-IT.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L5-IT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6-CT.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L6-CT.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6-CT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6-CT.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L6-CT.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6-CT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6-IT.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L6-IT.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6-IT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6-IT.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L6-IT.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6-IT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6b.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L6b.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L6b.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L6b.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L23.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L23.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L23",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_L23.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/L23.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L23",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Lamp5.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Lamp5.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Lamp5",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Lamp5.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Lamp5.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Lamp5",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_MG.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/MG.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "MG",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_MG.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/MG.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "MG",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_NP.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/NP.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "NP",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_NP.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/NP.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "NP",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_ODC.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/ODC.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "ODC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_ODC.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/ODC.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "ODC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_OPC.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/OPC.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_OPC.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/OPC.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Pvalb-BC.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Pvalb-BC.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Pvalb-BC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Pvalb-BC.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Pvalb-BC.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Pvalb-BC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Pvalb-ChC.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Pvalb-ChC.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Pvalb-ChC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Pvalb-ChC.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Pvalb-ChC.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Pvalb-ChC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Sncg.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Sncg.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Sncg",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Sncg.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Sncg.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Sncg",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Sst.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Sst.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Sst",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Sst.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Sst.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Sst",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Vip.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Vip.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Vip",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Vip.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Vip.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Vip",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Vsc.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Vsc.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Vsc",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CGN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Marmoset_Vsc.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "calJac4",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Marmoset/Vsc.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Vsc",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Marmoset",
+      "context": "CHN",
+      "genome": "calJac4"
+    },
+    "options": {
+      "color": "red"
+    },
+    "showOnHubLoad": false
+  }
+]

@@ -1,0 +1,1874 @@
+[
+  {
+    "name": "All_amacrine ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/All_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "All_amacrine",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Astrocyte.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Cones ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Cones.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Cones",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Endothelial ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Endothelial.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Fibroblasts ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Fibroblasts.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Fibroblasts",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GABA_amacrine ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/GABA_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "GABA_amacrine",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Gly_amacrine ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Gly_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Gly_amacrine",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Horizontal ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Horizontal.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Horizontal",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Macrophage ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Macrophage.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Macrophage",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Mast_cell ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Mast_cell.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Mast_cell",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Melanocyte ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Melanocyte.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Melanocyte",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Microglia ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Microglia.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Microglia",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Muller_glia ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Muller_glia.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Muller_glia",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OFF_cone_bipolar ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/OFF_cone_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "OFF_cone_bipolar",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ON_cone_bipolar ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/ON_cone_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "ON_cone_bipolar",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Perictyes ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Perictyes.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Perictyes",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RGC ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/RGC.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RGC",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RPE ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/RPE.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RPE",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rod_bipolar ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Rod_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rod_bipolar",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rods ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Rods.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rods",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Schwann ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/Schwann.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "T_NK_cell ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/T_NK_cell.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "T_NK_cell",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VSMC ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/ATAC_50bs/VSMC.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "VSMC",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "All_amacrine RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/All_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "All_amacrine",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Astrocyte.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Cones RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Cones.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Cones",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Endothelial RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Endothelial.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Fibroblasts RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Fibroblasts.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Fibroblasts",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GABA_amacrine RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/GABA_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "GABA_amacrine",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Gly_amacrine RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Gly_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Gly_amacrine",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Horizontal RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Horizontal.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Horizontal",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Macrophage RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Macrophage.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Macrophage",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Mast_cell RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Mast_cell.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Mast_cell",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Melanocyte RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Melanocyte.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Melanocyte",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Microglia RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Microglia.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Microglia",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Muller_glia RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Muller_glia.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Muller_glia",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OFF_cone_bipolar RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/OFF_cone_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "OFF_cone_bipolar",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ON_cone_bipolar RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/ON_cone_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "ON_cone_bipolar",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Perictyes RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Perictyes.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Perictyes",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RGC RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/RGC.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RGC",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RPE RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/RPE.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RPE",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rod_bipolar RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Rod_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rod_bipolar",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rods RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Rods.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rods",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Schwann RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/Schwann.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "T_NK_cell RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/T_NK_cell.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "T_NK_cell",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VSMC RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/RNA_50bs/VSMC.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "VSMC",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "All_amacrine Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/All_amacrine.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "All_amacrine",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Astrocyte.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Cones Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Cones.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Cones",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Endothelial Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Endothelial.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Fibroblasts Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Fibroblasts.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Fibroblasts",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GABA_amacrine Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/GABA_amacrine.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "GABA_amacrine",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Gly_amacrine Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Gly_amacrine.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Gly_amacrine",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Horizontal Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Horizontal.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Horizontal",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Macrophage Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Macrophage.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Macrophage",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Mast_cell Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Mast_cell.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Mast_cell",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Melanocyte Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Melanocyte.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Melanocyte",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Muller_glia Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Muller_glia.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Muller_glia",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OFF_cone_bipolar Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/OFF_cone_bipolar.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "OFF_cone_bipolar",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ON_cone_bipolar Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/ON_cone_bipolar.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "ON_cone_bipolar",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Perictyes Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Perictyes.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Perictyes",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RGC Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/RGC.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "RGC",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RPE Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/RPE.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "RPE",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rod_bipolar Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Rod_bipolar.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Rod_bipolar",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rods Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Rods.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Rods",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Schwann Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/Schwann.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "T_NK_cell Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/T_NK_cell.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "T_NK_cell",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VSMC Hi-C 10 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_10K/VSMC.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "VSMC",
+      "Assay": "Hi-C 10 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "All_amacrine Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/All_amacrine.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "All_amacrine",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Astrocyte.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Cones Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Cones.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Cones",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Endothelial Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Endothelial.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Fibroblasts Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Fibroblasts.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Fibroblasts",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GABA_amacrine Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/GABA_amacrine.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "GABA_amacrine",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Gly_amacrine Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Gly_amacrine.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Gly_amacrine",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Horizontal Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Horizontal.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Horizontal",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Macrophage Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Macrophage.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Macrophage",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Mast_cell Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Mast_cell.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Mast_cell",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Melanocyte Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Melanocyte.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Melanocyte",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Muller_glia Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Muller_glia.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Muller_glia",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OFF_cone_bipolar Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/OFF_cone_bipolar.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "OFF_cone_bipolar",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ON_cone_bipolar Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/ON_cone_bipolar.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "ON_cone_bipolar",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Perictyes Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Perictyes.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Perictyes",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RGC Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/RGC.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "RGC",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RPE Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/RPE.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "RPE",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rod_bipolar Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Rod_bipolar.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Rod_bipolar",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rods Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Rods.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Rods",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Schwann Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/Schwann.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "T_NK_cell Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/T_NK_cell.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "T_NK_cell",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VSMC Hi-C 25 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_25K/VSMC.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "VSMC",
+      "Assay": "Hi-C 25 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "All_amacrine Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/All_amacrine.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "All_amacrine",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Astrocyte.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Cones Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Cones.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Cones",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Endothelial Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Endothelial.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Fibroblasts Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Fibroblasts.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Fibroblasts",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GABA_amacrine Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/GABA_amacrine.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "GABA_amacrine",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Gly_amacrine Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Gly_amacrine.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Gly_amacrine",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Horizontal Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Horizontal.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Horizontal",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Macrophage Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Macrophage.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Macrophage",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Mast_cell Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Mast_cell.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Mast_cell",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Melanocyte Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Melanocyte.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Melanocyte",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Muller_glia Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Muller_glia.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Muller_glia",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OFF_cone_bipolar Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/OFF_cone_bipolar.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "OFF_cone_bipolar",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ON_cone_bipolar Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/ON_cone_bipolar.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "ON_cone_bipolar",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Perictyes Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Perictyes.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Perictyes",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RGC Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/RGC.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "RGC",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RPE Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/RPE.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "RPE",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rod_bipolar Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Rod_bipolar.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Rod_bipolar",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rods Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Rods.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Rods",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Schwann Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/Schwann.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "T_NK_cell Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/T_NK_cell.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "T_NK_cell",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VSMC Hi-C 100 kb",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/hic_100K/VSMC.hic",
+    "type": "hic",
+    "metadata": {
+      "Sample": "VSMC",
+      "Assay": "Hi-C 100 kb",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "All_amacrine CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/All_amacrine.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "All_amacrine",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "All_amacrine CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/All_amacrine.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "All_amacrine",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Astrocyte.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Astrocyte.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Cones CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Cones.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Cones",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Cones CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Cones.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Cones",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Endothelial CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Endothelial.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Endothelial CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Endothelial.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Fibroblasts CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Fibroblasts.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Fibroblasts",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Fibroblasts CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Fibroblasts.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Fibroblasts",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GABA_amacrine CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/GABA_amacrine.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "GABA_amacrine",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GABA_amacrine CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/GABA_amacrine.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "GABA_amacrine",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Gly_amacrine CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Gly_amacrine.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Gly_amacrine",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Gly_amacrine CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Gly_amacrine.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Gly_amacrine",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Horizontal CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Horizontal.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Horizontal",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Horizontal CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Horizontal.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Horizontal",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Macrophage CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Macrophage.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Macrophage",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Macrophage CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Macrophage.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Macrophage",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Mast_cell CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Mast_cell.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Mast_cell",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Mast_cell CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Mast_cell.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Mast_cell",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Melanocyte CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Melanocyte.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Melanocyte",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Melanocyte CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Melanocyte.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Melanocyte",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Muller_glia CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Muller_glia.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Muller_glia",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Muller_glia CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Muller_glia.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Muller_glia",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OFF_cone_bipolar CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/OFF_cone_bipolar.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "OFF_cone_bipolar",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OFF_cone_bipolar CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/OFF_cone_bipolar.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "OFF_cone_bipolar",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ON_cone_bipolar CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/ON_cone_bipolar.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "ON_cone_bipolar",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ON_cone_bipolar CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/ON_cone_bipolar.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "ON_cone_bipolar",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Perictyes CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Perictyes.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Perictyes",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Perictyes CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Perictyes.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Perictyes",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RGC CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/RGC.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RGC",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RGC CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/RGC.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RGC",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RPE CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/RPE.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RPE",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RPE CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/RPE.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RPE",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rod_bipolar CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Rod_bipolar.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rod_bipolar",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rod_bipolar CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Rod_bipolar.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rod_bipolar",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rods CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Rods.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rods",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rods CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Rods.CHN.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rods",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Schwann CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Schwann.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Schwann CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/Schwann.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "T_NK_cell CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/T_NK_cell.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "T_NK_cell",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "T_NK_cell CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/T_NK_cell.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "T_NK_cell",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VSMC CGN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/VSMC.CGN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "VSMC",
+      "Assay": "CGN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VSMC CHN methylation",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mC_bw/VSMC.CHN-both.frac.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "VSMC",
+      "Assay": "CHN methylation",
+      "Project": "Eye Epigenome",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  }
+]

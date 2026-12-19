@@ -234,6 +234,62 @@
         "hub info": "Host (human) transcriptional responses to SARS-CoV-2 and other respriatory infections. Aligned to reference genome hg38 using STAR, after first removing mitochondrial and rRNA reads",
         "values": "bigWig output from STAR alignment"
       }
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "Eye Epigenome",
+      "numTracks": 156,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/hg38/hubs/eye.json",
+      "description": "Retinal cell types and chromatin organization. https://epigenome.wustl.edu/EyeEpigenome/"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "Heart Epigenome",
+      "numTracks": 144,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/hg38/hubs/heart.json",
+      "description": "Heart failure and control samples across cardiac cell types. https://epigenome.wustl.edu/HeartEpigenome/"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "MASLD · Liver epigenome",
+      "numTracks": 149,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/hg38/hubs/masld.json",
+      "description": "Liver cell types in metabolic dysfunction-associated steatotic liver disease and controls. https://epigenome.wustl.edu/MASLD/"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "SEAHORSE · Hippocampal aging",
+      "numTracks": 597,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/hg38/hubs/seahorse.json",
+      "description": "Human hippocampal cell types across age groups. https://epigenome.wustl.edu/seahorse/"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "BICAN · Basal Ganglia",
+      "numTracks": 1061,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/hg38/hubs/bican-basal-ganglia.json",
+      "description": "Basal ganglia cell groups and subclasses from the BRAIN Initiative Cell Atlas Network. Includes all 36 SPN Epigenome signals. https://basalganglia.epigenomes.net/?tab=tutorial"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "SPN Epigenome · Striatal projection neurons",
+      "numTracks": 36,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/hg38/hubs/spn.json",
+      "description": "Paired-Tag RNA, H3K27ac, H3K27me3 and H3K9me3 in nine striatal projection neuron groups from the BICAN Basal Ganglia atlas. https://basalganglia.epigenomes.net/?tab=tutorial"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "Comparative Brain Epigenome",
+      "numTracks": 100,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/hg38/hubs/brain-comparative.json",
+      "description": "Motor cortex accessibility, methylation and chromatin contacts across species. https://epigenome.wustl.edu/BrainComparativeEpigenome/"
     }
   ],
   "publicHubData": {
@@ -242,6 +298,7 @@
     "SARS-CoV-2 Host Transcriptional Responses (Blanco-Melo, et al. 2020) Database": "A database consisting of host (human) transcriptional changes resulting from SARS-CoV-2 and other respiratory infections in in vitro, ex vivo, and in vivo systems.",
     "Reference human epigenomes from Roadmap Epigenomics Consortium": "The NIH Roadmap Epigenomics Mapping Consortium was launched with the goal of producing a public resource of human epigenomic data to catalyze basic biology and disease-oriented research. The Consortium leverages experimental pipelines built around next-generation sequencing technologies to map DNA methylation, histone modifications, chromatin accessibility and small RNA transcripts in stem cells and primary ex vivo tissues selected to represent the normal counterparts of tissues and organ systems frequently involved in human disease (quoted from Roadmap website).",
     "Image collection": "Image data from the Image Data Resource (IDR) or 4DN. Images are mapped to genomic coordinates with annotation gene id or symbol.",
-    "Human Pangenome Reference Consortium (HPRC)": "The Human Pangenome Reference Consortium (HPRC) is a project funded by the National Human Genome Research Institute to sequence and assemble genomes from individuals from diverse populations in order to better represent genomic landscape of diverse human populations."
+    "Human Pangenome Reference Consortium (HPRC)": "The Human Pangenome Reference Consortium (HPRC) is a project funded by the National Human Genome Research Institute to sequence and assemble genomes from individuals from diverse populations in order to better represent genomic landscape of diverse human populations.",
+    "Tissue and cell atlases": "Epigenomic profiles by cell type, tissue and condition."
   }
 }

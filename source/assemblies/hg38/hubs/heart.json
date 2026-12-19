@@ -1,0 +1,2306 @@
+[
+  {
+    "type": "bigwig",
+    "name": "Adipocyte Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Adipocyte_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Adipocyte Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Adipocyte_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Adipocyte Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Adipocyte_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Adipocyte Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Adipocyte_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Adipocyte Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Adipocyte_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Adipocyte Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Adipocyte_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Adipocyte Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Adipocyte_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Adipocyte Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Adipocyte_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Adipocyte Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Adipocyte_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Adipocyte Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Adipocyte_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Adipocyte Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Adipocyte_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Adipocyte Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Adipocyte_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Adipocyte",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endocardial Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Endocardial_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endocardial Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Endocardial_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endocardial Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Endocardial_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Endocardial Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Endocardial_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endocardial Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Endocardial_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endocardial Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Endocardial_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endocardial Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Endocardial_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Endocardial Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Endocardial_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endocardial Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Endocardial_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endocardial Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Endocardial_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endocardial Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Endocardial_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Endocardial Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Endocardial_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Endocardial",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Endothelial_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Endothelial_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Endothelial_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Endothelial Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Endothelial_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Endothelial_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Endothelial_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Endothelial_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Endothelial Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Endothelial_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Endothelial_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Endothelial_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Endothelial_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Endothelial Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Endothelial_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Epicardial Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Epicardial_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Epicardial Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Epicardial_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Epicardial Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Epicardial_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Epicardial Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Epicardial_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Epicardial Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Epicardial_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Epicardial Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Epicardial_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Epicardial Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Epicardial_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Epicardial Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Epicardial_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Epicardial Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Epicardial_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Epicardial Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Epicardial_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Epicardial Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Epicardial_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Epicardial Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Epicardial_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Epicardial",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Fibroblast Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Fibroblast_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Fibroblast Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Fibroblast_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Fibroblast Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Fibroblast_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Fibroblast Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Fibroblast_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Fibroblast Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Fibroblast_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Fibroblast Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Fibroblast_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Fibroblast Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Fibroblast_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Fibroblast Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Fibroblast_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Fibroblast Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Fibroblast_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Fibroblast Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Fibroblast_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Fibroblast Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Fibroblast_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Fibroblast Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Fibroblast_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Fibroblast",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Lymphoid Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Lymphoid_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Lymphoid Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Lymphoid_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Lymphoid Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Lymphoid_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Lymphoid Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Lymphoid_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Lymphoid Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Lymphoid_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Lymphoid Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Lymphoid_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Lymphoid Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Lymphoid_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Lymphoid Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Lymphoid_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Lymphoid Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Lymphoid_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Lymphoid Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Lymphoid_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Lymphoid Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Lymphoid_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Lymphoid Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Lymphoid_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Lymphoid",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Myeloid_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Myeloid_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Myeloid_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Myeloid Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Myeloid_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Myeloid_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Myeloid_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Myeloid_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Myeloid Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Myeloid_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Myeloid_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Myeloid_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Myeloid_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Myeloid Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Myeloid_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Neuronal Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Neuronal_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Neuronal Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Neuronal_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Neuronal Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Neuronal_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Neuronal Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Neuronal_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Neuronal Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Neuronal_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Neuronal Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Neuronal_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Neuronal Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Neuronal_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Neuronal Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Neuronal_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Neuronal Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Neuronal_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Neuronal Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Neuronal_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Neuronal Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Neuronal_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Neuronal Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Neuronal_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Neuronal",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Pericyte Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Pericyte_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Pericyte Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Pericyte_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Pericyte Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.Pericyte_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Pericyte Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Pericyte_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Pericyte Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Pericyte_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Pericyte Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Pericyte_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Pericyte Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Pericyte_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Pericyte Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Pericyte_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Pericyte Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_Pericyte_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Pericyte Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Pericyte_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "Pericyte Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/Pericyte_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "Pericyte Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/Pericyte_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "SM Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.SM_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "SM Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.SM_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "SM Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.SM_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "SM Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/SM_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "SM Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_SM_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "SM Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/SM_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "SM Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/SM_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "SM Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/SM_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "SM Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_SM_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "SM Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/SM_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "SM Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/SM_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "SM Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/SM_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "SM",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "aCM Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.aCM_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "aCM Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.aCM_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "aCM Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.aCM_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "aCM Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/aCM_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "aCM Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_aCM_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "aCM Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/aCM_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "aCM Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/aCM_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "aCM Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/aCM_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "aCM Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_aCM_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "aCM Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/aCM_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "aCM Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/aCM_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "aCM Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/aCM_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "aCM",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "vCM Combined · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.vCM_ATAC.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "vCM Combined · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.vCM_H3K27ac.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "vCM Combined · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/celltype/FNIH_Heart.cluster.vCM_H3K27me3.bw",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "vCM Combined · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/vCM_10kb.hic",
+    "options": {
+      "color": "#9b9797"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "Combined",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "vCM Heart failure · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_vCM_HF.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "vCM Heart failure · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/vCM_HF_H3K27ac.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "vCM Heart failure · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/vCM_HF_H3K27me3.bw",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "vCM Heart failure · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/vCM_HF_10kb.hic",
+    "options": {
+      "color": "#8f180c"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "HF",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "vCM Control · ATAC",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/FNIH_Heart_vCM_CONTROL.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "ATAC",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "vCM Control · H3K27ac",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/vCM_CONTROL_H3K27ac.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "H3K27ac",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "bigwig",
+    "name": "vCM Control · H3K27me3",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/disease/vCM_CONTROL_H3K27me3.bw",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "H3K27me3",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "type": "hic",
+    "name": "vCM Control · Hi-C",
+    "url": "https://epigenome.wustl.edu/FNIH_Heart/washu_track/hic/vCM_CONTROL_10kb.hic",
+    "options": {
+      "color": "#7d7979"
+    },
+    "metadata": {
+      "Sample": "vCM",
+      "Assay": "Hi-C",
+      "Project": "Heart Epigenome",
+      "group": "control",
+      "genome": "hg38"
+    },
+    "showOnHubLoad": false
+  }
+]

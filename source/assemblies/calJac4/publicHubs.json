@@ -1,4 +1,15 @@
 {
-  "publicHubList": [],
-  "publicHubData": {}
+  "publicHubList": [
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "Comparative Brain Epigenome",
+      "numTracks": 100,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/calJac4/hubs/brain-comparative.json",
+      "description": "Motor cortex accessibility, methylation and chromatin contacts across species. https://epigenome.wustl.edu/BrainComparativeEpigenome/"
+    }
+  ],
+  "publicHubData": {
+    "Tissue and cell atlases": "Epigenomic profiles by cell type, tissue and condition."
+  }
 }

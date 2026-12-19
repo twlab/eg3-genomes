@@ -1,0 +1,971 @@
+[
+  {
+    "name": "AMY-SLEA-BNST D1 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/AMY-SLEA-BNST_D1_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "AMY-SLEA-BNST D1 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "AMY-SLEA-BNST D1 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "AMY-SLEA-BNST GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/AMY-SLEA-BNST_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "AMY-SLEA-BNST GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "AMY-SLEA-BNST GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/Astrocyte.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Astrocyte",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "BAM 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/BAM.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "BAM",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "BAM",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "BF SKOR1 Glut 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/BF_SKOR1_Glut.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "BF SKOR1 Glut",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "BF SKOR1 Glut",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "COP 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/COP.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "COP",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "COP",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Endo 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/Endo.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "Endo",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Endo",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Ependymal 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/Ependymal.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "Ependymal",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Ependymal",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPe-NDB-SI LHX6-LHX8-GBX1 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/GPe-NDB-SI_LHX6-LHX8-GBX1_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "GPe-NDB-SI LHX6-LHX8-GBX1 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPe-NDB-SI LHX6-LHX8-GBX1 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPe MEIS2-SOX6 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/GPe_MEIS2-SOX6_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "GPe MEIS2-SOX6 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPe MEIS2-SOX6 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPe SOX6-CTXND1 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/GPe_SOX6-CTXND1_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "GPe SOX6-CTXND1 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPe SOX6-CTXND1 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPi Core GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/GPi_Core.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "GPi Core GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPi Core GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPi Shell GABA-Glut 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/GPi_Shell.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "GPi Shell GABA-Glut",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPi Shell GABA-Glut",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPin-BF Cholinergic GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/GPin-BF_Cholinergic_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "GPin-BF Cholinergic GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPin-BF Cholinergic GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ImAstro 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/ImAstro.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "ImAstro",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "ImAstro",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ImOligo 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/ImOligo.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "ImOligo",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "ImOligo",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "LAMP5-CXCL14 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/LAMP5-CXCL14_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "LAMP5-CXCL14 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "LAMP5-CXCL14 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "LAMP5-LHX6 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/LAMP5-LHX6_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "LAMP5-LHX6 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "LAMP5-LHX6 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Microglia 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/Microglia.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "Microglia",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Microglia",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Monocyte 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/Monocyte.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "Monocyte",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Monocyte",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OB Dopa-GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/OB_Dopa-GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "OB Dopa-GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "OB Dopa-GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OB FRMD7 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/OB_FRMD7_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "OB FRMD7 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "OB FRMD7 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OPC 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/OPC.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "OPC",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OT ICj Granule 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/OT_D1_ICj.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "OT ICj Granule",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "OT ICj Granule",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Oligo OPALIN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/Oligo_OPALIN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "Oligo OPALIN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Oligo OPALIN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Oligo PLEKHG1 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/Oligo_PLEKHG1.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "Oligo PLEKHG1",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Oligo PLEKHG1",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Pericyte 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/Pericyte.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Pericyte",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SMC 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/SMC.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "SMC",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SMC",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN-VTR-HTH GATA3-TCF7L2 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/SN-VTR-HTH_GATA3-TCF7L2_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "SN-VTR-HTH GATA3-TCF7L2 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN-VTR-HTH GATA3-TCF7L2 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN-VTR CALB1 Dopa 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/SN-VTR_CALB1_Dopa.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "SN-VTR CALB1 Dopa",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN-VTR CALB1 Dopa",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN-VTR GAD2 Dopa 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/SN-VTR_GAD2_Dopa.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "SN-VTR GAD2 Dopa",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN-VTR GAD2 Dopa",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN GATA3-PVALB GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/SN_GATA3-PVALB_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "SN GATA3-PVALB GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN GATA3-PVALB GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN SOX6 Dopa 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/SN_SOX6_Dopa.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "SN SOX6 Dopa",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN SOX6 Dopa",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STH PVALB-PITX2 Glut 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STH_PVALB-PITX2_Glut.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STH PVALB-PITX2 Glut",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STH PVALB-PITX2 Glut",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR-BF TAC3-PLPP4-LHX8 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STR-BF_TAC3-PLPP4-LHX8_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR-BF TAC3-PLPP4-LHX8 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR-BF TAC3-PLPP4-LHX8 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR Cholinergic GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STR_Cholinergic_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR Cholinergic GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR Cholinergic GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR D1D2 eSPN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STR_D1D2_Hybrid_MSN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR D1D2 eSPN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR FS PTHLH-PVALB GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STR_FS_PTHLH-PVALB_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR FS PTHLH-PVALB GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR FS PTHLH-PVALB GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR LYPD6-RSPO2 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STR_LYPD6-RSPO2_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR LYPD6-RSPO2 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR LYPD6-RSPO2 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR SST-ADARB2 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STR_SST-ADARB2_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR SST-ADARB2 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR SST-ADARB2 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR SST-CHODL GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STR_SST-CHODL_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR SST-CHODL GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR SST-CHODL GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR SST-RSPO2 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STR_SST-RSPO2_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR SST-RSPO2 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR SST-RSPO2 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR TAC3-PLPP4 GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STR_TAC3-PLPP4_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR TAC3-PLPP4 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR TAC3-PLPP4 GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd Cholinergic GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STRd_Cholinergic_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STRd Cholinergic GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRd Cholinergic GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd D1 Matrix SPN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STRd_D1_Matrix_MSN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STRd D1 Matrix SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRd D1 Matrix SPN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd D1 Striosome SPN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STRd_D1_Striosome_MSN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRd D1 Striosome SPN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd D2 Matrix SPN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STRd_D2_Matrix_MSN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRd D2 Matrix SPN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR D2 SMYD2-HTR7 SPN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STRd_D2_StrioMat_Hybrid_MSN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd D2 Striosome SPN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STRd_D2_Striosome_MSN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STRd D2 Striosome SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRd D2 Striosome SPN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv D1 SPN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STRv_D1_MSN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRv D1 SPN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv D1 NUDAP eSPN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STRv_D1_NUDAP_MSN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRv D1 NUDAP eSPN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv D2 SPN 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/STRv_D2_MSN.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRv D2 SPN",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "T cell 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/T_cells.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "T cell",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "T cell",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VIP GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/VIP_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "VIP GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "VIP GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VLMC 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/VLMC.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "VLMC",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "VLMC",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VTR-HTH Glut 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/VTR-HTH_Glut.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "VTR-HTH Glut",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "VTR-HTH Glut",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ZI-HTH GABA 10X Multiome (rheMac10)",
+    "type": "bigwig",
+    "genome": "rheMac10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/macaque/ATAC/ZI-HTH_GABA.bedgraph.chr.bw",
+    "metadata": {
+      "Sample": "ZI-HTH GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "ZI-HTH GABA",
+      "genome": "rheMac10"
+    },
+    "showOnHubLoad": false
+  }
+]

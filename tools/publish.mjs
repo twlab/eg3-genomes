@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Compare a validated build to the public catalog. Only the main job can apply it.
+import { checkHubFiles, hubReferences } from './track-hubs.mjs';
 import { execFile } from 'node:child_process';
 import { appendFileSync, readFileSync, readdirSync } from 'node:fs';
 import { isDeepStrictEqual, promisify } from 'node:util';
@@ -72,17 +73,27 @@ async function checkMain() {
 export async function publish(directory, { read = readPublic, put, checkHead } = {}) {
   const dir = resolve(directory);
   const files = readdirSync(dir, { withFileTypes: true });
-  if (!files.every(f => f.isFile()) || !files.some(f => f.name === index)) {
-    throw new Error('Expected a flat catalog with a regular index.json');
+  if (!files.some(f => f.name === index && f.isFile())) {
+    throw new Error('Expected a catalog with a regular index.json');
   }
   const local = name => readFileSync(join(dir, name));
   const desired = local(index);
   const ids = assemblies(desired);
   const names = [...ids].sort().map(id => id + '.json');
-  const expected = new Set([...names, index]);
-  if (files.length !== expected.size || files.some(f => !expected.has(f.name))) {
-    throw new Error('Files do not match the catalog index');
+  const refs = new Map();
+  const liveHubs = new Set();
+  const regular = new Set(files.filter(file => file.isFile()).map(file => file.name));
+  for (const name of names) {
+    if (!regular.has(name)) throw new Error('Missing assembly ' + name);
+    const assembly = JSON.parse(local(name));
+    if (assembly.id !== name.slice(0, -5) || !assembly.chromosomes?.length || !Array.isArray(assembly.chromosomes)) {
+      throw new Error('Invalid assembly ' + name);
+    }
+    for (const [key, count] of hubReferences(assembly)) refs.set(key, count);
   }
+  checkHubFiles(dir, ids, refs);
+  const hubs = [...refs.keys()].sort();
+  const expected = new Set([...hubs, ...names, index]);
 
   const previous = await read(index, false);
   const existing = assemblies(previous.body);
@@ -98,15 +109,14 @@ export async function publish(directory, { read = readPublic, put, checkHead } =
       const id = name.slice(0, -5);
       const body = local(name);
       const assembly = JSON.parse(body);
-      if (id !== assembly.id || !Array.isArray(assembly.chromosomes) || !assembly.chromosomes.length) {
-        throw new Error('Invalid assembly ' + name);
-      }
       const current = await read(name, !existing.has(id));
       if (!current) {
         if (existing.has(id)) throw new Error('Missing live assembly ' + name);
         changes.set(name, null);
-      } else if (!body.equals(current.body)) {
+      } else {
         const live = JSON.parse(current.body);
+        if (existing.has(id)) for (const key of hubReferences(live).keys()) liveHubs.add(key);
+        if (body.equals(current.body)) continue;
         if (!existing.has(id) || live.id !== id ||
             !isDeepStrictEqual(live.chromosomes, assembly.chromosomes)) {
           throw new Error('Unlisted file or incompatible coordinates for ' + name);
@@ -116,6 +126,17 @@ export async function publish(directory, { read = readPublic, put, checkHead } =
     }
   }
   await Promise.all(Array.from({ length: 8 }, compare));
+  // A retry may find a hub already verified but not yet linked from its assembly.
+  for (const key of hubs) {
+    const current = await read(key, !liveHubs.has(key));
+    if (!current) {
+      if (liveHubs.has(key)) throw new Error('Missing live hub ' + key);
+      changes.set(key, null);
+    } else if (!local(key).equals(current.body)) {
+      if (!liveHubs.has(key)) throw new Error('Unlisted hub ' + key);
+      changes.set(key, current.etag);
+    }
+  }
   if (!desired.equals(previous.body)) changes.set(index, previous.etag);
   const changed = [...expected].filter(name => changes.has(name));
 

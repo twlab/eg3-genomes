@@ -1,0 +1,794 @@
+[
+  {
+    "name": "STRd_D1_Matrix_SPN RNA",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mouse_MSN_RNA_bw_file/STRd_D1_Matrix_MSN_merge.bam.bw",
+    "metadata": {
+      "Sample": "STRd D1 Matrix SPN",
+      "Assay": "RNA",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag RNA expression",
+      "group": "STRd D1 Matrix SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Matrix_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D1_Matrix_MSN_H3K9me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Matrix SPN",
+      "Assay": "H3K9me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag H3K9me3 histone",
+      "group": "STRd D1 Matrix SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Matrix_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D1_Matrix_MSN_H3K27me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Matrix SPN",
+      "Assay": "H3K27me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag H3K27me3 histone",
+      "group": "STRd D1 Matrix SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Matrix_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D1_Matrix_MSN_H3K27ac_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Matrix SPN",
+      "Assay": "H3K27ac",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag H3K27ac histone",
+      "group": "STRd D1 Matrix SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_SPN RNA",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mouse_MSN_RNA_bw_file/STRv_D1_MSN_merge.bam.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "RNA",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag RNA expression",
+      "group": "STRv D1 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRv_D1_MSN_H3K9me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "H3K9me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag H3K9me3 histone",
+      "group": "STRv D1 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRv_D1_MSN_H3K27me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "H3K27me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag H3K27me3 histone",
+      "group": "STRv D1 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRv_D1_MSN_H3K27ac_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "H3K27ac",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag H3K27ac histone",
+      "group": "STRv D1 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D2_SPN RNA",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mouse_MSN_RNA_bw_file/STRv_D2_MSN_merge.bam.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "RNA",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag RNA expression",
+      "group": "STRv D2 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D2_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRv_D2_MSN_H3K9me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "H3K9me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag H3K9me3 histone",
+      "group": "STRv D2 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D2_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRv_D2_MSN_H3K27me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "H3K27me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag H3K27me3 histone",
+      "group": "STRv D2 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D2_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRv_D2_MSN_H3K27ac_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "H3K27ac",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag H3K27ac histone",
+      "group": "STRv D2 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_NUDAP_eSPN RNA",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mouse_MSN_RNA_bw_file/STRv_D1_NUDAP_MSN_merge.bam.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "RNA",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag RNA expression",
+      "group": "STRv D1 NUDAP eSPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_NUDAP_eSPN H3K9me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRv_D1_NUDAP_MSN_H3K9me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "H3K9me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag H3K9me3 histone",
+      "group": "STRv D1 NUDAP eSPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_NUDAP_eSPN H3K27me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRv_D1_NUDAP_MSN_H3K27me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "H3K27me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag H3K27me3 histone",
+      "group": "STRv D1 NUDAP eSPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_NUDAP_eSPN H3K27ac",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRv_D1_NUDAP_MSN_H3K27ac_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "H3K27ac",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag H3K27ac histone",
+      "group": "STRv D1 NUDAP eSPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Striosome_SPN RNA",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mouse_MSN_RNA_bw_file/STRd_D1_Striosome_MSN_merge.bam.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "RNA",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag RNA expression",
+      "group": "STRd D1 Striosome SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Striosome_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D1_Striosome_MSN_H3K9me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "H3K9me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag H3K9me3 histone",
+      "group": "STRd D1 Striosome SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Striosome_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D1_Striosome_MSN_H3K27me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "H3K27me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag H3K27me3 histone",
+      "group": "STRd D1 Striosome SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Striosome_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D1_Striosome_MSN_H3K27ac_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "H3K27ac",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag H3K27ac histone",
+      "group": "STRd D1 Striosome SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D2_SMYD2-HTR7_SPN RNA",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mouse_MSN_RNA_bw_file/STRd_D2_StrioMat_Hybrid_MSN_merge.bam.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "RNA",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag RNA expression",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D2_SMYD2-HTR7_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D2_StrioMat_Hybrid_MSN_H3K9me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "H3K9me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag H3K9me3 histone",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D2_SMYD2-HTR7_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D2_StrioMat_Hybrid_MSN_H3K27me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "H3K27me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag H3K27me3 histone",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D2_SMYD2-HTR7_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D2_StrioMat_Hybrid_MSN_H3K27ac_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "H3K27ac",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag H3K27ac histone",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D1D2_eSPN RNA",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mouse_MSN_RNA_bw_file/STR_D1D2_Hybrid_MSN_merge.bam.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "RNA",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag RNA expression",
+      "group": "STR D1D2 eSPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D1D2_eSPN H3K9me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STR_D1D2_Hybrid_MSN_H3K9me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "H3K9me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag H3K9me3 histone",
+      "group": "STR D1D2 eSPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D1D2_eSPN H3K27me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STR_D1D2_Hybrid_MSN_H3K27me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "H3K27me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag H3K27me3 histone",
+      "group": "STR D1D2 eSPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D1D2_eSPN H3K27ac",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STR_D1D2_Hybrid_MSN_H3K27ac_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "H3K27ac",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag H3K27ac histone",
+      "group": "STR D1D2 eSPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Striosome_SPN RNA",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mouse_MSN_RNA_bw_file/STRd_D2_Striosome_MSN_merge.bam.bw",
+    "metadata": {
+      "Sample": "STRd D2 Striosome SPN",
+      "Assay": "RNA",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag RNA expression",
+      "group": "STRd D2 Striosome SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Striosome_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D2_Striosome_MSN_H3K9me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Striosome SPN",
+      "Assay": "H3K9me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag H3K9me3 histone",
+      "group": "STRd D2 Striosome SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Striosome_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D2_Striosome_MSN_H3K27me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Striosome SPN",
+      "Assay": "H3K27me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag H3K27me3 histone",
+      "group": "STRd D2 Striosome SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Striosome_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D2_Striosome_MSN_H3K27ac_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Striosome SPN",
+      "Assay": "H3K27ac",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag H3K27ac histone",
+      "group": "STRd D2 Striosome SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Matrix_SPN RNA",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mouse_MSN_RNA_bw_file/STRd_D2_Matrix_MSN_merge.bam.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "RNA",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag RNA expression",
+      "group": "STRd D2 Matrix SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Matrix_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D2_Matrix_MSN_H3K9me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "H3K9me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag H3K9me3 histone",
+      "group": "STRd D2 Matrix SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Matrix_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D2_Matrix_MSN_H3K27me3_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "H3K27me3",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag H3K27me3 histone",
+      "group": "STRd D2 Matrix SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Matrix_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "mm10",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/mouse/renlab/Mous_MSN_Histone_bw/STRd_D2_Matrix_MSN_H3K27ac_merge.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "H3K27ac",
+      "Project": "BICAN Basal Ganglia",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag H3K27ac histone",
+      "group": "STRd D2 Matrix SPN",
+      "species": "Mouse",
+      "genome": "mm10"
+    },
+    "options": {
+      "color": "#ff9900"
+    },
+    "showOnHubLoad": false
+  }
+]
