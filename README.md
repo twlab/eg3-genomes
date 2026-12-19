@@ -21,6 +21,37 @@ This repository is the editable source for the [WashU Epigenome Browser](https:/
 
 Keep assembly IDs stable for existing links and saved sessions. Give a new coordinate system its own ID. A single assembly can appear in multiple hubs. Add a species to a hub and its assembly directory in the same change. Keep credentials, signed URLs and private datasets out of this public repository.
 
+## Explore UCSC GenArk
+
+[The GenArk hub](source/hubs/genark.json) has `"ucscGenArk": true`. In compatible EG3 versions, **Explore UCSC GenArk** opens the [UCSC directory](https://hgdownload.soe.ucsc.edu/hubs/) on demand. Users can search locally by common or scientific name, assembly name or accession, then filter by group. For example, search for `giant panda`, select **Mammals** and open `GCF_002007445.2`.
+
+- Site collections and their assembly files stay curated here. For the same accession, the site definition always wins. A missing site file remains an error so saved views cannot silently change.
+- Other accessions come from UCSC. The browser loads the directory when a visitor chooses to explore it or follows a directory-only link. It checks the accession against the listing and requests the selected assembly's hub and chromosome sizes. Gene tracks follow the same priority as the importer below. UCSC availability and annotation support vary.
+- New UCSC entries appear when a new page next reads the directory. They require no repository update, S3 upload or scheduled job. To pin a definition or change tracks, import it into the catalog below. Keep the versioned ID and verify its coordinates before publishing.
+- A mirror can remove the field or set it to `false` and rebuild the index to disable discovery. This also disables links and sessions that depend on directory-only entries. Older EG3 versions ignore the field.
+
+## HPRC Pangenome
+
+The `hprcRelease2` field in the [GenArk hub](source/hubs/genark.json) pairs 232 sample IDs with 464 versioned [UCSC HPRC accessions](https://hgdownload.soe.ucsc.edu/hubs/HPRC/index.html). The browser exposes the pairs as a searchable collection. The index contains the sample, population code when available, and ordered accessions. It requires no extra assembly JSON files.
+
+- Search for `HG00438`, `CHS` or `GCA_018471515.2`. **Hap 1** and **Hap 2** open the corresponding native UCSC assembly without loading the whole GenArk directory. Each opens one gene model, preferring CAT then Liftoff, and ONT methylation when provided.
+- **Compare epigenomes** reads the [HPRC portal](https://epigenome.humanpangenome.org/?tab=sample) [track table](https://epigenome.humanpangenome.org/data/tracks.tsv) on demand. It uses the portal's own paired alignments on hg38 or CHM13 v2.0. The browser selects compatible gene and epigenome tracks by sample, reference and query ID. Each data provider hosts its own tracks.
+- To disable the paired picker only, remove `hprcRelease2` and rebuild. Disabling `ucscGenArk` also disables the paired picker.
+
+### Refresh the sample list
+
+From the repository root, run the optional refresh with Python 3 and rebuild with Node.js 22.
+
+```sh
+python3 tools/hprc-release2.py
+git diff -- source/hubs/genark.json
+node tools/build.mjs
+```
+
+The [refresh script](tools/hprc-release2.py) checks the [HPRC Release 2 manifest](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/main/data_tables/assemblies_release2_v1.0.index.csv) against the UCSC hub and [portal samples](https://epigenome.humanpangenome.org/data/samples.tsv). It requires the complete R2 sets, unique accessions and both phases before writing. The release table takes precedence over parental labels in UCSC descriptions. See the [phase corrections](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/main/data_tables/README.md#known-issues) for HG01978, HG02257 and HG03516.
+
+Review membership and upstream schema changes before adapting the script to another release. Verify representative **Hap 1**, **Hap 2** and comparison views, then use the normal PR workflow. The build and publication jobs use the reviewed pairs in Git and never run the network refresh. Changes to available assays in the portal's track table are picked up on a fresh page when the browser supports their format.
+
 ## Configure SNP search
 
 Edit the top-level `snpSearch` field in [hg38/genome.json](source/assemblies/hg38/genome.json) or [hg19/genome.json](source/assemblies/hg19/genome.json). EG3 reads this setting in **Find a region**. Set it to `false` to hide the field, including on hg19 and hg38. Omitting it keeps the built-in defaults on those two assemblies for older catalogs.
