@@ -1,0 +1,33 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadCatalog",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::washu-track-host/public/eg3/genomes/*.json"
+    },
+    {
+      "Sid": "UpdateMatchingJSON",
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": "arn:aws:s3:::washu-track-host/public/eg3/genomes/*.json",
+      "Condition": {
+        "Null": {
+          "s3:if-match": "false"
+        }
+      }
+    },
+    {
+      "Sid": "CreateMissingJSON",
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": "arn:aws:s3:::washu-track-host/public/eg3/genomes/*.json",
+      "Condition": {
+        "Null": {
+          "s3:if-none-match": "false"
+        }
+      }
+    }
+  ]
+}

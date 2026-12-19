@@ -51,11 +51,12 @@ function build() {
       '## GenomeHub catalog',
       '',
       listed.size + ' assemblies in ' + registry.hubs.length + ' hubs. ' + files.size + ' JSON files.',
-      base ? changes.length + ' files changed against the previous catalog.' : 'Full build.',
+      base ? changes.length + (changes.length === 1 ? ' file' : ' files') +
+        ' changed against the previous catalog.' : 'Full build.',
       '',
       ...changes.map(name => '- `' + name + '`'),
       '',
-      'Publishing to S3 is a separate step.',
+      'This is the build report. Only a successful S3 publication report confirms the live catalog.',
     ];
     appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary.join('\n') + '\n');
   }
