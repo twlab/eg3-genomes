@@ -703,5 +703,1165 @@
         "GCF_014466165.1"
       ]
     }
-  ]
+  ],
+  "hprcRelease2": {
+    "HG00097": {
+      "hap1": "GCA_044165215.1",
+      "hap2": "GCA_044164745.1",
+      "population": "GBR"
+    },
+    "HG00099": {
+      "hap1": "GCA_042032525.1",
+      "hap2": "GCA_042031945.1",
+      "population": "GBR"
+    },
+    "HG00126": {
+      "hap1": "GCA_042078065.1",
+      "hap2": "GCA_042077875.1",
+      "population": "GBR"
+    },
+    "HG00128": {
+      "hap1": "GCA_042078025.1",
+      "hap2": "GCA_042077885.1",
+      "population": "GBR"
+    },
+    "HG00133": {
+      "hap1": "GCA_042078005.1",
+      "hap2": "GCA_042077855.1",
+      "population": "GBR"
+    },
+    "HG00140": {
+      "hap1": "GCA_042031265.1",
+      "hap2": "GCA_042030705.1",
+      "population": "GBR"
+    },
+    "HG00146": {
+      "hap1": "GCA_042077995.1",
+      "hap2": "GCA_042078085.1",
+      "population": "GBR"
+    },
+    "HG002": {
+      "hap1": "GCA_018852605.3",
+      "hap2": "GCA_018852615.3"
+    },
+    "HG00232": {
+      "hap1": "GCA_042077985.1",
+      "hap2": "GCA_042077745.1",
+      "population": "GBR"
+    },
+    "HG00235": {
+      "hap1": "GCA_044165645.1",
+      "hap2": "GCA_044165735.1",
+      "population": "GBR"
+    },
+    "HG00253": {
+      "hap1": "GCA_044166805.1",
+      "hap2": "GCA_044166835.1",
+      "population": "GBR"
+    },
+    "HG00272": {
+      "hap1": "GCA_044166515.1",
+      "hap2": "GCA_044166665.1",
+      "population": "FIN"
+    },
+    "HG00280": {
+      "hap1": "GCA_042031275.1",
+      "hap2": "GCA_042030605.1",
+      "population": "FIN"
+    },
+    "HG00290": {
+      "hap1": "GCA_042077965.1",
+      "hap2": "GCA_042077735.1",
+      "population": "FIN"
+    },
+    "HG00320": {
+      "hap1": "GCA_042077865.1",
+      "hap2": "GCA_042077765.1",
+      "population": "FIN"
+    },
+    "HG00321": {
+      "hap1": "GCA_042077015.1",
+      "hap2": "GCA_042076825.1",
+      "population": "FIN"
+    },
+    "HG00323": {
+      "hap1": "GCA_042032465.1",
+      "hap2": "GCA_042031775.1",
+      "population": "FIN"
+    },
+    "HG00329": {
+      "hap1": "GCA_044166575.1",
+      "hap2": "GCA_044166465.1",
+      "population": "FIN"
+    },
+    "HG00344": {
+      "hap1": "GCA_044166765.1",
+      "hap2": "GCA_044166845.1",
+      "population": "FIN"
+    },
+    "HG00350": {
+      "hap1": "GCA_044167235.1",
+      "hap2": "GCA_044167285.1",
+      "population": "FIN"
+    },
+    "HG00408": {
+      "hap1": "GCA_041900255.1",
+      "hap2": "GCA_041900245.1",
+      "population": "CHS"
+    },
+    "HG00423": {
+      "hap1": "GCA_042076665.1",
+      "hap2": "GCA_042076545.1",
+      "population": "CHS"
+    },
+    "HG00438": {
+      "hap1": "GCA_018472595.2",
+      "hap2": "GCA_018471515.2",
+      "population": "CHS"
+    },
+    "HG005": {
+      "hap1": "GCA_018506945.2",
+      "hap2": "GCA_018506965.2"
+    },
+    "HG00544": {
+      "hap1": "GCA_042076675.1",
+      "hap2": "GCA_042076565.1",
+      "population": "CHS"
+    },
+    "HG00558": {
+      "hap1": "GCA_042037725.1",
+      "hap2": "GCA_042036935.1",
+      "population": "CHS"
+    },
+    "HG00597": {
+      "hap1": "GCA_041900365.1",
+      "hap2": "GCA_041900265.1",
+      "population": "CHS"
+    },
+    "HG00609": {
+      "hap1": "GCA_042027545.1",
+      "hap2": "GCA_042027095.1",
+      "population": "CHS"
+    },
+    "HG00621": {
+      "hap1": "GCA_018472575.2",
+      "hap2": "GCA_018472605.2",
+      "population": "CHS"
+    },
+    "HG00639": {
+      "hap1": "GCA_042037765.1",
+      "hap2": "GCA_042037155.1",
+      "population": "PUR"
+    },
+    "HG00642": {
+      "hap1": "GCA_042028805.1",
+      "hap2": "GCA_042028155.1",
+      "population": "PUR"
+    },
+    "HG00658": {
+      "hap1": "GCA_042037975.1",
+      "hap2": "GCA_042037715.1",
+      "population": "CHS"
+    },
+    "HG00673": {
+      "hap1": "GCA_018472585.2",
+      "hap2": "GCA_018472565.2",
+      "population": "CHS"
+    },
+    "HG00706": {
+      "hap1": "GCA_046116065.1",
+      "hap2": "GCA_046116005.1",
+      "population": "CHS"
+    },
+    "HG00733": {
+      "hap1": "GCA_018506955.2",
+      "hap2": "GCA_018506975.2",
+      "population": "PUR"
+    },
+    "HG00735": {
+      "hap1": "GCA_018472715.2",
+      "hap2": "GCA_018472765.3",
+      "population": "PUR"
+    },
+    "HG00738": {
+      "hap1": "GCA_042028835.1",
+      "hap2": "GCA_042028935.1",
+      "population": "PUR"
+    },
+    "HG00741": {
+      "hap1": "GCA_018471105.2",
+      "hap2": "GCA_018471095.2",
+      "population": "PUR"
+    },
+    "HG01071": {
+      "hap1": "GCA_018472725.2",
+      "hap2": "GCA_018472685.2",
+      "population": "PUR"
+    },
+    "HG01074": {
+      "hap1": "GCA_042037995.1",
+      "hap2": "GCA_042037735.1",
+      "population": "PUR"
+    },
+    "HG01081": {
+      "hap1": "GCA_042037825.1",
+      "hap2": "GCA_042037225.1",
+      "population": "PUR"
+    },
+    "HG01099": {
+      "hap1": "GCA_042027475.1",
+      "hap2": "GCA_042026525.1",
+      "population": "PUR"
+    },
+    "HG01106": {
+      "hap1": "GCA_018471075.2",
+      "hap2": "GCA_018471345.2",
+      "population": "PUR"
+    },
+    "HG01109": {
+      "hap1": "GCA_018504645.2",
+      "hap2": "GCA_018504365.2",
+      "population": "PUR"
+    },
+    "HG01123": {
+      "hap1": "GCA_018469695.2",
+      "hap2": "GCA_018469665.2",
+      "population": "CLM"
+    },
+    "HG01150": {
+      "hap1": "GCA_042037855.1",
+      "hap2": "GCA_042037355.1",
+      "population": "CLM"
+    },
+    "HG01167": {
+      "hap1": "GCA_044167135.1",
+      "hap2": "GCA_044166785.1",
+      "population": "PUR"
+    },
+    "HG01175": {
+      "hap1": "GCA_018471065.2",
+      "hap2": "GCA_018471085.2",
+      "population": "PUR"
+    },
+    "HG01192": {
+      "hap1": "GCA_041900145.1",
+      "hap2": "GCA_041900275.1",
+      "population": "PUR"
+    },
+    "HG01243": {
+      "hap1": "GCA_018504045.2",
+      "hap2": "GCA_018504375.2",
+      "population": "PUR"
+    },
+    "HG01252": {
+      "hap1": "GCA_042038865.1",
+      "hap2": "GCA_042038095.1",
+      "population": "CLM"
+    },
+    "HG01255": {
+      "hap1": "GCA_042029915.1",
+      "hap2": "GCA_042028895.1",
+      "population": "CLM"
+    },
+    "HG01258": {
+      "hap1": "GCA_018469675.2",
+      "hap2": "GCA_018469405.2",
+      "population": "CLM"
+    },
+    "HG01261": {
+      "hap1": "GCA_041900235.1",
+      "hap2": "GCA_041899995.1",
+      "population": "CLM"
+    },
+    "HG01346": {
+      "hap1": "GCA_042028795.1",
+      "hap2": "GCA_042028165.1",
+      "population": "CLM"
+    },
+    "HG01358": {
+      "hap1": "GCA_018469965.2",
+      "hap2": "GCA_018469865.2",
+      "population": "CLM"
+    },
+    "HG01361": {
+      "hap1": "GCA_018469705.2",
+      "hap2": "GCA_018469685.2",
+      "population": "CLM"
+    },
+    "HG01433": {
+      "hap1": "GCA_042028645.1",
+      "hap2": "GCA_042027645.1",
+      "population": "CLM"
+    },
+    "HG01496": {
+      "hap1": "GCA_042027595.1",
+      "hap2": "GCA_042027145.1",
+      "population": "CLM"
+    },
+    "HG01530": {
+      "hap1": "GCA_042034285.1",
+      "hap2": "GCA_042034145.1",
+      "population": "IBS"
+    },
+    "HG01784": {
+      "hap1": "GCA_042034305.1",
+      "hap2": "GCA_042034175.1",
+      "population": "IBS"
+    },
+    "HG01786": {
+      "hap1": "GCA_042076995.1",
+      "hap2": "GCA_042076735.1",
+      "population": "IBS"
+    },
+    "HG01884": {
+      "hap1": "GCA_042028275.1",
+      "hap2": "GCA_042027665.1",
+      "population": "ACB"
+    },
+    "HG01891": {
+      "hap1": "GCA_018467165.2",
+      "hap2": "GCA_018467155.2",
+      "population": "ACB"
+    },
+    "HG01928": {
+      "hap1": "GCA_018472705.2",
+      "hap2": "GCA_018472695.2",
+      "population": "PEL"
+    },
+    "HG01934": {
+      "hap1": "GCA_042038875.1",
+      "hap2": "GCA_042038345.1",
+      "population": "PEL"
+    },
+    "HG01940": {
+      "hap1": "GCA_042037875.1",
+      "hap2": "GCA_042037435.1",
+      "population": "PEL"
+    },
+    "HG01943": {
+      "hap1": "GCA_042076525.1",
+      "hap2": "GCA_042076535.1",
+      "population": "PEL"
+    },
+    "HG01952": {
+      "hap1": "GCA_018471555.2",
+      "hap2": "GCA_018471545.2",
+      "population": "PEL"
+    },
+    "HG01960": {
+      "hap1": "GCA_042037895.1",
+      "hap2": "GCA_042037445.1",
+      "population": "ACB"
+    },
+    "HG01969": {
+      "hap1": "GCA_042037885.1",
+      "hap2": "GCA_042037555.1",
+      "population": "PEL"
+    },
+    "HG01975": {
+      "hap1": "GCA_046000135.1",
+      "hap2": "GCA_045999905.1",
+      "population": "PEL"
+    },
+    "HG01978": {
+      "hap1": "GCA_018472845.2",
+      "hap2": "GCA_018472865.2",
+      "population": "PEL"
+    },
+    "HG01981": {
+      "hap1": "GCA_042027505.1",
+      "hap2": "GCA_042027065.1",
+      "population": "PEL"
+    },
+    "HG01993": {
+      "hap1": "GCA_042028705.1",
+      "hap2": "GCA_042027655.1",
+      "population": "PEL"
+    },
+    "HG02004": {
+      "hap1": "GCA_042027455.1",
+      "hap2": "GCA_042027105.1",
+      "population": "PEL"
+    },
+    "HG02015": {
+      "hap1": "GCA_041900165.1",
+      "hap2": "GCA_041900105.1",
+      "population": "KHV"
+    },
+    "HG02027": {
+      "hap1": "GCA_042030215.1",
+      "hap2": "GCA_042030185.1",
+      "population": "KHV"
+    },
+    "HG02040": {
+      "hap1": "GCA_042032555.1",
+      "hap2": "GCA_042031805.1",
+      "population": "KHV"
+    },
+    "HG02055": {
+      "hap1": "GCA_018505855.2",
+      "hap2": "GCA_018506125.2",
+      "population": "ACB"
+    },
+    "HG02056": {
+      "hap1": "GCA_041900085.1",
+      "hap2": "GCA_041900015.1",
+      "population": "KHV"
+    },
+    "HG02071": {
+      "hap1": "GCA_042036435.1",
+      "hap2": "GCA_042036105.1",
+      "population": "KHV"
+    },
+    "HG02074": {
+      "hap1": "GCA_042036445.1",
+      "hap2": "GCA_042036205.1",
+      "population": "KHV"
+    },
+    "HG02080": {
+      "hap1": "GCA_018504055.2",
+      "hap2": "GCA_018504085.2",
+      "population": "KHV"
+    },
+    "HG02083": {
+      "hap1": "GCA_042030135.1",
+      "hap2": "GCA_042030175.1",
+      "population": "KHV"
+    },
+    "HG02109": {
+      "hap1": "GCA_018505865.2",
+      "hap2": "GCA_018505825.2",
+      "population": "ACB"
+    },
+    "HG02129": {
+      "hap1": "GCA_041899985.1",
+      "hap2": "GCA_041900385.1",
+      "population": "KHV"
+    },
+    "HG02132": {
+      "hap1": "GCA_042030125.1",
+      "hap2": "GCA_042029645.1",
+      "population": "KHV"
+    },
+    "HG02135": {
+      "hap1": "GCA_042036495.1",
+      "hap2": "GCA_042036245.1",
+      "population": "KHV"
+    },
+    "HG02145": {
+      "hap1": "GCA_018852595.2",
+      "hap2": "GCA_018852585.2",
+      "population": "ACB"
+    },
+    "HG02148": {
+      "hap1": "GCA_018471525.2",
+      "hap2": "GCA_018471535.2",
+      "population": "PEL"
+    },
+    "HG02155": {
+      "hap1": "GCA_043304525.1",
+      "hap2": "GCA_043304655.1",
+      "population": "CDX"
+    },
+    "HG02165": {
+      "hap1": "GCA_042032565.1",
+      "hap2": "GCA_042032115.1",
+      "population": "CDX"
+    },
+    "HG02178": {
+      "hap1": "GCA_042077705.1",
+      "hap2": "GCA_042077755.1",
+      "population": "CDX"
+    },
+    "HG02257": {
+      "hap1": "GCA_018466835.2",
+      "hap2": "GCA_018466845.2",
+      "population": "ACB"
+    },
+    "HG02258": {
+      "hap1": "GCA_041899975.1",
+      "hap2": "GCA_041900135.1",
+      "population": "ACB"
+    },
+    "HG02273": {
+      "hap1": "GCA_042031155.1",
+      "hap2": "GCA_042030225.1",
+      "population": "PEL"
+    },
+    "HG02280": {
+      "hap1": "GCA_042027485.1",
+      "hap2": "GCA_042026465.1",
+      "population": "ACB"
+    },
+    "HG02293": {
+      "hap1": "GCA_042027495.1",
+      "hap2": "GCA_042026455.1",
+      "population": "PEL"
+    },
+    "HG02300": {
+      "hap1": "GCA_042028475.1",
+      "hap2": "GCA_042027635.1",
+      "population": "PEL"
+    },
+    "HG02391": {
+      "hap1": "GCA_042034315.1",
+      "hap2": "GCA_042034155.1",
+      "population": "CDX"
+    },
+    "HG02392": {
+      "hap1": "GCA_046043155.1",
+      "hap2": "GCA_046043145.1",
+      "population": "CDX"
+    },
+    "HG02451": {
+      "hap1": "GCA_042027135.1",
+      "hap2": "GCA_042026475.1",
+      "population": "ACB"
+    },
+    "HG02486": {
+      "hap1": "GCA_018467005.2",
+      "hap2": "GCA_018467015.2",
+      "population": "ACB"
+    },
+    "HG02514": {
+      "hap1": "GCA_045523115.1",
+      "hap2": "GCA_045524175.1",
+      "population": "KHV"
+    },
+    "HG02523": {
+      "hap1": "GCA_042030115.1",
+      "hap2": "GCA_042029905.1",
+      "population": "KHV"
+    },
+    "HG02559": {
+      "hap1": "GCA_018466855.2",
+      "hap2": "GCA_018466985.2",
+      "population": "ACB"
+    },
+    "HG02572": {
+      "hap1": "GCA_018470435.2",
+      "hap2": "GCA_018470445.2",
+      "population": "GWD"
+    },
+    "HG02583": {
+      "hap1": "GCA_042076985.1",
+      "hap2": "GCA_042076715.1",
+      "population": "GWD"
+    },
+    "HG02602": {
+      "hap1": "GCA_046000095.1",
+      "hap2": "GCA_046000055.1",
+      "population": "PJL"
+    },
+    "HG02615": {
+      "hap1": "GCA_042029935.1",
+      "hap2": "GCA_042028975.1",
+      "population": "GWD"
+    },
+    "HG02622": {
+      "hap1": "GCA_018469925.2",
+      "hap2": "GCA_018469875.2",
+      "population": "GWD"
+    },
+    "HG02630": {
+      "hap1": "GCA_018469945.2",
+      "hap2": "GCA_018469955.2",
+      "population": "GWD"
+    },
+    "HG02647": {
+      "hap1": "GCA_042028775.1",
+      "hap2": "GCA_042028065.1",
+      "population": "GWD"
+    },
+    "HG02668": {
+      "hap1": "GCA_042038895.1",
+      "hap2": "GCA_042038585.1",
+      "population": "GWD"
+    },
+    "HG02698": {
+      "hap1": "GCA_042030045.1",
+      "hap2": "GCA_042029495.1",
+      "population": "PJL"
+    },
+    "HG02717": {
+      "hap1": "GCA_018470425.2",
+      "hap2": "GCA_018469935.2",
+      "population": "GWD"
+    },
+    "HG02723": {
+      "hap1": "GCA_018504075.2",
+      "hap2": "GCA_018504065.2",
+      "population": "GWD"
+    },
+    "HG02735": {
+      "hap1": "GCA_042076445.1",
+      "hap2": "GCA_042076555.1",
+      "population": "PJL"
+    },
+    "HG02738": {
+      "hap1": "GCA_046056435.1",
+      "hap2": "GCA_046056425.1",
+      "population": "PJL"
+    },
+    "HG02809": {
+      "hap1": "GCA_042036525.1",
+      "hap2": "GCA_042036255.1",
+      "population": "GWD"
+    },
+    "HG02818": {
+      "hap1": "GCA_018503575.2",
+      "hap2": "GCA_018503585.2",
+      "population": "GWD"
+    },
+    "HG02841": {
+      "hap1": "GCA_045523135.1",
+      "hap2": "GCA_045524615.1",
+      "population": "GWD"
+    },
+    "HG02886": {
+      "hap1": "GCA_018470465.2",
+      "hap2": "GCA_018470455.2",
+      "population": "GWD"
+    },
+    "HG02922": {
+      "hap1": "GCA_042031165.1",
+      "hap2": "GCA_042030255.1",
+      "population": "ESN"
+    },
+    "HG02965": {
+      "hap1": "GCA_042032535.1",
+      "hap2": "GCA_042031845.1",
+      "population": "ESN"
+    },
+    "HG02976": {
+      "hap1": "GCA_042031255.1",
+      "hap2": "GCA_042030695.1",
+      "population": "ESN"
+    },
+    "HG02984": {
+      "hap1": "GCA_045524125.1",
+      "hap2": "GCA_045524165.1",
+      "population": "GWD"
+    },
+    "HG03017": {
+      "hap1": "GCA_042038885.1",
+      "hap2": "GCA_042038595.1",
+      "population": "PJL"
+    },
+    "HG03041": {
+      "hap1": "GCA_042037905.1",
+      "hap2": "GCA_042037625.1",
+      "population": "GWD"
+    },
+    "HG03050": {
+      "hap1": "GCA_045524245.1",
+      "hap2": "GCA_045524515.1",
+      "population": "GWD"
+    },
+    "HG03098": {
+      "hap1": "GCA_018506155.2",
+      "hap2": "GCA_018506165.2",
+      "population": "MSL"
+    },
+    "HG03130": {
+      "hap1": "GCA_042032345.1",
+      "hap2": "GCA_042031485.1",
+      "population": "ESN"
+    },
+    "HG03139": {
+      "hap1": "GCA_043304645.1",
+      "hap2": "GCA_043304535.1",
+      "population": "ESN"
+    },
+    "HG03195": {
+      "hap1": "GCA_042031175.1",
+      "hap2": "GCA_042030635.1",
+      "population": "ESN"
+    },
+    "HG03209": {
+      "hap1": "GCA_042032445.1",
+      "hap2": "GCA_042031355.1",
+      "population": "MSL"
+    },
+    "HG03225": {
+      "hap1": "GCA_042076455.1",
+      "hap2": "GCA_042076465.1",
+      "population": "MSL"
+    },
+    "HG03239": {
+      "hap1": "GCA_042037925.1",
+      "hap2": "GCA_042037705.1",
+      "population": "PJL"
+    },
+    "HG03270": {
+      "hap1": "GCA_042077695.1",
+      "hap2": "GCA_042077465.1",
+      "population": "ESN"
+    },
+    "HG03369": {
+      "hap1": "GCA_044165925.1",
+      "hap2": "GCA_044166625.1",
+      "population": "ESN"
+    },
+    "HG03453": {
+      "hap1": "GCA_018473305.2",
+      "hap2": "GCA_018472855.2",
+      "population": "MSL"
+    },
+    "HG03470": {
+      "hap1": "GCA_043305115.1",
+      "hap2": "GCA_043304965.1",
+      "population": "MSL"
+    },
+    "HG03471": {
+      "hap1": "GCA_042034215.1",
+      "hap2": "GCA_042034105.1",
+      "population": "MSL"
+    },
+    "HG03486": {
+      "hap1": "GCA_018503245.2",
+      "hap2": "GCA_018503525.2",
+      "population": "MSL"
+    },
+    "HG03516": {
+      "hap1": "GCA_018469415.2",
+      "hap2": "GCA_018469425.2",
+      "population": "ESN"
+    },
+    "HG03521": {
+      "hap1": "GCA_044166285.1",
+      "hap2": "GCA_044166645.1",
+      "population": "ESN"
+    },
+    "HG03540": {
+      "hap1": "GCA_018473315.2",
+      "hap2": "GCA_018473295.2",
+      "population": "GWD"
+    },
+    "HG03579": {
+      "hap1": "GCA_018472835.2",
+      "hap2": "GCA_018472825.2",
+      "population": "MSL"
+    },
+    "HG03583": {
+      "hap1": "GCA_042077635.1",
+      "hap2": "GCA_042077425.1",
+      "population": "MSL"
+    },
+    "HG03654": {
+      "hap1": "GCA_042030035.1",
+      "hap2": "GCA_042029535.1",
+      "population": "PJL"
+    },
+    "HG03669": {
+      "hap1": "GCA_042029925.1",
+      "hap2": "GCA_042028875.1",
+      "population": "PJL"
+    },
+    "HG03688": {
+      "hap1": "GCA_042030025.1",
+      "hap2": "GCA_042029545.1",
+      "population": "STU"
+    },
+    "HG03704": {
+      "hap1": "GCA_042027445.1",
+      "hap2": "GCA_042026535.1",
+      "population": "PJL"
+    },
+    "HG03710": {
+      "hap1": "GCA_042030055.1",
+      "hap2": "GCA_042029485.1",
+      "population": "PJL"
+    },
+    "HG03742": {
+      "hap1": "GCA_042034325.1",
+      "hap2": "GCA_042034195.1",
+      "population": "ITU"
+    },
+    "HG03784": {
+      "hap1": "GCA_044166095.1",
+      "hap2": "GCA_044165595.1",
+      "population": "ITU"
+    },
+    "HG03804": {
+      "hap1": "GCA_042036515.1",
+      "hap2": "GCA_042036285.1",
+      "population": "BEB"
+    },
+    "HG03816": {
+      "hap1": "GCA_046116025.1",
+      "hap2": "GCA_046116015.1",
+      "population": "BEB"
+    },
+    "HG03831": {
+      "hap1": "GCA_042028725.1",
+      "hap2": "GCA_042028025.1",
+      "population": "BEB"
+    },
+    "HG03834": {
+      "hap1": "GCA_041899965.1",
+      "hap2": "GCA_041900115.1",
+      "population": "BEB"
+    },
+    "HG03874": {
+      "hap1": "GCA_042076925.1",
+      "hap2": "GCA_042076685.1",
+      "population": "ITU"
+    },
+    "HG03927": {
+      "hap1": "GCA_042028845.1",
+      "hap2": "GCA_042028145.1",
+      "population": "BEB"
+    },
+    "HG03942": {
+      "hap1": "GCA_042036505.1",
+      "hap2": "GCA_042036275.1",
+      "population": "BEB"
+    },
+    "HG04115": {
+      "hap1": "GCA_042029955.1",
+      "hap2": "GCA_042028945.1",
+      "population": "STU"
+    },
+    "HG04157": {
+      "hap1": "GCA_042036535.1",
+      "hap2": "GCA_042036305.1",
+      "population": "BEB"
+    },
+    "HG04160": {
+      "hap1": "GCA_042036805.1",
+      "hap2": "GCA_042036395.1",
+      "population": "BEB"
+    },
+    "HG04184": {
+      "hap1": "GCA_042028635.1",
+      "hap2": "GCA_042027765.1",
+      "population": "BEB"
+    },
+    "HG04187": {
+      "hap1": "GCA_046000115.1",
+      "hap2": "GCA_045999925.1",
+      "population": "BEB"
+    },
+    "HG04199": {
+      "hap1": "GCA_042030015.1",
+      "hap2": "GCA_042029385.1",
+      "population": "STU"
+    },
+    "HG04204": {
+      "hap1": "GCA_042036795.1",
+      "hap2": "GCA_042036425.1",
+      "population": "STU"
+    },
+    "HG04228": {
+      "hap1": "GCA_042036925.1",
+      "hap2": "GCA_042036915.1",
+      "population": "STU"
+    },
+    "HG06807": {
+      "hap1": "GCA_046332035.1",
+      "hap2": "GCA_046332005.1",
+      "population": "ASL"
+    },
+    "NA18505": {
+      "hap1": "GCA_042077605.1",
+      "hap2": "GCA_042077345.1",
+      "population": "YRI"
+    },
+    "NA18508": {
+      "hap1": "GCA_042077095.1",
+      "hap2": "GCA_042077155.1",
+      "population": "YRI"
+    },
+    "NA18522": {
+      "hap1": "GCA_042031325.1",
+      "hap2": "GCA_042030975.1",
+      "population": "YRI"
+    },
+    "NA18565": {
+      "hap1": "GCA_044166395.1",
+      "hap2": "GCA_044165725.1",
+      "population": "CHB"
+    },
+    "NA18570": {
+      "hap1": "GCA_042034345.1",
+      "hap2": "GCA_042034465.1",
+      "population": "CHB"
+    },
+    "NA18608": {
+      "hap1": "GCA_042077625.1",
+      "hap2": "GCA_042077335.1",
+      "population": "CHB"
+    },
+    "NA18620": {
+      "hap1": "GCA_042077615.1",
+      "hap2": "GCA_042077305.1",
+      "population": "CHB"
+    },
+    "NA18747": {
+      "hap1": "GCA_042031315.1",
+      "hap2": "GCA_042031405.1",
+      "population": "CHB"
+    },
+    "NA18879": {
+      "hap1": "GCA_046000005.1",
+      "hap2": "GCA_045999895.1",
+      "population": "YRI"
+    },
+    "NA18906": {
+      "hap1": "GCA_018503285.2",
+      "hap2": "GCA_018503255.2",
+      "population": "YRI"
+    },
+    "NA18940": {
+      "hap1": "GCA_046332455.1",
+      "hap2": "GCA_046332495.1",
+      "population": "JPT"
+    },
+    "NA18943": {
+      "hap1": "GCA_046332485.1",
+      "hap2": "GCA_046332475.1",
+      "population": "JPT"
+    },
+    "NA18944": {
+      "hap1": "GCA_046332435.1",
+      "hap2": "GCA_046332355.1",
+      "population": "JPT"
+    },
+    "NA18945": {
+      "hap1": "GCA_046332375.1",
+      "hap2": "GCA_046332365.1",
+      "population": "JPT"
+    },
+    "NA18948": {
+      "hap1": "GCA_046332325.1",
+      "hap2": "GCA_046332305.1",
+      "population": "JPT"
+    },
+    "NA18952": {
+      "hap1": "GCA_042077595.1",
+      "hap2": "GCA_042077325.1",
+      "population": "JPT"
+    },
+    "NA18959": {
+      "hap1": "GCA_046332285.1",
+      "hap2": "GCA_046332235.1",
+      "population": "JPT"
+    },
+    "NA18960": {
+      "hap1": "GCA_046332185.1",
+      "hap2": "GCA_046332225.1",
+      "population": "JPT"
+    },
+    "NA18967": {
+      "hap1": "GCA_046332195.1",
+      "hap2": "GCA_046332145.1",
+      "population": "JPT"
+    },
+    "NA18970": {
+      "hap1": "GCA_046332135.1",
+      "hap2": "GCA_046332065.1",
+      "population": "JPT"
+    },
+    "NA18971": {
+      "hap1": "GCA_042032395.1",
+      "hap2": "GCA_042031415.1",
+      "population": "JPT"
+    },
+    "NA18974": {
+      "hap1": "GCA_042077575.1",
+      "hap2": "GCA_042077285.1",
+      "population": "JPT"
+    },
+    "NA18976": {
+      "hap1": "GCA_042077505.1",
+      "hap2": "GCA_042077165.1",
+      "population": "JPT"
+    },
+    "NA18982": {
+      "hap1": "GCA_046332025.1",
+      "hap2": "GCA_046332015.1",
+      "population": "JPT"
+    },
+    "NA18983": {
+      "hap1": "GCA_042032545.1",
+      "hap2": "GCA_042031955.1",
+      "population": "JPT"
+    },
+    "NA19036": {
+      "hap1": "GCA_042077495.1",
+      "hap2": "GCA_042077135.1",
+      "population": "LWK"
+    },
+    "NA19043": {
+      "hap1": "GCA_042031205.1",
+      "hap2": "GCA_042030595.1",
+      "population": "LWK"
+    },
+    "NA19087": {
+      "hap1": "GCA_042034335.1",
+      "hap2": "GCA_042034505.1",
+      "population": "JPT"
+    },
+    "NA19159": {
+      "hap1": "GCA_046056445.1",
+      "hap2": "GCA_046056495.1",
+      "population": "YRI"
+    },
+    "NA19185": {
+      "hap1": "GCA_042035275.1",
+      "hap2": "GCA_042034525.1",
+      "population": "YRI"
+    },
+    "NA19240": {
+      "hap1": "GCA_018503265.2",
+      "hap2": "GCA_018503275.2",
+      "population": "YRI"
+    },
+    "NA19338": {
+      "hap1": "GCA_042035195.1",
+      "hap2": "GCA_042034585.1",
+      "population": "LWK"
+    },
+    "NA19391": {
+      "hap1": "GCA_042035185.1",
+      "hap2": "GCA_042034575.1",
+      "population": "LWK"
+    },
+    "NA19443": {
+      "hap1": "GCA_042076855.1",
+      "hap2": "GCA_042076705.1",
+      "population": "LWK"
+    },
+    "NA19468": {
+      "hap1": "GCA_042035225.1",
+      "hap2": "GCA_042035175.1",
+      "population": "LWK"
+    },
+    "NA19682": {
+      "hap1": "GCA_044165125.1",
+      "hap2": "GCA_044164665.1",
+      "population": "MXL"
+    },
+    "NA19700": {
+      "hap1": "GCA_042077085.1",
+      "hap2": "GCA_042076885.1",
+      "population": "ASW"
+    },
+    "NA19776": {
+      "hap1": "GCA_044165085.1",
+      "hap2": "GCA_044165205.1",
+      "population": "MXL"
+    },
+    "NA19835": {
+      "hap1": "GCA_044164705.1",
+      "hap2": "GCA_044165335.1",
+      "population": "ASW"
+    },
+    "NA19909": {
+      "hap1": "GCA_044164695.1",
+      "hap2": "GCA_044165395.1",
+      "population": "ASW"
+    },
+    "NA20129": {
+      "hap1": "GCA_018504625.2",
+      "hap2": "GCA_018504635.2",
+      "population": "ASW"
+    },
+    "NA20282": {
+      "hap1": "GCA_044166585.1",
+      "hap2": "GCA_044166065.1",
+      "population": "ASW"
+    },
+    "NA20346": {
+      "hap1": "GCA_044166545.1",
+      "hap2": "GCA_044166135.1",
+      "population": "ASW"
+    },
+    "NA20503": {
+      "hap1": "GCA_046629205.1",
+      "hap2": "GCA_046629565.1",
+      "population": "TSI"
+    },
+    "NA20752": {
+      "hap1": "GCA_046000145.1",
+      "hap2": "GCA_045999885.1",
+      "population": "TSI"
+    },
+    "NA20762": {
+      "hap1": "GCA_046629215.1",
+      "hap2": "GCA_046629575.1",
+      "population": "TSI"
+    },
+    "NA20799": {
+      "hap1": "GCA_045523085.1",
+      "hap2": "GCA_045524135.1",
+      "population": "TSI"
+    },
+    "NA20805": {
+      "hap1": "GCA_043304975.1",
+      "hap2": "GCA_043304515.1",
+      "population": "TSI"
+    },
+    "NA20806": {
+      "hap1": "GCA_046629235.1",
+      "hap2": "GCA_046629225.1",
+      "population": "TSI"
+    },
+    "NA20809": {
+      "hap1": "GCA_044166435.1",
+      "hap2": "GCA_044166615.1",
+      "population": "TSI"
+    },
+    "NA20827": {
+      "hap1": "GCA_046629585.1",
+      "hap2": "GCA_046629265.1",
+      "population": "TSI"
+    },
+    "NA20850": {
+      "hap1": "GCA_044166535.1",
+      "hap2": "GCA_044165565.1",
+      "population": "GIH"
+    },
+    "NA20870": {
+      "hap1": "GCA_042077485.1",
+      "hap2": "GCA_042077145.1",
+      "population": "GIH"
+    },
+    "NA20905": {
+      "hap1": "GCA_042032625.1",
+      "hap2": "GCA_042032335.1",
+      "population": "GIH"
+    },
+    "NA21093": {
+      "hap1": "GCA_042077025.1",
+      "hap2": "GCA_042076875.1",
+      "population": "GIH"
+    },
+    "NA21102": {
+      "hap1": "GCA_044166315.1",
+      "hap2": "GCA_044166635.1",
+      "population": "GIH"
+    },
+    "NA21106": {
+      "hap1": "GCA_042077005.1",
+      "hap2": "GCA_042076865.1",
+      "population": "GIH"
+    },
+    "NA21110": {
+      "hap1": "GCA_042077475.1",
+      "hap2": "GCA_042077185.1",
+      "population": "GIH"
+    },
+    "NA21144": {
+      "hap1": "GCA_044164725.1",
+      "hap2": "GCA_044165025.1",
+      "population": "GIH"
+    },
+    "NA21309": {
+      "hap1": "GCA_018504665.2",
+      "hap2": "GCA_018504655.2",
+      "population": "MKK"
+    }
+  }
 }

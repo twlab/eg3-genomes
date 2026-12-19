@@ -14818,6 +14818,9 @@ var import_promises = require("node:timers/promises");
 
 // eg-tracks/src/genome-hub/genark.mjs
 var accession = /^(GC[AF])_(\d{3})(\d{3})(\d{3})\.[1-9]\d{0,8}$/;
+function isGenArkId(id) {
+  return typeof id === "string" && accession.test(id);
+}
 function genArkBase(id) {
   const parts = accession.exec(id);
   if (!parts) throw new Error("Expected a versioned GCA or GCF accession");
@@ -14877,6 +14880,28 @@ function annotationTracks(id, lines) {
   }
   return tracks;
 }
+function hprcTracks(id, lines) {
+  const base = genArkBase(id) + "contrib/hprc2annot/";
+  const genes = [];
+  for (const [name, label2, file] of [
+    ["hprcCatGenes", "CAT Genes", "catGenes.bb"],
+    ["hprcLiftoffGenes", "Liftoff Genes", "liftoffGenes.bb"]
+  ]) {
+    const data = lines.find((item) => item.track === name);
+    if (data?.type === "bigGenePred" && data.syntheticTrack !== "on" && data.bigDataUrl === "contrib/hprc2annot/" + file) {
+      genes.push({ type: "biggenepred", name, label: label2, url: base + file });
+    }
+  }
+  const methylation = lines.find((item) => item.track === "hprcMethylation");
+  const signals = methylation?.type === "bigWig 0 100" && methylation.syntheticTrack !== "on" && methylation.bigDataUrl === "contrib/hprc2annot/methylation.bw" ? [{
+    type: "bigwig",
+    name: "hprcMethylation",
+    label: "HPRC ONT methylation (%)",
+    url: base + "methylation.bw",
+    options: { color: "#097994", height: 50, yScale: "fixed", yMin: 0, yMax: 100 }
+  }] : [];
+  return { genes, signals };
+}
 async function readGenArkAssembly(read2, id, label2) {
   const [header, genome68, ...lines] = stanzas(await read2(id));
   if (header?.useOneFile !== "on" || genome68?.genome !== id || lines.some((s) => s.genome) || genome68.twoBitPath !== id + ".2bit" || genome68.chromSizes !== id + ".chrom.sizes.txt") {
@@ -14891,10 +14916,12 @@ async function readGenArkAssembly(read2, id, label2) {
   const name = label2 || header.shortLabel || genome68.description || id;
   const ruler = { type: "ruler", name: "Ruler" };
   const tracks = annotationTracks(id, lines);
-  const genes = geneTracks(id, lines);
+  const hprc = genome68.taxId === "9606" ? hprcTracks(id, lines) : { genes: [], signals: [] };
+  const genes = [...hprc.genes, ...geneTracks(id, lines)];
   const defaultTracks68 = [
     ruler,
     ...genes.slice(0, 1),
+    ...hprc.signals,
     ...tracks.filter((track2) => track2.name === "simpleRepeat")
   ];
   return {
@@ -14906,7 +14933,12 @@ async function readGenArkAssembly(read2, id, label2) {
       chromosomes,
       twoBitURL: genArkBase(id) + genome68.twoBitPath,
       defaultTracks: defaultTracks68,
-      annotationTracks: { Ruler: [ruler], ...genes.length ? { Genes: genes } : {}, "Genome Annotation": tracks },
+      annotationTracks: {
+        Ruler: [ruler],
+        ...genes.length ? { Genes: genes } : {},
+        ...hprc.signals.length ? { HPRC: hprc.signals } : {},
+        "Genome Annotation": tracks
+      },
       publicHubList: [],
       publicHubData: {},
       cytobands: {}
@@ -89596,6 +89628,18 @@ function readSpecies(input, seen, legacy) {
   }
   return { name, scientificName, logoUrl, color, assemblies };
 }
+function readHprcPairs(input) {
+  if (!object(input) || !Object.keys(input).length) throw new Error("Missing HPRC sample pairs");
+  const seen = /* @__PURE__ */ new Set();
+  return Object.entries(input).map(([sample, pair]) => {
+    if (!/^(HG|NA)(?:[0-9]{3}|[0-9]{5})$/.test(sample) || !object(pair)) throw new Error("Invalid HPRC sample");
+    const { hap1, hap2, population } = pair;
+    if (!isGenArkId(hap1) || !isGenArkId(hap2) || !hap1.startsWith("GCA_") || !hap2.startsWith("GCA_") || population !== void 0 && (typeof population !== "string" || !/^[A-Z]{3}$/.test(population))) {
+      throw new Error("Invalid HPRC sample pair for " + sample);
+    }
+    return { ...readSpecies({ name: sample, assemblies: [hap1, hap2] }, seen, false), population };
+  });
+}
 function parseGenomeIndex(index, legacyCollections) {
   if (!object(index)) throw new Error("Missing genome catalog");
   const legacy = index.schemaVersion === 1;
@@ -89616,6 +89660,7 @@ function parseGenomeIndex(index, legacyCollections) {
   const labels = /* @__PURE__ */ Object.create(null);
   const ids = /* @__PURE__ */ new Set();
   let ucscGenArk = false;
+  let hprc;
   for (const hub2 of hubs) {
     if (!object(hub2) || !isSiteAssemblyId(hub2.id) || hub2.id === "CUSTOM_GENOMES" || hub2.id in collections || !label(hub2.label) || !Array.isArray(hub2.species) || !hub2.species.length) {
       throw new Error("Invalid or repeated genome hub");
@@ -89623,6 +89668,10 @@ function parseGenomeIndex(index, legacyCollections) {
     if (!legacy && hub2.ucscGenArk !== void 0) {
       if (typeof hub2.ucscGenArk !== "boolean") throw new Error("Expected a boolean ucscGenArk setting");
       if (hub2.ucscGenArk) ucscGenArk = true;
+    }
+    if (!legacy && hub2.ucscGenArk === true && hub2.hprcRelease2 !== void 0) {
+      if (hprc) throw new Error("Repeated HPRC collection");
+      hprc = readHprcPairs(hub2.hprcRelease2);
     }
     const seen = /* @__PURE__ */ new Set();
     const species = hub2.species.map((item) => readSpecies(item, seen, legacy));
@@ -89645,7 +89694,7 @@ function parseGenomeIndex(index, legacyCollections) {
   if (typeof defaultHubId !== "string" || !(defaultHubId in collections)) {
     throw new Error("Unknown default hub");
   }
-  return { collections, labels, defaultHubId, ids, ucscGenArk };
+  return { collections, labels, defaultHubId, ids, ucscGenArk, hprc };
 }
 
 // eg-browser/src/lib/genomeHubIndex.ts
