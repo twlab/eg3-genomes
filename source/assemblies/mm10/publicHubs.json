@@ -134,6 +134,46 @@
       "numTracks": 78,
       "oldHubFormat": false,
       "url": "https://wangftp.wustl.edu/~dli/eg-hubs/higlass/2019/mm10_cool.json"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "Eye Epigenome",
+      "numTracks": 26,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/mm10/hubs/eye.json",
+      "description": "Retinal cell types and chromatin organization. https://epigenome.wustl.edu/EyeEpigenome/"
+    },
+    {
+      "collection": "Toxicant Exposures and Responses by Genomic and Epigenomic Regulators of Transcription (TaRGET)",
+      "name": "TaRGET-II · Data Release 1",
+      "numTracks": 2867,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/mm10/hubs/target.json",
+      "description": "Mouse exposure studies. Filter by tissue, assay, exposure, age and sex. https://data.targetepigenomics.org/"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "BICAN Basal Ganglia · SPN Epigenome",
+      "numTracks": 36,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/mm10/hubs/spn.json",
+      "description": "Paired-Tag RNA, H3K27ac, H3K27me3 and H3K9me3 in nine striatal projection neuron groups from the BICAN Basal Ganglia atlas. https://basalganglia.epigenomes.net/?tab=tutorial"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "Comparative Brain Epigenome",
+      "numTracks": 100,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/mm10/hubs/brain-comparative.json",
+      "description": "Motor cortex accessibility, methylation and chromatin contacts across species. https://epigenome.wustl.edu/BrainComparativeEpigenome/"
+    },
+    {
+      "collection": "4D Nucleome Network",
+      "name": "4DN · Cerebellar granule neurons",
+      "numTracks": 18,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/mm10/hubs/4dn-supplement.json",
+      "description": "Hi-C contact matrices and signal tracks from the Yamada lab. https://data.4dnucleome.org/"
     }
   ],
   "publicHubData": {
@@ -141,6 +181,7 @@
     "Encyclopedia of DNA Elements (ENCODE)": "The Encyclopedia of DNA Elements (ENCODE) Consortium is an international collaboration of research groups funded by the National Human Genome Research Institute (NHGRI). The goal of ENCODE is to build a comprehensive parts list of functional elements in the human genome, including elements that act at the protein and RNA levels, and regulatory elements that control cells and circumstances in which a gene is active.",
     "Toxicant Exposures and Responses by Genomic and Epigenomic Regulators of Transcription (TaRGET)": "The TaRGET(Toxicant Exposures and Responses by Genomic and Epigenomic Regulators of Transcription) program is a research consortium funded by the National Institute of Environmental Health Sciences (NIEHS). The goal of the collaboration is to address the role of environmental exposures in disease pathogenesis as a function of epigenome perturbation, including understanding the environmental control of epigenetic mechanisms and assessing the utility of surrogate tissue analysis in mouse models of disease-relevant environmental exposures.",
     "3D structures": "3D stucure data collection",
-    "Image collection": "Image data from the Image Data Resource (IDR) or 4DN. Images are mapped to genomic coordinates with annotation gene id or symbol."
+    "Image collection": "Image data from the Image Data Resource (IDR) or 4DN. Images are mapped to genomic coordinates with annotation gene id or symbol.",
+    "Tissue and cell atlases": "Epigenomic profiles by cell type, tissue and condition."
   }
 }

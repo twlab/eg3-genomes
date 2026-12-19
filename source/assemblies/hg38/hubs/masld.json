@@ -1,0 +1,2386 @@
+[
+  {
+    "type": "bigwig",
+    "name": "B ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/B_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/B_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/B_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/B_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/B_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.B_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.B_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.B_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.B_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B MetALD H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.B_MetALD_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.B_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.B_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.B_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.B_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "B MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.B_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E995E7"
+    },
+    "metadata": {
+      "Sample": "B",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/Cholangiocyte_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Cholangiocyte_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Cholangiocyte_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Cholangiocyte_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Cholangiocyte_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.Cholangiocyte_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Cholangiocyte_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Cholangiocyte_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Cholangiocyte_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte MetALD H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Cholangiocyte_MetALD_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.Cholangiocyte_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Cholangiocyte_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Cholangiocyte_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Cholangiocyte_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Cholangiocyte MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Cholangiocyte_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E1AD01"
+    },
+    "metadata": {
+      "Sample": "Cholangiocyte",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/Endothelial_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Endothelial_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Endothelial_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Endothelial_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Endothelial_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.Endothelial_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Endothelial_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Endothelial_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Endothelial_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial MetALD H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Endothelial_MetALD_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.Endothelial_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Endothelial_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Endothelial_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Endothelial_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Endothelial MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Endothelial_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#CF1B14"
+    },
+    "metadata": {
+      "Sample": "Endothelial",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/Hepatocytes_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Hepatocytes_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Hepatocytes_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Hepatocytes_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Hepatocytes_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.Hepatocytes_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Hepatocytes_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Hepatocytes_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Hepatocytes_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes MetALD H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Hepatocytes_MetALD_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.Hepatocytes_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Hepatocytes_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Hepatocytes_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Hepatocytes_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Hepatocytes MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Hepatocytes_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4DAF4A"
+    },
+    "metadata": {
+      "Sample": "Hepatocytes",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/HSC_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/HSC_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/HSC_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/HSC_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/HSC_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.HSC_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.HSC_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.HSC_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.HSC_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC MetALD H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.HSC_MetALD_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.HSC_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.HSC_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.HSC_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.HSC_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "HSC MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.HSC_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#4682B4"
+    },
+    "metadata": {
+      "Sample": "HSC",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/Mast_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Mast_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Mast_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Mast_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Mast_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.Mast_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Mast_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Mast_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Mast_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.Mast_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Mast_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Mast_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Mast_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Mast MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Mast_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#FD7BB8"
+    },
+    "metadata": {
+      "Sample": "Mast",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/Myeloid_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Myeloid_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Myeloid_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Myeloid_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Myeloid_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.Myeloid_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Myeloid_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Myeloid_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Myeloid_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid MetALD H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Myeloid_MetALD_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.Myeloid_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Myeloid_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Myeloid_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Myeloid_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Myeloid MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Myeloid_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#E8773B"
+    },
+    "metadata": {
+      "Sample": "Myeloid",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/NK_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/NK_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/NK_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/NK_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/NK_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.NK_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.NK_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.NK_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.NK_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK MetALD H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.NK_MetALD_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.NK_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.NK_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.NK_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.NK_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "NK MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.NK_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#6A0DAD"
+    },
+    "metadata": {
+      "Sample": "NK",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/Schwann_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Schwann_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Schwann_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Schwann_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/Schwann_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.Schwann_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Schwann_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Schwann_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Schwann_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann MetALD H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.Schwann_MetALD_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.Schwann_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Schwann_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Schwann_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Schwann_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "Schwann MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.Schwann_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#81CDC6"
+    },
+    "metadata": {
+      "Sample": "Schwann",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/celltypes/T_ATAC.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T Control ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/T_Control.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T MASL ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/T_MASL.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T MASH ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/T_MASH.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T MetALD ATAC",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/ATAC/disease/T_MetALD.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "ATAC",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/celltypes/FNIH_Liver.cluster.T_H3K27ac.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T Control H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.T_Control_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T MASL H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.T_MASL_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T MASH H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.T_MASH_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T MetALD H3K27ac",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27ac/disease/FNIH_Liver.cluster.T_MetALD_H3K27ac.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27ac",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/celltypes/FNIH_Liver.cluster.T_H3K27me3.sam.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Combined",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T Control H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.T_Control_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "Control",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T MASL H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.T_MASL_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASL",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T MASH H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.T_MASH_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MASH",
+      "genome": "hg38"
+    }
+  },
+  {
+    "type": "bigwig",
+    "name": "T MetALD H3K27me3",
+    "url": "https://s3-us-west-2.amazonaws.com/gaulton-lab-ucsc/welison/FNIH.Liver/H3K27me3/disease/FNIH_Liver.cluster.T_MetALD_H3K27me3.bw",
+    "showOnHubLoad": false,
+    "options": {
+      "color": "#9B59B6"
+    },
+    "metadata": {
+      "Sample": "T",
+      "Assay": "H3K27me3",
+      "Project": "MASLD",
+      "group": "MetALD",
+      "genome": "hg38"
+    }
+  }
+]

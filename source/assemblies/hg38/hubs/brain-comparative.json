@@ -1,0 +1,1742 @@
+[
+  {
+    "name": "Human_ASC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/ASC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "ASC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Endo_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/Endo_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "Endo",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L2_3_IT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/L2_3_IT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L2_3_IT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L4_5_IT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/L4_5_IT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L4_5_IT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5_6_NP_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/L5_6_NP_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_6_NP",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5_ET_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/L5_ET_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_ET",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5_IT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/L5_IT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_IT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6_CT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/L6_CT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_CT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6_IT_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/L6_IT_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_IT",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6_IT_CAR3_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/L6_IT_CAR3_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_IT_CAR3",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6b_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/L6b_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_LAMP5_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/LAMP5_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "LAMP5",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_MGC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/MGC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "MGC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_OGC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/OGC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "OGC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_OPC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/OPC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_PVALB_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/PVALB_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "PVALB",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_SNCG_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/SNCG_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "SNCG",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_SST_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/SST_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "SST",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_VIP_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/VIP_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "VIP",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_VLMC_ATAC_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_atac/VLMC_ATAC_RPKM.bw",
+    "metadata": {
+      "Sample": "VLMC",
+      "Assay": "ATAC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_ASC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/ASC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "ASC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Endo_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/Endo_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "Endo",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L2_3_IT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/L2_3_IT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L2_3_IT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L4_5_IT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/L4_5_IT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L4_5_IT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5_6_NP_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/L5_6_NP_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_6_NP",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5_ET_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/L5_ET_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_ET",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5_IT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/L5_IT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L5_IT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6_CT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/L6_CT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_CT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6_IT_CAR3_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/L6_IT_CAR3_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_IT_CAR3",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6_IT_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/L6_IT_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L6_IT",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6b_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/L6b_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_LAMP5_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/LAMP5_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "LAMP5",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_MGC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/MGC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "MGC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_OGC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/OGC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "OGC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_OPC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/OPC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_PVALB_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/PVALB_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "PVALB",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_SNCG_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/SNCG_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "SNCG",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_SST_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/SST_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "SST",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_VIP_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/VIP_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "VIP",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_VLMC_RNA_RPKM",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/human_m1_rna/VLMC_RNA_RPKM.bw",
+    "metadata": {
+      "Sample": "VLMC",
+      "Assay": "RNA",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Astro",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/Astro.hic",
+    "metadata": {
+      "Sample": "Astro",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_CLA",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/CLA.hic",
+    "metadata": {
+      "Sample": "CLA",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L4",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/L4.hic",
+    "metadata": {
+      "Sample": "L4",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5-ET",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/L5-ET.hic",
+    "metadata": {
+      "Sample": "L5-ET",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5-IT",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/L5-IT.hic",
+    "metadata": {
+      "Sample": "L5-IT",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6-CT",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/L6-CT.hic",
+    "metadata": {
+      "Sample": "L6-CT",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6-IT",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/L6-IT.hic",
+    "metadata": {
+      "Sample": "L6-IT",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6b",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/L6b.hic",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L23",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/L23.hic",
+    "metadata": {
+      "Sample": "L23",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Lamp5",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/Lamp5.hic",
+    "metadata": {
+      "Sample": "Lamp5",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_MG",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/MG.hic",
+    "metadata": {
+      "Sample": "MG",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_NP",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/NP.hic",
+    "metadata": {
+      "Sample": "NP",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_ODC",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/ODC.hic",
+    "metadata": {
+      "Sample": "ODC",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_OPC",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/OPC.hic",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Pvalb-BC",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/Pvalb-BC.hic",
+    "metadata": {
+      "Sample": "Pvalb-BC",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Pvalb-ChC",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/Pvalb-ChC.hic",
+    "metadata": {
+      "Sample": "Pvalb-ChC",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Sncg",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/Sncg.hic",
+    "metadata": {
+      "Sample": "Sncg",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Sst",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/Sst.hic",
+    "metadata": {
+      "Sample": "Sst",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Vip",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/Vip.hic",
+    "metadata": {
+      "Sample": "Vip",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Vsc",
+    "type": "hic",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/hic/Human/Vsc.hic",
+    "metadata": {
+      "Sample": "Vsc",
+      "Assay": "HiC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Astro.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Astro.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Astro",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Astro.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Astro.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Astro",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_CLA.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/CLA.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "CLA",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_CLA.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/CLA.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "CLA",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L4.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L4.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L4",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L4.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L4.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L4",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5-ET.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L5-ET.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L5-ET",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5-ET.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L5-ET.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L5-ET",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5-IT.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L5-IT.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L5-IT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L5-IT.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L5-IT.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L5-IT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6-CT.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L6-CT.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6-CT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6-CT.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L6-CT.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6-CT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6-IT.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L6-IT.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6-IT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6-IT.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L6-IT.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6-IT",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6b.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L6b.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L6b.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L6b.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L6b",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L23.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L23.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L23",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_L23.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/L23.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "L23",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Lamp5.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Lamp5.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Lamp5",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Lamp5.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Lamp5.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Lamp5",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_MG.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/MG.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "MG",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_MG.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/MG.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "MG",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_NP.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/NP.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "NP",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_NP.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/NP.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "NP",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_ODC.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/ODC.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "ODC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_ODC.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/ODC.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "ODC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_OPC.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/OPC.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_OPC.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/OPC.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Pvalb-BC.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Pvalb-BC.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Pvalb-BC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Pvalb-BC.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Pvalb-BC.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Pvalb-BC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Pvalb-ChC.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Pvalb-ChC.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Pvalb-ChC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Pvalb-ChC.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Pvalb-ChC.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Pvalb-ChC",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Sncg.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Sncg.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Sncg",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Sncg.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Sncg.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Sncg",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Sst.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Sst.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Sst",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Sst.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Sst.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Sst",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Vip.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Vip.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Vip",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Vip.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Vip.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Vip",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Vsc.CGN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Vsc.CGN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Vsc",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CGN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Human_Vsc.CHN-both.bedgraph",
+    "type": "bedgraph",
+    "genome": "hg38",
+    "url": "https://epigenome.wustl.edu/renlab/mC/Human/Vsc.CHN-both.bedgraph.gz",
+    "metadata": {
+      "Sample": "Vsc",
+      "Assay": "mC",
+      "Project": "Comparative Brain Epigenome",
+      "species": "Human",
+      "context": "CHN",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "blue"
+    },
+    "showOnHubLoad": false
+  }
+]

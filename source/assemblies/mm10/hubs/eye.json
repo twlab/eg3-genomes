@@ -1,0 +1,314 @@
+[
+  {
+    "name": "All_amacrine ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/All_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "All_amacrine",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/Astrocyte.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Cones ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/Cones.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Cones",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GABA_amacrine ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/GABA_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "GABA_amacrine",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Gly_amacrine ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/Gly_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Gly_amacrine",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Horizontal ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/Horizontal.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Horizontal",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Microglia ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/Microglia.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Microglia",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Muller_glia ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/Muller_glia.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Muller_glia",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OFF_cone_bipolar ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/OFF_cone_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "OFF_cone_bipolar",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ON_cone_bipolar ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/ON_cone_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "ON_cone_bipolar",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RGC ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/RGC.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RGC",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rod_bipolar ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/Rod_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rod_bipolar",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rods ATAC",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/ATAC/Rods.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rods",
+      "Assay": "ATAC",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "All_amacrine RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/All_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "All_amacrine",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/Astrocyte.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Cones RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/Cones.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Cones",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GABA_amacrine RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/GABA_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "GABA_amacrine",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Gly_amacrine RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/Gly_amacrine.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Gly_amacrine",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Horizontal RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/Horizontal.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Horizontal",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Microglia RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/Microglia.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Microglia",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Muller_glia RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/Muller_glia.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Muller_glia",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OFF_cone_bipolar RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/OFF_cone_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "OFF_cone_bipolar",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ON_cone_bipolar RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/ON_cone_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "ON_cone_bipolar",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "RGC RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/RGC.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "RGC",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rod_bipolar RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/Rod_bipolar.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rod_bipolar",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Rods RNA",
+    "url": "https://epigenome.wustl.edu/EyeEpigenome/data/mouse/RNA/Rods.RPKM.bw",
+    "type": "bigwig",
+    "metadata": {
+      "Sample": "Rods",
+      "Assay": "RNA",
+      "Project": "Eye Epigenome",
+      "genome": "mm10"
+    },
+    "showOnHubLoad": false
+  }
+]

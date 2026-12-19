@@ -1,4 +1,23 @@
 {
-  "publicHubList": [],
-  "publicHubData": {}
+  "publicHubList": [
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "BICAN · Basal Ganglia",
+      "numTracks": 57,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/rheMac10/hubs/bican-basal-ganglia.json",
+      "description": "Basal ganglia cell groups and subclasses from the BRAIN Initiative Cell Atlas Network. Includes all 36 SPN Epigenome signals. https://basalganglia.epigenomes.net/?tab=tutorial"
+    },
+    {
+      "collection": "Tissue and cell atlases",
+      "name": "Comparative Brain Epigenome",
+      "numTracks": 100,
+      "oldHubFormat": false,
+      "url": "https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/rheMac10/hubs/brain-comparative.json",
+      "description": "Motor cortex accessibility, methylation and chromatin contacts across species. https://epigenome.wustl.edu/BrainComparativeEpigenome/"
+    }
+  ],
+  "publicHubData": {
+    "Tissue and cell atlases": "Epigenomic profiles by cell type, tissue and condition."
+  }
 }

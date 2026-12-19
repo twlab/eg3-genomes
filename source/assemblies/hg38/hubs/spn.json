@@ -1,0 +1,794 @@
+[
+  {
+    "name": "STRd_D1_Matrix_SPN RNA",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_RNA_500bp_bw_file/STRd_D1_Matrix_MSN.bam_merge_RNA.bam.bw",
+    "metadata": {
+      "Sample": "STRd D1 Matrix SPN",
+      "Assay": "RNA",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag, RNA expression",
+      "group": "STRd D1 Matrix SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Matrix_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D1_Matrix_MSN.bam_merge_H3K9me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Matrix SPN",
+      "Assay": "H3K9me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag, H3K9me3 histone modification",
+      "group": "STRd D1 Matrix SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Matrix_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D1_Matrix_MSN.bam_merge_H3K27me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Matrix SPN",
+      "Assay": "H3K27me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag, H3K27me3 histone modification",
+      "group": "STRd D1 Matrix SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Matrix_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D1_Matrix_MSN.bam_merge_H3K27ac.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Matrix SPN",
+      "Assay": "H3K27ac",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag, H3K27ac histone modification",
+      "group": "STRd D1 Matrix SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_SPN RNA",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_RNA_500bp_bw_file/STRv_D1_MSN.bam_merge_RNA.bam.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "RNA",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag, RNA expression",
+      "group": "STRv D1 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRv_D1_MSN.bam_merge_H3K9me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "H3K9me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag, H3K9me3 histone modification",
+      "group": "STRv D1 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRv_D1_MSN.bam_merge_H3K27me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "H3K27me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag, H3K27me3 histone modification",
+      "group": "STRv D1 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRv_D1_MSN.bam_merge_H3K27ac.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "H3K27ac",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag, H3K27ac histone modification",
+      "group": "STRv D1 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D2_SPN RNA",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_RNA_500bp_bw_file/STRv_D2_MSN.bam_merge_RNA.bam.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "RNA",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag, RNA expression",
+      "group": "STRv D2 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D2_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRv_D2_MSN.bam_merge_H3K9me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "H3K9me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag, H3K9me3 histone modification",
+      "group": "STRv D2 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D2_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRv_D2_MSN.bam_merge_H3K27me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "H3K27me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag, H3K27me3 histone modification",
+      "group": "STRv D2 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D2_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRv_D2_MSN.bam_merge_H3K27ac.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "H3K27ac",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag, H3K27ac histone modification",
+      "group": "STRv D2 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_NUDAP_eSPN RNA",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_RNA_500bp_bw_file/STRv_D1_NUDAP_MSN.bam_merge_RNA.bam.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "RNA",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag, RNA expression",
+      "group": "STRv D1 NUDAP eSPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_NUDAP_eSPN H3K9me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRv_D1_NUDAP_MSN.bam_merge_H3K9me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "H3K9me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag, H3K9me3 histone modification",
+      "group": "STRv D1 NUDAP eSPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_NUDAP_eSPN H3K27me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRv_D1_NUDAP_MSN.bam_merge_H3K27me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "H3K27me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag, H3K27me3 histone modification",
+      "group": "STRv D1 NUDAP eSPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv_D1_NUDAP_eSPN H3K27ac",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRv_D1_NUDAP_MSN.bam_merge_H3K27ac.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "H3K27ac",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag, H3K27ac histone modification",
+      "group": "STRv D1 NUDAP eSPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Striosome_SPN RNA",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_RNA_500bp_bw_file/STRd_D1_Striosome_MSN.bam_merge_RNA.bam.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "RNA",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag, RNA expression",
+      "group": "STRd D1 Striosome SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Striosome_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D1_Striosome_MSN.bam_merge_H3K9me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "H3K9me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag, H3K9me3 histone modification",
+      "group": "STRd D1 Striosome SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Striosome_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D1_Striosome_MSN.bam_merge_H3K27me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "H3K27me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag, H3K27me3 histone modification",
+      "group": "STRd D1 Striosome SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D1_Striosome_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D1_Striosome_MSN.bam_merge_H3K27ac.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "H3K27ac",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag, H3K27ac histone modification",
+      "group": "STRd D1 Striosome SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D2_SMYD2-HTR7_SPN RNA",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_RNA_500bp_bw_file/STRd_D2_StrioMat_Hybrid_MSN.bam_merge_RNA.bam.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "RNA",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag, RNA expression",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D2_SMYD2-HTR7_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D2_StrioMat_Hybrid_MSN.bam_merge_H3K9me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "H3K9me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag, H3K9me3 histone modification",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D2_SMYD2-HTR7_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D2_StrioMat_Hybrid_MSN.bam_merge_H3K27me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "H3K27me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag, H3K27me3 histone modification",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D2_SMYD2-HTR7_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D2_StrioMat_Hybrid_MSN.bam_merge_H3K27ac.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "H3K27ac",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag, H3K27ac histone modification",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D1D2_eSPN RNA",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_RNA_500bp_bw_file/STR_D1D2_Hybrid_MSN.bam_merge_RNA.bam.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "RNA",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag, RNA expression",
+      "group": "STR D1D2 eSPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D1D2_eSPN H3K9me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STR_D1D2_Hybrid_MSN.bam_merge_H3K9me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "H3K9me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag, H3K9me3 histone modification",
+      "group": "STR D1D2 eSPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D1D2_eSPN H3K27me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STR_D1D2_Hybrid_MSN.bam_merge_H3K27me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "H3K27me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag, H3K27me3 histone modification",
+      "group": "STR D1D2 eSPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR_D1D2_eSPN H3K27ac",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STR_D1D2_Hybrid_MSN.bam_merge_H3K27ac.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "H3K27ac",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag, H3K27ac histone modification",
+      "group": "STR D1D2 eSPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Striosome_SPN RNA",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_RNA_500bp_bw_file/STRd_D2_Striosome_MSN.bam_merge_RNA.bam.bw",
+    "metadata": {
+      "Sample": "STRd D2 Striosome SPN",
+      "Assay": "RNA",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag, RNA expression",
+      "group": "STRd D2 Striosome SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Striosome_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D2_Striosome_MSN.bam_merge_H3K9me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Striosome SPN",
+      "Assay": "H3K9me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag, H3K9me3 histone modification",
+      "group": "STRd D2 Striosome SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Striosome_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D2_Striosome_MSN.bam_merge_H3K27me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Striosome SPN",
+      "Assay": "H3K27me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag, H3K27me3 histone modification",
+      "group": "STRd D2 Striosome SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Striosome_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D2_Striosome_MSN.bam_merge_H3K27ac.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Striosome SPN",
+      "Assay": "H3K27ac",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag, H3K27ac histone modification",
+      "group": "STRd D2 Striosome SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Matrix_SPN RNA",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_RNA_500bp_bw_file/STRd_D2_Matrix_MSN.bam_merge_RNA.bam.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "RNA",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "Expression",
+      "description": "Paired-Tag, RNA expression",
+      "group": "STRd D2 Matrix SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Matrix_SPN H3K9me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D2_Matrix_MSN.bam_merge_H3K9me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "H3K9me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K9me3 modification",
+      "description": "Paired-Tag, H3K9me3 histone modification",
+      "group": "STRd D2 Matrix SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Matrix_SPN H3K27me3",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D2_Matrix_MSN.bam_merge_H3K27me3.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "H3K27me3",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27me3 modification",
+      "description": "Paired-Tag, H3K27me3 histone modification",
+      "group": "STRd D2 Matrix SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd_D2_Matrix_SPN H3K27ac",
+    "type": "bigwig",
+    "genome": "hg38",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/renlab/Group/BGC_paired-Tag_Group_level_DNA_500bp_bw_file/STRd_D2_Matrix_MSN.bam_merge_H3K27ac.bam_rmdup.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "H3K27ac",
+      "Project": "SPN Epigenome",
+      "source": "Ren Lab",
+      "assay": "Paired-Tag",
+      "modality": "H3K27ac modification",
+      "description": "Paired-Tag, H3K27ac histone modification",
+      "group": "STRd D2 Matrix SPN",
+      "species": "Human",
+      "genome": "hg38"
+    },
+    "options": {
+      "color": "#0099ff"
+    },
+    "showOnHubLoad": false
+  }
+]

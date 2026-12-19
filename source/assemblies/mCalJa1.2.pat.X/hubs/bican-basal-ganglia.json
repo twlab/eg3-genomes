@@ -1,0 +1,852 @@
+[
+  {
+    "name": "AMY-SLEA-BNST GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/AMY-SLEA-BNST_GABA.bw",
+    "metadata": {
+      "Sample": "AMY-SLEA-BNST GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "AMY-SLEA-BNST GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Astrocyte 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/Astrocyte.bw",
+    "metadata": {
+      "Sample": "Astrocyte",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Astrocyte",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "BAM 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/BAM.bw",
+    "metadata": {
+      "Sample": "BAM",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "BAM",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "BF SKOR1 Glut 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/BF_SKOR1_Glut.bw",
+    "metadata": {
+      "Sample": "BF SKOR1 Glut",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "BF SKOR1 Glut",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "COP 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/COP.bw",
+    "metadata": {
+      "Sample": "COP",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "COP",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Endo 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/Endo.bw",
+    "metadata": {
+      "Sample": "Endo",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Endo",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Ependymal 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/Ependymal.bw",
+    "metadata": {
+      "Sample": "Ependymal",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Ependymal",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPe-NDB-SI LHX6-LHX8-GBX1 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/GPe-NDB-SI_LHX6-LHX8-GBX1_GABA.bw",
+    "metadata": {
+      "Sample": "GPe-NDB-SI LHX6-LHX8-GBX1 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPe-NDB-SI LHX6-LHX8-GBX1 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPe MEIS2-SOX6 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/GPe_MEIS2-SOX6_GABA.bw",
+    "metadata": {
+      "Sample": "GPe MEIS2-SOX6 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPe MEIS2-SOX6 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPe SOX6-CTXND1 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/GPe_SOX6-CTXND1_GABA.bw",
+    "metadata": {
+      "Sample": "GPe SOX6-CTXND1 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPe SOX6-CTXND1 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPi Core GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/GPi_Core.bw",
+    "metadata": {
+      "Sample": "GPi Core GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPi Core GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPi Shell GABA-Glut 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/GPi_Shell.bw",
+    "metadata": {
+      "Sample": "GPi Shell GABA-Glut",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPi Shell GABA-Glut",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "GPin-BF Cholinergic GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/GPin-BF_Cholinergic_GABA.bw",
+    "metadata": {
+      "Sample": "GPin-BF Cholinergic GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "GPin-BF Cholinergic GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "LAMP5-CXCL14 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/LAMP5-CXCL14_GABA.bw",
+    "metadata": {
+      "Sample": "LAMP5-CXCL14 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "LAMP5-CXCL14 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "LAMP5-LHX6 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/LAMP5-LHX6_GABA.bw",
+    "metadata": {
+      "Sample": "LAMP5-LHX6 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "LAMP5-LHX6 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Microglia 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/Microglia.bw",
+    "metadata": {
+      "Sample": "Microglia",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Microglia",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OB Dopa-GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/OB_Dopa-GABA.bw",
+    "metadata": {
+      "Sample": "OB Dopa-GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "OB Dopa-GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OB FRMD7 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/OB_FRMD7_GABA.bw",
+    "metadata": {
+      "Sample": "OB FRMD7 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "OB FRMD7 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OPC 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/OPC.bw",
+    "metadata": {
+      "Sample": "OPC",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "OPC",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "OT ICj Granule 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/OT_D1_ICj.bw",
+    "metadata": {
+      "Sample": "OT ICj Granule",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "OT ICj Granule",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Oligo PLEKHG1 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/Oligo_PLEKHG1.bw",
+    "metadata": {
+      "Sample": "Oligo PLEKHG1",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Oligo PLEKHG1",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "Pericyte 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/Pericyte.bw",
+    "metadata": {
+      "Sample": "Pericyte",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "Pericyte",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SMC 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/SMC.bw",
+    "metadata": {
+      "Sample": "SMC",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SMC",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN-VTR-HTH GATA3-TCF7L2 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/SN-VTR-HTH_GATA3-TCF7L2_GABA.bw",
+    "metadata": {
+      "Sample": "SN-VTR-HTH GATA3-TCF7L2 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN-VTR-HTH GATA3-TCF7L2 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN-VTR CALB1 Dopa 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/SN-VTR_CALB1_Dopa.bw",
+    "metadata": {
+      "Sample": "SN-VTR CALB1 Dopa",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN-VTR CALB1 Dopa",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN-VTR GAD2 Dopa 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/SN-VTR_GAD2_Dopa.bw",
+    "metadata": {
+      "Sample": "SN-VTR GAD2 Dopa",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN-VTR GAD2 Dopa",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "IP EBF2 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/SN_EBF2_GABA.bw",
+    "metadata": {
+      "Sample": "IP EBF2 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "IP EBF2 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN GATA3-PVALB GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/SN_GATA3-PVALB_GABA.bw",
+    "metadata": {
+      "Sample": "SN GATA3-PVALB GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN GATA3-PVALB GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "IP SEMA5A GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/SN_SEMA5A_GABA.bw",
+    "metadata": {
+      "Sample": "IP SEMA5A GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "IP SEMA5A GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "SN SOX6 Dopa 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/SN_SOX6_Dopa.bw",
+    "metadata": {
+      "Sample": "SN SOX6 Dopa",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "SN SOX6 Dopa",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STH PVALB-PITX2 Glut 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STH_PVALB-PITX2_Glut.bw",
+    "metadata": {
+      "Sample": "STH PVALB-PITX2 Glut",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STH PVALB-PITX2 Glut",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR-BF TAC3-PLPP4-LHX8 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STR-BF_TAC3-PLPP4-LHX8_GABA.bw",
+    "metadata": {
+      "Sample": "STR-BF TAC3-PLPP4-LHX8 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR-BF TAC3-PLPP4-LHX8 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR Cholinergic GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STR_Cholinergic_GABA.bw",
+    "metadata": {
+      "Sample": "STR Cholinergic GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR Cholinergic GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR D1D2 eSPN 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STR_D1D2_Hybrid_MSN.bw",
+    "metadata": {
+      "Sample": "STR D1D2 eSPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR D1D2 eSPN",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR LYPD6-RSPO2 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STR_LYPD6-RSPO2_GABA.bw",
+    "metadata": {
+      "Sample": "STR LYPD6-RSPO2 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR LYPD6-RSPO2 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR SST-ADARB2 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STR_SST-ADARB2_GABA.bw",
+    "metadata": {
+      "Sample": "STR SST-ADARB2 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR SST-ADARB2 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR SST-CHODL GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STR_SST-CHODL_GABA.bw",
+    "metadata": {
+      "Sample": "STR SST-CHODL GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR SST-CHODL GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR SST-RSPO2 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STR_SST-RSPO2_GABA.bw",
+    "metadata": {
+      "Sample": "STR SST-RSPO2 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR SST-RSPO2 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR TAC3-PLPP4 GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STR_TAC3-PLPP4_GABA.bw",
+    "metadata": {
+      "Sample": "STR TAC3-PLPP4 GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR TAC3-PLPP4 GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd Cholinergic GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STRd_Cholinergic_GABA.bw",
+    "metadata": {
+      "Sample": "STRd Cholinergic GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRd Cholinergic GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd D1 Striosome SPN 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STRd_D1_Striosome_MSN.bw",
+    "metadata": {
+      "Sample": "STRd D1 Striosome SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRd D1 Striosome SPN",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRd D2 Matrix SPN 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STRd_D2_Matrix_MSN.bw",
+    "metadata": {
+      "Sample": "STRd D2 Matrix SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRd D2 Matrix SPN",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STR D2 SMYD2-HTR7 SPN 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STRd_D2_StrioMat_Hybrid_MSN.bw",
+    "metadata": {
+      "Sample": "STR D2 SMYD2-HTR7 SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STR D2 SMYD2-HTR7 SPN",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv D1 SPN 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STRv_D1_MSN.bw",
+    "metadata": {
+      "Sample": "STRv D1 SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRv D1 SPN",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv D1 NUDAP eSPN 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STRv_D1_NUDAP_MSN.bw",
+    "metadata": {
+      "Sample": "STRv D1 NUDAP eSPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRv D1 NUDAP eSPN",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "STRv D2 SPN 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/STRv_D2_MSN.bw",
+    "metadata": {
+      "Sample": "STRv D2 SPN",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "STRv D2 SPN",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VIP GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/VIP_GABA.bw",
+    "metadata": {
+      "Sample": "VIP GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "VIP GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VLMC 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/VLMC.bw",
+    "metadata": {
+      "Sample": "VLMC",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "VLMC",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "VTR-HTH Glut 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/VTR-HTH_Glut.bw",
+    "metadata": {
+      "Sample": "VTR-HTH Glut",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "VTR-HTH Glut",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  },
+  {
+    "name": "ZI-HTH GABA 10X Multiome (mCalJa1.2)",
+    "type": "bigwig",
+    "genome": "mCalJa1.2.pat.X",
+    "url": "https://hprc-epigenome.s3.amazonaws.com/bgeb/tracks/tracks/marmoset/ATAC/ZI-HTH_GABA.bw",
+    "metadata": {
+      "Sample": "ZI-HTH GABA",
+      "Assay": "10X Multiome",
+      "Project": "BICAN",
+      "source": "Allen Institute",
+      "modality": "Accessibility",
+      "description": "10X Multiome ATAC-seq",
+      "group": "ZI-HTH GABA",
+      "genome": "mCalJa1.2.pat.X"
+    },
+    "showOnHubLoad": false
+  }
+]
