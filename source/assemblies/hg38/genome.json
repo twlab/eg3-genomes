@@ -1,6 +1,10 @@
 {
   "id": "hg38",
   "name": "hg38",
+  "snpSearch": {
+    "species": "human",
+    "assembly": "GRCh38"
+  },
   "defaultRegion": "chr7:27053397-27373765",
   "twoBitURL": "https://vizhub.wustl.edu/public/hg38/hg38.2bit",
   "defaultTracks": [

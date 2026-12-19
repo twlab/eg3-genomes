@@ -15765,7 +15765,8 @@ var NavigationContext = class _NavigationContext {
       Math.max(0, Math.round(start) - 1),
       Math.round(end)
     );
-    return this.convertGenomeIntervalToBases(locus)[0];
+    const overlap = new FeatureSegment(current).getGenomeOverlap(locus);
+    return overlap ? this.convertFeatureSegmentToContextCoordinates(overlap) : void 0;
   }
   // below is the version from Vincent
   // parse(str: string): OpenInterval {
@@ -17344,7 +17345,8 @@ var HG19 = {
   publicHubList,
   publicHubData,
   annotationTracks: annotationTracks_default,
-  twoBitURL: "https://vizhub.wustl.edu/public/hg19/hg19.2bit"
+  twoBitURL: "https://vizhub.wustl.edu/public/hg19/hg19.2bit",
+  snpSearch: { species: "human", assembly: "GRCh37" }
 };
 var hg19_default = HG19;
 
@@ -24902,6 +24904,7 @@ var HG38 = {
   defaultRegion: defaultRegion2,
   defaultTracks: defaultTracks2,
   twoBitURL: "https://vizhub.wustl.edu/public/hg38/hg38.2bit",
+  snpSearch: { species: "human", assembly: "GRCh38" },
   publicHubData: publicHubData2,
   publicHubList: publicHubList2,
   annotationTracks: annotationTracks_default2
@@ -89064,6 +89067,53 @@ function isSupportedTrackType(type) {
 
 // eg-tracks/src/genome-hub/genome-schema.ts
 var import_ajv = __toESM(require_ajv(), 1);
+
+// eg-tracks/src/genome-hub/chromosomeValidation.ts
+function reserved(key) {
+  return key === "prototype" || key in Object.prototype;
+}
+function validChromosomeName(name) {
+  return typeof name === "string" && !!name && !/[\s:\p{Cc}]/u.test(name) && !reserved(name);
+}
+function validBandRange(start, end, length) {
+  return typeof start === "number" && typeof end === "number" && Number.isSafeInteger(start) && Number.isSafeInteger(end) && start >= 0 && end > start && (length === void 0 || end <= length);
+}
+
+// eg-tracks/src/genome-hub/snpSearch.ts
+var speciesName = /^[a-z][a-z0-9_]*$/;
+var assemblyName = /^[A-Za-z0-9][A-Za-z0-9_.-]*$/;
+var snpSearchSchema = {
+  oneOf: [
+    { const: false },
+    {
+      type: "object",
+      required: ["species", "assembly"],
+      additionalProperties: false,
+      properties: {
+        species: { type: "string", pattern: speciesName.source },
+        assembly: { type: "string", pattern: assemblyName.source }
+      }
+    }
+  ]
+};
+function isSnpSearchConfig(value, id) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return false;
+  const keys = Object.keys(value);
+  if (keys.length !== 2 || !keys.includes("species") || !keys.includes("assembly")) return false;
+  const { species, assembly: assembly2 } = value;
+  if (typeof species !== "string" || !speciesName.test(species) || typeof assembly2 !== "string" || !assemblyName.test(assembly2)) return false;
+  if (id === "hg19" && assembly2 !== "GRCh37") return false;
+  if (id === "hg38" && assembly2 !== "GRCh38") return false;
+  if (assembly2 === "GRCh37" || assembly2 === "GRCh38") {
+    return species === "human" || species === "homo_sapiens";
+  }
+  return true;
+}
+function validSnpSearch(value, id) {
+  return value === void 0 || value === false || isSnpSearchConfig(value, id);
+}
+
+// eg-tracks/src/genome-hub/genome-schema.ts
 var genomeDataSchema = {
   type: "object",
   required: ["id", "chromosomes", "defaultRegion"],
@@ -89083,35 +89133,32 @@ var genomeDataSchema = {
     },
     cytobands: {
       type: "object",
-      patternProperties: {
-        "^chr([0-9]+|[XYM])$": {
-          type: "array",
-          items: {
-            type: "object",
-            required: ["chrom", "chromStart", "chromEnd", "name", "gieStain"],
-            properties: {
-              chrom: { type: "string" },
-              chromStart: { type: "integer", minimum: 0 },
-              chromEnd: { type: "integer", minimum: 1 },
-              name: { type: "string" },
-              gieStain: {
-                type: "string",
-                enum: [
-                  "gneg",
-                  "gpos25",
-                  "gpos50",
-                  "gpos75",
-                  "gpos100",
-                  "acen",
-                  "gvar",
-                  "stalk"
-                ]
-              }
+      additionalProperties: {
+        type: "array",
+        items: {
+          type: "object",
+          required: ["chrom", "chromStart", "chromEnd", "name", "gieStain"],
+          properties: {
+            chrom: { type: "string" },
+            chromStart: { type: "integer", minimum: 0 },
+            chromEnd: { type: "integer", minimum: 1 },
+            name: { type: "string" },
+            gieStain: {
+              type: "string",
+              enum: [
+                "gneg",
+                "gpos25",
+                "gpos50",
+                "gpos75",
+                "gpos100",
+                "acen",
+                "gvar",
+                "stalk"
+              ]
             }
           }
         }
-      },
-      additionalProperties: false
+      }
     },
     defaultRegion: { type: "string" },
     defaultTracks: {
@@ -89171,19 +89218,58 @@ var genomeDataSchema = {
         Mappability: { type: "array" }
       }
     },
-    twoBitURL: { type: "string" }
+    twoBitURL: { type: "string" },
+    snpSearch: snpSearchSchema
   },
   additionalProperties: false
 };
+function chromosomeError({ chromosomes, cytobands }) {
+  const lengths = /* @__PURE__ */ new Map();
+  for (const [i, { name, length }] of chromosomes.entries()) {
+    if (!validChromosomeName(name) || lengths.has(name)) {
+      return { instancePath: `/chromosomes/${i}/name`, message: "Invalid or duplicate chromosome name" };
+    }
+    lengths.set(name, length);
+  }
+  for (const chrom of Object.keys(cytobands ?? {})) {
+    const path = "/cytobands/" + chrom.replace(/~/g, "~0").replace(/\//g, "~1");
+    const length = lengths.get(chrom);
+    if (length === void 0) {
+      return { instancePath: path, message: "Cytoband key must match a declared chromosome" };
+    }
+    for (const [i, band] of cytobands[chrom].entries()) {
+      if (band.chrom !== chrom) {
+        return { instancePath: `${path}/${i}/chrom`, message: "Must match the cytoband key" };
+      }
+      if (!validBandRange(band.chromStart, band.chromEnd, length)) {
+        return { instancePath: `${path}/${i}`, message: "Expected 0 \u2264 chromStart < chromEnd \u2264 chromosome length" };
+      }
+    }
+  }
+}
 function validateGenomeData(data) {
   const ajv = new import_ajv.default({ allErrors: true });
   const validate2 = ajv.compile(genomeDataSchema);
   const items = Array.isArray(data) ? data : [data];
   const allErrors = [];
   items.forEach((item, i) => {
-    const valid = validate2(item);
-    if (!valid) {
-      const prefixed = (validate2.errors || []).map((e) => ({
+    validate2(item);
+    const errors = [...validate2.errors ?? []];
+    if (errors.every((e) => e.keyword === "additionalProperties")) {
+      const error = chromosomeError(item);
+      if (error) errors.push({ ...error, keyword: "chromosomes", schemaPath: "#/properties/chromosomes", params: {} });
+      if (!validSnpSearch(item.snpSearch, item.id)) {
+        errors.push({
+          keyword: "snpSearch",
+          schemaPath: "#/properties/snpSearch",
+          params: {},
+          instancePath: "/snpSearch",
+          message: "SNP search must match the species and assembly"
+        });
+      }
+    }
+    if (errors.length) {
+      const prefixed = errors.map((e) => ({
         ...e,
         instancePath: items.length > 1 ? `[${i}]${e.instancePath}` : e.instancePath
       }));
@@ -89217,7 +89303,8 @@ var GenomeSerializer = class {
       publicHubList: genomeConfig.publicHubList,
       publicHubData: genomeConfig.publicHubData,
       annotationTracks: genomeConfig.annotationTracks,
-      twoBitURL: genomeConfig.twoBitURL || ""
+      twoBitURL: genomeConfig.twoBitURL || "",
+      snpSearch: genomeConfig.snpSearch
     };
     return serialized;
   }
@@ -89240,7 +89327,9 @@ var GenomeSerializer = class {
       publicHubList: object2.publicHubList ?? [],
       publicHubData: object2.publicHubData ?? [],
       annotationTracks: object2.annotationTracks ?? [],
-      twoBitURL: object2.twoBitURL ?? ""
+      twoBitURL: object2.twoBitURL ?? "",
+      // Older local uploads could contain unchecked extra fields.
+      snpSearch: validSnpSearch(object2.snpSearch, object2.id) ? object2.snpSearch : void 0
     };
   }
   static validateGenomeObject(object2) {
@@ -89251,9 +89340,6 @@ var GenomeSerializer = class {
 // eg-tracks/src/genome-hub/SiteGenome.ts
 function record(value) {
   return typeof value === "object" && value !== null && !Array.isArray(value);
-}
-function reserved(key) {
-  return key === "prototype" || key in Object.prototype;
 }
 function isSiteAssemblyId(value) {
   return typeof value === "string" && /^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$/.test(value) && value !== "index" && !reserved(value);
@@ -89324,7 +89410,7 @@ function chromosomeLengths(input, bundled) {
   for (const [i, chromosome] of input.entries()) {
     if (!record(chromosome)) throw new Error("Invalid chromosome");
     const { name, length } = chromosome;
-    if (typeof name !== "string" || !name || /[\s:\p{Cc}]/u.test(name) || reserved(name) || lengths.has(name) || typeof length !== "number" || !Number.isSafeInteger(length) || length <= 0) {
+    if (!validChromosomeName(name) || lengths.has(name) || typeof length !== "number" || !Number.isSafeInteger(length) || length <= 0) {
       throw new Error("Invalid chromosome name or length");
     }
     if (original && (name !== original[i].getName() || length !== Number(original[i].getLength()))) {
@@ -89340,7 +89426,7 @@ function validBands(cytobands, lengths, bundled) {
   return record(cytobands) && Object.entries(cytobands).every(([chrom, bands]) => {
     const length = lengths.get(chrom);
     if (!length && !bundled?.cytobands?.[chrom]) return false;
-    return Array.isArray(bands) && bands.every((band) => record(band) && band.chrom === chrom && typeof band.gieStain === "string" && typeof band.name === "string" && typeof band.chromStart === "number" && typeof band.chromEnd === "number" && Number.isSafeInteger(band.chromStart) && Number.isSafeInteger(band.chromEnd) && band.chromStart >= 0 && band.chromEnd > band.chromStart && (!length || band.chromEnd <= length));
+    return Array.isArray(bands) && bands.every((band) => record(band) && band.chrom === chrom && typeof band.gieStain === "string" && typeof band.name === "string" && validBandRange(band.chromStart, band.chromEnd, length));
   });
 }
 function validate(input, bundled) {
@@ -89378,12 +89464,14 @@ function parseSiteGenome(input, expected) {
     name: id
   };
   validate(data, bundled);
+  if (!validSnpSearch(data.snpSearch, id)) throw new Error("Invalid snpSearch for this assembly");
   const config = GenomeSerializer.deserialize(data);
+  if (bundled && data.snpSearch === void 0) config.snpSearch = bundled.snpSearch;
   if (!config.navContext.parse(config.defaultRegion)) throw new Error("Unusable default region");
   return config;
 }
 
-// eg-browser/src/lib/genomeHubIndex.ts
+// eg-tracks/src/genome-hub/catalog.ts
 function object(value) {
   return value !== null && typeof value === "object" && !Array.isArray(value);
 }
@@ -89410,13 +89498,14 @@ function readSpecies(input, seen, legacy) {
   }
   return { name, scientificName, logoUrl, color, assemblies };
 }
-function parseGenomeIndex(index) {
+function parseGenomeIndex(index, legacyCollections) {
   if (!object(index)) throw new Error("Missing genome catalog");
   const legacy = index.schemaVersion === 1;
   let hubs;
   if (legacy) {
+    if (!legacyCollections) throw new Error("Expected a version 2 genome catalog");
     const groups = index.collections;
-    const keys = Object.keys(allDefaultGenomeCollections);
+    const keys = Object.keys(legacyCollections);
     if (!object(groups) || Object.keys(groups).length !== keys.length) {
       throw new Error("Missing collections");
     }
@@ -89441,8 +89530,8 @@ function parseGenomeIndex(index) {
       ids.add(id);
     }
   }
-  if (legacy) {
-    const expected = Object.values(allDefaultGenomeCollections).flatMap(
+  if (legacy && legacyCollections) {
+    const expected = Object.values(legacyCollections).flatMap(
       (group) => group.flatMap((species) => species.assemblies)
     );
     if (expected.length !== ids.size || !expected.every((id) => ids.has(id))) {
@@ -89455,6 +89544,11 @@ function parseGenomeIndex(index) {
   }
   return { collections, labels, defaultHubId, ids };
 }
+
+// eg-browser/src/lib/genomeHubIndex.ts
+function parseGenomeIndex2(index) {
+  return parseGenomeIndex(index, allDefaultGenomeCollections);
+}
 function builtInGenomeHubs() {
   const hubs = [
     { id: "default", label: "Tree of Life", species: allDefaultGenomeCollections.Tree_of_Life },
@@ -89466,7 +89560,7 @@ function builtInGenomeHubs() {
 // scripts/genomehub/catalog.mjs
 var builtins = new Map(allGenomes.map((g2) => [g2.genome.getName(), g2]));
 var limit = 8 * 1024 * 1024;
-var genomeFields = ["id", "name", "defaultRegion", "twoBitURL", "defaultTracks"];
+var genomeFields = ["id", "name", "defaultRegion", "twoBitURL", "snpSearch", "defaultTracks"];
 function info(path) {
   const stat = (0, import_node_fs.lstatSync)(path, { throwIfNoEntry: false });
   if (stat?.isSymbolicLink()) throw new Error(path + ": unexpected symbolic link");
@@ -89524,7 +89618,7 @@ function sourceIndex(root) {
     bytes += Buffer.byteLength(JSON.stringify(hub2));
     if (bytes > limit) throw new Error("Combined picker index exceeds 8 MiB");
     try {
-      parseGenomeIndex({ schemaVersion: 2, hubs: [hub2] });
+      parseGenomeIndex2({ schemaVersion: 2, hubs: [hub2] });
     } catch (error) {
       throw new Error(file + ": " + error.message);
     }
@@ -89575,7 +89669,7 @@ function stageChange(out, stage, name, data, text, changes) {
   const previous = read((0, import_node_path.join)(out, name), true);
   if (previous !== void 0) {
     if (name === "index.json") {
-      parseGenomeIndex(previous);
+      parseGenomeIndex2(previous);
     } else {
       const old = previous?.chromosomes;
       if (previous?.id !== data.id || !Array.isArray(old) || old.length !== data.chromosomes.length || old.some((c, i) => c.name !== data.chromosomes[i].name || c.length !== data.chromosomes[i].length)) {
@@ -89590,7 +89684,7 @@ function stageChange(out, stage, name, data, text, changes) {
 function processCatalog(command, root, out, stage) {
   const fromSource = command === "check" || command === "build";
   const index = fromSource ? sourceIndex(root) : read((0, import_node_path.join)(root, "index.json"));
-  const parsed = parseGenomeIndex(index);
+  const parsed = parseGenomeIndex2(index);
   const indexText = encode(index, "index.json");
   if (command !== "verify") uniqueNames(parsed.ids);
   const changes = [];
@@ -89699,7 +89793,7 @@ async function appendToHub(source, hubId, label2, requests2, load) {
         bySpecies.set(entry.scientificName, entry);
       }
     }
-    const parsed = parseGenomeIndex(index);
+    const parsed = parseGenomeIndex2(index);
     encode(index, "index.json");
     splitIndex(stage, index, parsed);
     if (!existing) {
@@ -90060,6 +90154,7 @@ function exportGenomes(out) {
       name: data.name,
       defaultRegion: data.defaultRegion,
       twoBitURL: data.twoBitURL,
+      snpSearch: data.snpSearch,
       defaultTracks: data.defaultTracks,
       annotationTracks: data.annotationTracks,
       publicHubList: data.publicHubList,
@@ -90089,7 +90184,7 @@ function exportGenomes(out) {
     ]);
   }
   const index = builtInGenomeHubs();
-  const { ids } = parseGenomeIndex(index);
+  const { ids } = parseGenomeIndex2(index);
   import_strict.default.deepEqual([...ids].sort(), [...files.keys()].sort());
   (0, import_node_fs3.mkdirSync)(out);
   for (const [id, text] of files) (0, import_node_fs3.writeFileSync)((0, import_node_path3.join)(out, id + ".json"), text, { flag: "wx" });
