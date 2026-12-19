@@ -13,13 +13,26 @@ This repository is the editable source for the [WashU Epigenome Browser](https:/
 | --- | --- |
 | [source/index.json](source/index.json) | Hub order and the initially selected hub |
 | [source/hubs/](source/hubs) | Species, assembly IDs, display names and logos in each hub |
-| `source/assemblies/<ID>/genome.json` | Initial position, default tracks and sequence URL |
+| `source/assemblies/<ID>/genome.json` | Initial position, default tracks, sequence URL and SNP search |
 | `annotationTracks.json` | Annotation menus, gene search and track options |
 | `publicHubs.json` | Public data hubs |
 | `cytobands.json` | Ideogram bands |
 | `chromosomes.json` | Contig names, lengths and order |
 
 Keep assembly IDs stable for existing links and saved sessions. Give a new coordinate system its own ID. A single assembly can appear in multiple hubs. Add a species to a hub and its assembly directory in the same change. Keep credentials, signed URLs and private datasets out of this public repository.
+
+## Configure SNP search
+
+Edit the top-level `snpSearch` field in [hg38/genome.json](source/assemblies/hg38/genome.json) or [hg19/genome.json](source/assemblies/hg19/genome.json). EG3 reads this setting in **Find a region**. Set it to `false` to hide the field, including on hg19 and hg38. Omitting it keeps the built-in defaults on those two assemblies for older catalogs.
+
+| Assembly | Value of `snpSearch` | Location for `rs7412` |
+| --- | --- | --- |
+| hg38 | `{"species":"human","assembly":"GRCh38"}` | `chr19:44908822-44908822` |
+| hg19 | `{"species":"human","assembly":"GRCh37"}` | `chr19:45412079-45412079` |
+
+On other assemblies, leave the field out unless you have verified the species and assembly against a known [Ensembl variation](https://rest.ensembl.org/documentation/info/variation_id). Check the exact `assembly_name` of the matching location. For example, a human T2T assembly has different coordinates from GRCh38. EG3 selects the [GRCh37 server](https://grch37.rest.ensembl.org/documentation/info/variation_id) automatically for GRCh37. Only the species and assembly belong in the setting.
+
+After publication, reload a browser that supports this setting and test a known ID on the updated assembly. The change is independent of the SNP display track.
 
 ## Build or import locally
 

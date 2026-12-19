@@ -1,6 +1,10 @@
 {
   "id": "hg19",
   "name": "hg19",
+  "snpSearch": {
+    "species": "human",
+    "assembly": "GRCh37"
+  },
   "defaultRegion": "chr7:27053397-27373765",
   "twoBitURL": "https://vizhub.wustl.edu/public/hg19/hg19.2bit",
   "defaultTracks": [
