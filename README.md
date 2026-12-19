@@ -7,7 +7,7 @@ This repository is the editable source for the [WashU Epigenome Browser](https:/
 1. Open [source/assemblies](source/assemblies) and choose an assembly, for example [hg38](source/assemblies/hg38).
 2. Select the JSON file to edit, click the pencil and make a change. To update a gene release, edit [annotationTracks.json](source/assemblies/hg38/annotationTracks.json). If the old track also opens by default, update [genome.json](source/assemblies/hg38/genome.json) as well.
 3. Commit the change on a new branch and open a pull request. Review the **Build GenomeHub catalog** check. Its summary lists changed files. Ask a maintainer to check the linked track data before merging.
-4. After the merge, open [Actions](https://github.com/twlab/eg3-genomes/actions/workflows/build.yml), select the successful run for the merged commit and download **eg3-genomes**. The ZIP contains the complete catalog. A maintainer publishes the changes separately.
+4. Merge the PR. GitHub Actions automatically publishes changed JSON files to S3. Open [Actions](https://github.com/twlab/eg3-genomes/actions/workflows/build.yml), select the **main** run for the merged commit, and check **S3 publication**. You can also download the full **eg3-genomes** ZIP there.
 
 | Editable file | What to change |
 | --- | --- |
@@ -40,14 +40,13 @@ node tools/build.mjs
 
 For a batch, substitute a TSV like [genark-pilot.tsv](tools/genark-pilot.tsv) for the accession. Imports preserve existing entries. The first available gene model opens by default in the order RefSeq, GenBank, Ensembl and Augustus. The browser reads linked UCSC files directly. Search requires compatible indexes. See the [GenomeHub guide](https://github.com/twlab/eg3/blob/main/docs/docs/genomehub.md).
 
-## Publish and roll back
+## Automatic publishing
 
-GitHub builds and S3 publishing are separate. This workflow has read-only repository permissions and no AWS credentials. A merge creates a downloadable build. It does not update S3.
+The [workflow](.github/workflows/build.yml) checks pull requests offline. After a merge or other push to `main`, it compares the validated build with the entire public catalog. It uploads only changed files, verifies public reads and publishes the index last if needed. A change to hg38 alone usually updates just [hg38.json](https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/hg38.json).
 
-1. Confirm which commit was last published. If multiple merges are pending, compare the full new catalog against the live files. The Actions summary covers one change at a time. Save the previous build for rollback.
-2. From the extracted artifact, upload only the new or changed assembly JSON files to `s3://washu-track-host/public/eg3/genomes/`. Keep filename case. Use `Content-Type: application/json` and `Cache-Control: no-cache`. Do not add an extra folder, change bucket permissions or remove older files.
-3. Confirm the public files return the expected data and support CORS from the browser origin. Upload `index.json` last if changed. Check a built-in genome and a GenArk-only ID such as `GCA_030020305.1` in a fresh tab. Cloud uploads can incur charges.
-4. Record the published commit with a Git tag after verification. For rollback, rebuild the prior published commit, restore the affected definitions and prior index, and reconcile the source with a revert PR. Preserve files referenced by older links.
+Edit `source/` here and let GitHub handle publication. No AWS account or browser rebuild is needed for a catalog edit. See the [publishing guide](docs/publishing.md) for the workflow, permissions, dry run, retry, pause and rollback instructions.
+
+## Use the catalog in EG3
 
 To connect a mirror, add the following setting to its existing `config.json`, preserving other settings.
 
