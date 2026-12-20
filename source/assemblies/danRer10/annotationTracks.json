@@ -8,6 +8,31 @@
   ],
   "Genes": [
     {
+      "type": "refbed",
+      "name": "refGene_refBed",
+      "label": "RefSeq (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/danRer10/genes/r1/refGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/danRer10/genes/r1/refGene.refbed.gz.names.tsv.gz"
+      }
+    },
+    {
+      "type": "refbed",
+      "name": "Ensembl_GRCz10_91_refBed",
+      "label": "Ensembl 91 (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/danRer10/genes/r1/Ensembl_GRCz10_91.refbed.gz",
+      "options": {
+        "categoryColors": {
+          "coding": "rgb(0,60,179)",
+          "nonCoding": "rgb(0,128,0)",
+          "pseudogene": "rgb(230,0,172)",
+          "problem": "rgb(255,0,0)",
+          "polyA": "rgb(0,0,51)"
+        },
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/danRer10/genes/r1/Ensembl_GRCz10_91.refbed.gz.names.tsv.gz"
+      }
+    },
+    {
       "name": "refGene",
       "label": "RefSeq genes",
       "filetype": "geneAnnotation"
