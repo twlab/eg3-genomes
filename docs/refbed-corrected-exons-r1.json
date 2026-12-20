@@ -1,0 +1,314 @@
+{
+  "builder": "tools/rebuild_exons.py",
+  "option": "--catalog-search-only",
+  "endpoint": "https://lambda.epigenomegateway.org/v3/{assembly}/genes/{collection}/queryRegion",
+  "fields": [
+    "chrom",
+    "txStart",
+    "txEnd",
+    "cdsStart",
+    "cdsEnd",
+    "strand",
+    "name",
+    "id",
+    "transcriptionClass",
+    "exonStarts",
+    "exonEnds",
+    "description"
+  ],
+  "method": "Check legacy identity and coverage using regional service reads. Count spanning transcripts once at their start. Compare corrected rows to a separate reconstruction from the original GFF3, preserving duplicates and verifying metadata against the historical template. Hash sorted tuples encoded as tab-separated UTF-8 with LF endings. Missing service descriptions on CHM13 are empty.",
+  "scope": "Exact matches refer to the independently corrected rows, not to legacy geometry. CHM13 uses the CAT subset only. Chicken uses the historical Ensembl release 107 mRNA set on listed chromosomes. TAIR10 uses the historical 35,386 mRNAs with catalog organelle names.",
+  "assemblies": 4,
+  "fileCount": 12,
+  "rows": 352736,
+  "searchRows": 352736,
+  "extraRows": 0,
+  "windows": 252,
+  "matchingRecords": 352736,
+  "exampleFields": [
+    "search term",
+    "transcript ID",
+    "displayed interval (1-based, inclusive)"
+  ],
+  "legacyServiceRows": 346854,
+  "restoredRows": 5882,
+  "rebuildToolSha256": "c8876017f3fd858b2f9b25c10fbff2660476919babeb52d32ee505892b6e6c1c",
+  "collections": [
+    {
+      "assembly": "t2t-chm13-v1.1",
+      "collection": "genes",
+      "default": true,
+      "source": "chm13.draft_v1.1.gene_annotation.v4.gff3.gz",
+      "sourceUrl": "https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/CHM13/assemblies/annotation/chm13.draft_v1.1.gene_annotation.v4.gff3.gz",
+      "sourceSha256": "e85c6303fdc6ca2adf32204120fa8fbcc23b81a8783cadd24839c5d22ce66e1e",
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/t2t-chm13-v1.1/genes/r1/genes.refbed.gz",
+      "example": [
+        "TP53",
+        "CHM13_T0088755",
+        "chr17:7565929-7580699"
+      ],
+      "chromosomes": 24,
+      "chromosomesSha256": "27586f7e3ef6314f240de8b57a28b3ff42bc3b4547d49a748dfb6e5160d4c302",
+      "windows": 129,
+      "firstRead": "2026-12-20T05:24:33+00:00",
+      "lastRead": "2026-12-20T05:25:50+00:00",
+      "rows": 229154,
+      "searchRows": 229154,
+      "extraRows": 0,
+      "loci": 61039,
+      "legacyServiceRows": 229154,
+      "restoredByChromosome": {},
+      "changedRowsByField": {
+        "cdsStart": 209447,
+        "cdsEnd": 81179,
+        "exonStarts": 100367,
+        "exonEnds": 100367
+      },
+      "matchingRecords": 229154,
+      "exactMatches": 229154,
+      "symbolHits": 229154,
+      "transcriptHits": 229154,
+      "exonShapeChecks": 229154,
+      "legacyServiceRowsSha256": "b4737e945f90c6933f44f4458439ae4c62eee40a222487cc55d7efb4aa019257",
+      "templateRowsSha256": "b4737e945f90c6933f44f4458439ae4c62eee40a222487cc55d7efb4aa019257",
+      "allRowsSha256": "51e3c284bd81f6eadbccc568e40f87c795f772a1aa53c66d648b3bc350bc23d1",
+      "files": [
+        {
+          "bytes": 8038067,
+          "file": "genes.refbed.gz",
+          "sha256": "68d331a50b70438e9dbc87a8c2d430f1dcb95d0fb2d7b23012f5bddaaccb942f"
+        },
+        {
+          "bytes": 186485,
+          "file": "genes.refbed.gz.tbi",
+          "sha256": "96c16a0baf9e8246cb6a0a1992cb3f7fa82458638045cc136b76b99dd3b8acab"
+        },
+        {
+          "bytes": 1479368,
+          "file": "genes.refbed.gz.names.tsv.gz",
+          "sha256": "1f5b9f21f53992900283dadbbf5243e45731e994b295ccd872379c2a26dff5de"
+        }
+      ]
+    },
+    {
+      "assembly": "GRCg7b",
+      "collection": "gene",
+      "default": true,
+      "source": "Gallus_gallus.bGalGal1.mat.broiler.GRCg7b.107.gff3.gz",
+      "sourceUrl": "https://ftp.ensembl.org/pub/release-107/gff3/gallus_gallus/Gallus_gallus.bGalGal1.mat.broiler.GRCg7b.107.gff3.gz",
+      "sourceSha256": "d388805ae6a96bef7709c39c1ee93d39396248071ac87a919b23280c9e2161c3",
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/GRCg7b/genes/r1/gene.refbed.gz",
+      "example": [
+        "ENSGALG00010006633",
+        "ENSGALT00010015874",
+        "1:1557860-1582308"
+      ],
+      "chromosomes": 42,
+      "chromosomesSha256": "2177d3935df60b40fa831ada447e48d7088106d34edeecea7cfb80366a91ab96",
+      "windows": 51,
+      "firstRead": "2026-12-20T05:24:33+00:00",
+      "lastRead": "2026-12-20T05:25:07+00:00",
+      "rows": 44314,
+      "searchRows": 44314,
+      "extraRows": 0,
+      "loci": 16715,
+      "legacyServiceRows": 44314,
+      "restoredByChromosome": {},
+      "changedRowsByField": {
+        "txEnd": 44314,
+        "cdsStart": 41770,
+        "exonStarts": 41985,
+        "exonEnds": 44314,
+        "cdsEnd": 12454
+      },
+      "matchingRecords": 44314,
+      "exactMatches": 44314,
+      "symbolHits": 44314,
+      "transcriptHits": 44314,
+      "exonShapeChecks": 44314,
+      "legacyServiceRowsSha256": "e6b129b393058d1069ca27d1a27dab3b569db823ecd0d2a0515b2979842a9aa9",
+      "templateRowsSha256": "e6b129b393058d1069ca27d1a27dab3b569db823ecd0d2a0515b2979842a9aa9",
+      "allRowsSha256": "821c0294b50e0fa553a96360e60aec2b8adbe93bc565cd08215a45d16488f2b1",
+      "files": [
+        {
+          "bytes": 3263951,
+          "file": "gene.refbed.gz",
+          "sha256": "96b244fe0cc1f30e560e4babd982ff5cd6830a725041ec1c3a06639d053985ca"
+        },
+        {
+          "bytes": 54864,
+          "file": "gene.refbed.gz.tbi",
+          "sha256": "4c366b9245a779add437881a197595a6dae41d051773b01cf6610830ff385c66"
+        },
+        {
+          "bytes": 351332,
+          "file": "gene.refbed.gz.names.tsv.gz",
+          "sha256": "b2aa05d98145d531ace3eff7f7c9c58a417d3b42a65e083d84067f1da4dc7e98"
+        }
+      ]
+    },
+    {
+      "assembly": "GRCg7w",
+      "collection": "gene",
+      "default": true,
+      "source": "Gallus_gallus_gca016700215v2.bGalGal1.pat.whiteleghornlayer.GRCg7w.107.gff3.gz",
+      "sourceUrl": "https://ftp.ensembl.org/pub/release-107/gff3/gallus_gallus_gca016700215v2/Gallus_gallus_gca016700215v2.bGalGal1.pat.whiteleghornlayer.GRCg7w.107.gff3.gz",
+      "sourceSha256": "93c789278fca37a9caca03009973471504e0ecba3274f3038166f250162bd642",
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/GRCg7w/genes/r1/gene.refbed.gz",
+      "example": [
+        "ENSGALG00015005699",
+        "ENSGALT00015013399",
+        "1:1564230-1588671"
+      ],
+      "chromosomes": 41,
+      "chromosomesSha256": "567c1afd396e3ae5289fa79298bfdc937c308bbab4cd5e4772430d9de505b3d3",
+      "windows": 50,
+      "firstRead": "2026-12-20T05:24:33+00:00",
+      "lastRead": "2026-12-20T05:25:05+00:00",
+      "rows": 43882,
+      "searchRows": 43882,
+      "extraRows": 0,
+      "loci": 16454,
+      "legacyServiceRows": 38000,
+      "restoredByChromosome": {
+        "7": 633,
+        "8": 1535,
+        "9": 1293,
+        "W": 264,
+        "Z": 2157
+      },
+      "changedRowsByField": {
+        "txEnd": 43882,
+        "cdsStart": 41393,
+        "exonStarts": 41624,
+        "exonEnds": 43882,
+        "cdsEnd": 12329
+      },
+      "matchingRecords": 43882,
+      "exactMatches": 43882,
+      "symbolHits": 43882,
+      "transcriptHits": 43882,
+      "exonShapeChecks": 43882,
+      "legacyServiceRowsSha256": "47d0ecd934410ae043b9b7c2377f06c3e29312da599a94c1d005fe9406377a3d",
+      "templateRowsSha256": "cf874b8026db7613ecc03222a0369a597df118abe0aec8481b875d8099f17a00",
+      "allRowsSha256": "00591d904096ce098a2a9d8783bb40da2890ede5303c2771e1ac26ddc04c9876",
+      "files": [
+        {
+          "bytes": 3168976,
+          "file": "gene.refbed.gz",
+          "sha256": "7ca725bcfafa4c953d69bb22712bd4fb3ed45692615aa16024641fcdf1351a1d"
+        },
+        {
+          "bytes": 54578,
+          "file": "gene.refbed.gz.tbi",
+          "sha256": "d1a0f81d9cef7bf0b2a1f9cc2f03460c2f80af45519afed37941c297cdc016c5"
+        },
+        {
+          "bytes": 345980,
+          "file": "gene.refbed.gz.names.tsv.gz",
+          "sha256": "df53beada1f76df06f94be49c1d72fa0c74ecd0b06c49cba69117feb30fdbddf"
+        }
+      ],
+      "additionalExamples": [
+        [
+          "ENSGALG00015008897",
+          "ENSGALT00015021446",
+          "8:61845-66266"
+        ]
+      ]
+    },
+    {
+      "assembly": "araTha1",
+      "collection": "gene",
+      "default": true,
+      "source": "TAIR10_GFF3_genes.gff",
+      "sourceUrl": "https://www.arabidopsis.org/api/download-files/download?filePath=Genes%2FTAIR10_genome_release%2FTAIR10_gff3%2FTAIR10_GFF3_genes.gff",
+      "sourceSha256": "2fbeeb5e7a77296f3be51ec7f1cb7d790906a4e401d936fc85596da7b8c358be",
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/araTha1/genes/r1/gene.refbed.gz",
+      "example": [
+        "ARV1",
+        "AT1G01020.1",
+        "chr1:5928-8737"
+      ],
+      "chromosomes": 7,
+      "chromosomesSha256": "c14e63b673bb0beca19084e4b462e7f2be8e88df94bfcdcc84dacf09df337b1f",
+      "windows": 22,
+      "firstRead": "2026-12-20T05:24:33+00:00",
+      "lastRead": "2026-12-20T05:24:49+00:00",
+      "rows": 35386,
+      "searchRows": 35386,
+      "extraRows": 0,
+      "loci": 27416,
+      "legacyServiceRows": 35386,
+      "restoredByChromosome": {},
+      "changedRowsByField": {
+        "txStart": 35386,
+        "cdsStart": 35386,
+        "exonStarts": 35386,
+        "exonEnds": 30372,
+        "chrom": 210
+      },
+      "matchingRecords": 35386,
+      "exactMatches": 35386,
+      "symbolHits": 35386,
+      "transcriptHits": 35386,
+      "exonShapeChecks": 35386,
+      "legacyServiceRowsSha256": "dc4a6cb6e483122399df573ce1ff7b1d73223ba2431523b46f130939f64c18f6",
+      "templateRowsSha256": "dc4a6cb6e483122399df573ce1ff7b1d73223ba2431523b46f130939f64c18f6",
+      "allRowsSha256": "5cf6af622e9cd284408deac69e82a6e7826af903321e6163876f050a311f7463",
+      "files": [
+        {
+          "bytes": 2077977,
+          "file": "gene.refbed.gz",
+          "sha256": "329dd69b22f4b5ef2b6bb6d8e28bd4ef0de64aa10c2062b7345d0439473c94e9"
+        },
+        {
+          "bytes": 21294,
+          "file": "gene.refbed.gz.tbi",
+          "sha256": "081e4bf2d6635d2eb8cad0be096cf209c6763c6bd244fafd8ea3a570e9146838"
+        },
+        {
+          "bytes": 437649,
+          "file": "gene.refbed.gz.names.tsv.gz",
+          "sha256": "310089086baf49d96e3dd14cb10b105555407ea6c2749feee1380b6bb7957eed"
+        }
+      ],
+      "additionalExamples": [
+        [
+          "AT4G32470",
+          "AT4G32470.2",
+          "chr4:15669219-15671194"
+        ],
+        [
+          "PSBA",
+          "ATCG00020.1",
+          "chrCp:383-1444"
+        ],
+        [
+          "COX1",
+          "ATMG01360.1",
+          "chrMt:349830-351413"
+        ]
+      ],
+      "organelleChecks": {
+        "browser": "https://vizhub.wustl.edu/public/araTha1/araTha1.2bit",
+        "sequences": [
+          {
+            "from": "chrc",
+            "to": "chrCp",
+            "bases": 154478,
+            "uppercaseSha256": "56e0a1bea23c5caf180a4df1488142de09c6146031a82d3c2555bdc52ac31640",
+            "fasta": "https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-59/fasta/arabidopsis_thaliana/dna/Arabidopsis_thaliana.TAIR10.dna.chromosome.Pt.fa.gz"
+          },
+          {
+            "from": "chrm",
+            "to": "chrMt",
+            "bases": 366924,
+            "uppercaseSha256": "fc38fe23e0059d17f7017cbc2b406b4afbbbfda33770179e07665778ab4a2d85",
+            "fasta": "https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-59/fasta/arabidopsis_thaliana/dna/Arabidopsis_thaliana.TAIR10.dna.chromosome.Mt.fa.gz"
+          }
+        ]
+      }
+    }
+  ]
+}

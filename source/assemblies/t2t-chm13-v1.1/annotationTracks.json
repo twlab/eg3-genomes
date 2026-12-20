@@ -8,6 +8,16 @@
   ],
   "Genes": [
     {
+      "type": "refbed",
+      "name": "genes_refBed",
+      "label": "CAT v4 (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/t2t-chm13-v1.1/genes/r1/genes.refbed.gz",
+      "options": {
+        "maxRows": 10,
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/t2t-chm13-v1.1/genes/r1/genes.refbed.gz.names.tsv.gz"
+      }
+    },
+    {
       "name": "genes",
       "label": "genes from CAT and Liftoff",
       "filetype": "geneAnnotation"

@@ -49,7 +49,7 @@ Across 48 assemblies, 67 distinct assembly and collection pairs use the referenc
 
 ### Published collections and compatibility
 
-The [release notes and search examples](refbed-releases.md) cover successive migrations from the service to indexed files. They include [primates and livestock](refbed-primates-livestock.md), [frog and zebrafish](refbed-releases.md#frog-and-zebrafish), [dog, rat and fly](refbed-releases.md#dog-rat-and-fly) and [human assemblies](refbed-releases.md#human-assemblies). The current defaults open 12 service collections across 12 assemblies.
+The [release notes and search examples](refbed-releases.md) cover successive migrations from the service to indexed files. They include [primates and livestock](refbed-primates-livestock.md), [frog and zebrafish](refbed-releases.md#frog-and-zebrafish), [dog, rat and fly](refbed-releases.md#dog-rat-and-fly), [human assemblies](refbed-releases.md#human-assemblies) and [corrected exon models](refbed-releases.md#corrected-exon-models). The current defaults open eight service collections across eight assemblies.
 
 For assemblies with unplaced scaffolds, see [how to limit autocomplete to configured chromosomes](refbed-releases.md#why-some-rows-are-outside-search). The audit recognizes the historical service target `Creinhardtii506` only for `Creinhardtii5.6`. A file pointing to a different assembly is still flagged.
 
