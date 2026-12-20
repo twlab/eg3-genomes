@@ -23,6 +23,10 @@ This repository is the editable source for the [WashU Epigenome Browser](https:/
 
 Keep assembly IDs stable for existing links and saved sessions. Give a new coordinate system its own ID. A single assembly can appear in multiple hubs. Add a species to a hub and its assembly directory in the same change. Keep credentials, signed URLs and private datasets out of this public repository.
 
+## Review gene annotations
+
+The build summary counts assemblies with reference search, file search, or both. The [gene annotation audit](docs/gene-annotations.md) shows how to list each assembly’s default tracks and search sources, check for mismatches, and pilot a new release while keeping saved views usable.
+
 ## Explore UCSC GenArk
 
 [The GenArk hub](source/hubs/genark.json) has `"ucscGenArk": true`. In compatible EG3 versions, **Explore UCSC GenArk** opens the [UCSC directory](https://hgdownload.soe.ucsc.edu/hubs/) on demand. Users can search locally by common or scientific name, assembly name or accession, then filter by group. For example, search for `giant panda`, select **Mammals** and open `GCF_002007445.2`.
