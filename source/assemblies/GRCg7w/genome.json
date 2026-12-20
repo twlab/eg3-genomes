@@ -9,9 +9,13 @@
       "type": "ruler"
     },
     {
-      "name": "gene",
-      "genome": "GRCg7w",
-      "type": "geneannotation"
+      "type": "refbed",
+      "name": "gene_refBed",
+      "label": "Ensembl 107 (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/GRCg7w/genes/r1/gene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/GRCg7w/genes/r1/gene.refbed.gz.names.tsv.gz"
+      }
     }
   ]
 }

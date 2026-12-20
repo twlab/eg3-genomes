@@ -5,10 +5,13 @@
   "twoBitURL": "https://vizhub.wustl.edu/public/araTha1/araTha1.2bit",
   "defaultTracks": [
     {
-      "name": "gene",
-      "genome": "araTha1",
-      "type": "geneannotation",
-      "label": "TAIR10 genes"
+      "type": "refbed",
+      "name": "gene_refBed",
+      "label": "TAIR10 (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/araTha1/genes/r1/gene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/araTha1/genes/r1/gene.refbed.gz.names.tsv.gz"
+      }
     },
     {
       "name": "Ruler",

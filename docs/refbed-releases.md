@@ -151,9 +151,50 @@ The index uses structured identifiers from column 12. In 2,612 rows, the free-te
 - The historical hg19 RefSeq and CHM13 v2.0 inputs matched the service on all configured chromosomes. Another 3,193 hg19 RefSeq rows on unlisted scaffolds remain in the data and coordinate index only.
 - The archived hg38 RefSeq differed from the live track in both coordinates and content. We exported hg38 RefSeq, both GENCODE v47 collections and MANE v1.4 from the v3 service on the chromosomes in each assembly’s catalog. The export retained each transcript once at its start and checked records spanning adjacent windows.
 - The [verification report](refbed-human-r1.json) records the 774 export windows and 463 comparison windows, input hashes, public file hashes and example queries. All 1,138,489 searchable rows matched the service across all 12 fields, including descriptions and duplicate counts. All 1,141,682 rows passed data and Tabix readback.
-- CHM13 v1.1 stays on its existing service. In a sample on chromosome 17, 634 of 1,076 records contained overlapping intervals in the exon columns. This release makes no changes to those models.
+- CHM13 v1.1 was deferred after a chromosome 17 sample showed overlapping intervals in 634 of 1,076 records. See the [corrected exon models](#corrected-exon-models) for the subsequent CAT rebuild.
 
 Older sessions keep their original tracks. To use the service in a fresh view, open **Tracks → Annotation Tracks → Genes** or choose **Reference genes** in **Regions**.
+
+## Corrected exon models
+
+These tracks use exon intervals and coding boundaries from the original GFF3 releases. Older sessions keep their service tracks. To compare a previous model, open **Tracks → Annotation Tracks → Genes** and add the service entry. **Reference genes** also queries that service.
+
+### Search examples
+
+In **Regions**, select the file tab, enter the search term and choose the indicated transcript. Chicken tracks retain the original Ensembl gene IDs as names. Coordinates here are one-based and inclusive.
+
+| Assembly | File tab | Search | Transcript | Expected interval |
+| --- | --- | --- | --- | --- |
+| [CHM13 v1.1](../source/assemblies/t2t-chm13-v1.1) | CAT v4 | `TP53` | `CHM13_T0088755` | `chr17:7565929-7580699` |
+| [GRCg7b](../source/assemblies/GRCg7b) | Ensembl 107 | `ENSGALG00010006633` | `ENSGALT00010015874` | `1:1557860-1582308` |
+| [GRCg7w](../source/assemblies/GRCg7w) | Ensembl 107 | `ENSGALG00015008897` | `ENSGALT00015021446` | `8:61845-66266` |
+| [araTha1](../source/assemblies/araTha1) | TAIR10 | `ARV1` | `AT1G01020.1` | `chr1:5928-8737` |
+| araTha1 | TAIR10 | `PSBA` | `ATCG00020.1` | `chrCp:383-1444` |
+| araTha1 | TAIR10 | `COX1` | `ATMG01360.1` | `chrMt:349830-351413` |
+
+To inspect a one-base exon in Arabidopsis, search for `AT4G32470.2` and zoom to `chr4:15669995-15670045`. The exon at position 15,670,020 spans one base. The second isoform in the view has no exon there.
+
+### What changed
+
+- **CHM13 v1.1** uses all 229,154 CAT transcripts found in the service. The [original v4 GFF3](https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/CHM13/assemblies/annotation/chm13.draft_v1.1.gene_annotation.v4.gff3.gz) also contains 4,461 Liftoff transcripts outside this selection. The legacy converter combined coding segments and exons and marked the full transcript as coding. This rebuild keeps transcript spans unchanged, separates exons from coding segments and assigns an empty coding span when no CDS exists.
+- **Chicken** uses the historical mRNA selection from Ensembl release 107 on catalog chromosomes. The original converter subtracted one from both GFF3 endpoints and used coding segments as exons. Each corrected transcript extends one base farther at its high-coordinate end, on either strand. The [GRCg7b source](https://ftp.ensembl.org/pub/release-107/gff3/gallus_gallus/Gallus_gallus.bGalGal1.mat.broiler.GRCg7b.107.gff3.gz) supplied 44,314 rows. The [GRCg7w source](https://ftp.ensembl.org/pub/release-107/gff3/gallus_gallus_gca016700215v2/Gallus_gallus_gca016700215v2.bGalGal1.pat.whiteleghornlayer.GRCg7w.107.gff3.gz) supplied 43,882 rows, including 5,882 present in the archive but missing from service reads on 7, 8, 9, W and Z.
+- **Arabidopsis** uses all 35,386 historical mRNAs and the [TAIR10 gene features](https://www.arabidopsis.org/api/download-files/download?filePath=Genes%2FTAIR10_genome_release%2FTAIR10_gff3%2FTAIR10_GFF3_genes.gff). Transcript starts move one base earlier. The new file restores full exons, including untranslated sequence. Chloroplast and mitochondrial names map to `chrCp` and `chrMt`. All 154,478 chloroplast bases and 366,924 mitochondrial bases matched the respective EG3 references after uppercasing.
+
+### Reproduce a corrected file
+
+The [verification report](refbed-corrected-exons-r1.json) includes the source URLs and hashes, examples, legacy coverage and changes by field. The 252 regional service checks established which historical records were present. The corrected geometry was checked separately against an independent reconstruction from the GFF3. All 352,736 rows passed BGZF, Tabix, symbol, transcript and exon checks.
+
+Use Python 3.9 or newer and the [rebuild tool](../tools/rebuild_exons.py) with the matching source linked above. The release file supplies the selected transcript IDs, labels, classes and descriptions. The tool reads all exon, CDS and transcript coordinates from the original GFF3. It pairs child features by parent ID, subtracts one from the start only, and rejects overlapping exons or CDS segments that cannot be displayed exactly with a single coding span.
+
+For example, save the TAIR10 source as `TAIR10_GFF3_genes.gff` and the [TAIR10 release](https://washu-track-host.s3.amazonaws.com/public/araTha1/genes/r1/gene.refbed.gz) as `gene.refbed.gz`. From the catalog repository root, run
+
+```sh
+python3 tools/rebuild_exons.py araTha1 TAIR10_GFF3_genes.gff gene.refbed.gz rebuilt.refbed
+gzip -dc gene.refbed.gz | cmp - rebuilt.refbed
+python3 -B -m unittest discover -s tools -p 'test_rebuild_exons.py'
+```
+
+A successful comparison prints nothing. Use the release builder below with `rebuilt.refbed` and the matching assembly’s `chromosomes.json` to regenerate the data and indexes.
 
 ## Publishing another release
 
