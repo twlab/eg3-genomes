@@ -42,6 +42,11 @@ jobs:
             node tools/build.mjs
           fi
 
+      - name: Audit gene annotations offline
+        run: |
+          node --test tools/annotation-audit.test.mjs
+          node tools/annotation-audit.mjs >> "$GITHUB_STEP_SUMMARY"
+
       - name: Test the S3 publisher offline
         run: node --test tools/publish.test.mjs
 
