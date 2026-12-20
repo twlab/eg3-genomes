@@ -9,14 +9,29 @@
       "type": "ruler"
     },
     {
-      "name": "refGene",
-      "genome": "mm10",
-      "type": "geneannotation"
+      "type": "refbed",
+      "name": "refGene_refBed",
+      "label": "RefSeq (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/mm10/genes/r1/refGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/mm10/genes/r1/refGene.refbed.gz.names.tsv.gz"
+      }
     },
     {
-      "name": "gencodeCompVM25",
-      "genome": "mm10",
-      "type": "geneannotation"
+      "type": "refbed",
+      "name": "gencodeCompVM25_refBed",
+      "label": "GENCODE M25 (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/mm10/genes/r1/gencodeCompVM25.refbed.gz",
+      "options": {
+        "categoryColors": {
+          "coding": "rgb(0,60,179)",
+          "nonCoding": "rgb(0,128,0)",
+          "pseudogene": "rgb(230,0,172)",
+          "problem": "rgb(255,0,0)",
+          "polyA": "rgb(0,0,51)"
+        },
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/mm10/genes/r1/gencodeCompVM25.refbed.gz.names.tsv.gz"
+      }
     },
     {
       "name": "RepeatMasker",

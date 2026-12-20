@@ -5,9 +5,13 @@
   "twoBitURL": "https://vizhub.wustl.edu/public/rn6/rn6.2bit",
   "defaultTracks": [
     {
-      "name": "refGene",
-      "genome": "rn6",
-      "type": "geneannotation"
+      "type": "refbed",
+      "name": "refGene_refBed",
+      "label": "RefSeq (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/rn6/genes/r1/refGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/rn6/genes/r1/refGene.refbed.gz.names.tsv.gz"
+      }
     },
     {
       "name": "Ruler",

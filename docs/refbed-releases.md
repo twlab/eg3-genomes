@@ -40,9 +40,38 @@ The [verification record](refbed-models-r1.json) identifies the inputs, build to
 
 For Chlamydomonas, 9,201 minus-strand records list exon pairs in descending order. The [release tools](https://github.com/twlab/eg3/tree/2d19304c4060459a7686549b2b25e9304349f16f/scripts) validate paired bounds while keeping the original field order. Keep `Creinhardtii5.6` in assembly URLs, sessions and file tracks. The older gene service expects `Creinhardtii506`, specified in the service track's `apiConfig.genome`. Deploy a browser with [EG3 #204](https://github.com/twlab/eg3/pull/204) for the Chlamydomonas **Reference genes** tab and saved service tracks. Earlier builds can use the new file track and its search index.
 
+## Mouse and rat
+
+The original track order is preserved. New views use RefSeq for the first search tab. On mm10 and mm39 the second gene track also opens, and its search index loads when you select that tab. GENCODE M19 basic stays optional. To search the service, choose **Reference genes**. The original tracks remain available under **Tracks → Annotation Tracks** and in saved sessions.
+
+| Assembly | Collection | File rows | Searchable rows | Example transcript |
+| --- | --- | ---: | ---: | --- |
+| [mm9](../source/assemblies/mm9) | RefSeq | 43,124 | 42,924 | `NM_001127233` |
+| [mm10](../source/assemblies/mm10) | RefSeq | 42,586 | 42,494 | `NM_011640` |
+| mm10 | GENCODE M25 | 128,088 | 127,995 | `ENSMUST00000108658.9` |
+| mm10 | GENCODE M19 basic | 79,177 | 79,177 | `ENSMUST00000171247.7` |
+| [mm39](../source/assemblies/mm39) | RefSeq | 47,741 | 47,698 | `NM_001127233` |
+| mm39 | GENCODE M28 | 127,843 | 127,785 | `ENSMUST00000108658.10` |
+| [rn6](../source/assemblies/rn6) | RefSeq | 18,934 | 18,859 | `NM_030989` |
+
+Try `Trp53` on mm10 and compare the isoforms across all three file tabs. On rn6 use `Tp53`. The same transcript ID can have different positions on different assemblies. For example, `NM_001127233` is at `chr11:69393861-69405375` on mm9 and `chr11:69471185-69482699` on mm39.
+
+### Why some rows are outside search
+
+The source files include 561 rows on scaffolds absent from the four chromosome lists. All 487,493 rows are in the data and Tabix files. The name indexes contain only loci on configured chromosomes so unavailable scaffolds cannot displace useful autocomplete results. All 486,932 searchable rows matched the service across 246 region queries, including duplicate counts and all 12 fields. See the [verification record](refbed-rodents-r1.json) for source hashes, query times, coverage and per-file totals.
+
+To reproduce a package, use the [versioned tools](https://github.com/twlab/eg3/tree/df371950e325a4201c70eac80ff238a1cb4f814b/scripts) and the matching assembly's `chromosomes.json`. For example, the mm10 RefSeq command is
+
+```sh
+python prepare_refbed_release.py MM10_RefSeq_Gene.bed release/refGene.refbed.gz \
+  --chromosomes chromosomes.json --catalog-search-only
+```
+
+Review `unmatchedContigs` before publishing. This option uses exact names. If an assembly adds scaffolds, rebuild the search index and review the new loci before updating the URL.
+
 ## Publishing another release
 
-1. Follow the [refBed release guide](https://epgg.github.io/tracks/searchable-refbed#release) or use the [versioned tools](https://github.com/twlab/eg3/tree/2d19304c4060459a7686549b2b25e9304349f16f/scripts). For example, run this with the scripts, source and matching assembly's `chromosomes.json` in your working directory.
+1. Follow the [refBed release guide](https://epgg.github.io/tracks/searchable-refbed#release) or use the [versioned tools](https://github.com/twlab/eg3/tree/df371950e325a4201c70eac80ff238a1cb4f814b/scripts). For example, run this with the scripts, source and matching assembly's `chromosomes.json` in your working directory.
 
    ```sh
    python prepare_refbed_release.py sgdGene_load release/sgdGene.refbed.gz \

@@ -9,14 +9,22 @@
       "type": "ruler"
     },
     {
-      "name": "refGene",
-      "genome": "mm39",
-      "type": "geneannotation"
+      "type": "refbed",
+      "name": "refGene_refBed",
+      "label": "RefSeq (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/mm39/genes/r1/refGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/mm39/genes/r1/refGene.refbed.gz.names.tsv.gz"
+      }
     },
     {
-      "name": "gencodeCompVM28",
-      "genome": "mm39",
-      "type": "geneannotation"
+      "type": "refbed",
+      "name": "gencodeCompVM28_refBed",
+      "label": "GENCODE M28 (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/mm39/genes/r1/gencodeCompVM28.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/mm39/genes/r1/gencodeCompVM28.refbed.gz.names.tsv.gz"
+      }
     },
     {
       "name": "RepeatMasker",

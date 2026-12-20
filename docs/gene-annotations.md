@@ -49,6 +49,6 @@ Across 48 assemblies, 67 distinct assembly and collection pairs use the referenc
 
 ### Published collections and compatibility
 
-See the [release notes and search examples](refbed-releases.md) for the sacCer3 and hg38 pilot and the five subsequent file-backed defaults. The latter move the number of assemblies opening service tracks from 46 to 41. The audit recognizes the historical service target `Creinhardtii506` only for `Creinhardtii5.6`. A file pointing to a different assembly is still flagged.
+See the [release notes and search examples](refbed-releases.md) for the sacCer3 and hg38 pilot, subsequent file-backed defaults and the mouse and rat releases. With mm9, mm10, mm39 and rn6 using files, 37 assemblies still open service tracks. For assemblies with unplaced scaffolds, see [how to limit autocomplete to configured chromosomes](refbed-releases.md#why-some-rows-are-outside-search). The audit recognizes the historical service target `Creinhardtii506` only for `Creinhardtii5.6`. A file pointing to a different assembly is still flagged.
 
 Before retiring any API, test older sessions and hub imports, bulk symbol lookups in Region Sets, and the 3D viewer. These can still use the service even when a file supplies the main search tab. Review [EG3 search sources](https://github.com/twlab/eg3/blob/main/eg-tracks/src/geneSearch/sources.ts), [reference rendering](https://github.com/twlab/eg3/blob/main/eg-tracks/src/getRemoteData/fetchTypeMap.tsx) and [bulk lookup](https://github.com/twlab/eg3/blob/main/eg-tracks/src/models/util.ts) when changing these rules.
