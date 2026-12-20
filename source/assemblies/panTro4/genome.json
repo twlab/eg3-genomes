@@ -9,16 +9,22 @@
       "type": "ruler"
     },
     {
-      "name": "refGene",
-      "genome": "panTro4",
-      "type": "geneannotation",
-      "label": "refGenes"
+      "type": "refbed",
+      "name": "refGene_refBed",
+      "label": "RefSeq (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/panTro4/genes/r1/refGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/panTro4/genes/r1/refGene.refbed.gz.names.tsv.gz"
+      }
     },
     {
-      "name": "ensGene",
-      "genome": "panTro4",
-      "type": "geneannotation",
-      "label": "ensembl genes"
+      "type": "refbed",
+      "name": "ensGene_refBed",
+      "label": "Ensembl (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/panTro4/genes/r1/ensGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/panTro4/genes/r1/ensGene.refbed.gz.names.tsv.gz"
+      }
     },
     {
       "name": "RepeatMasker",
