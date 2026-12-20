@@ -102,6 +102,27 @@ python prepare_refbed_release.py Danio_rerio.GRCz10.91.chr_Gene.bed release/Ense
 
 The [verification report](refbed-frog-zebrafish-r1.json) records file hashes, search examples, the chromosome mapping and sequence comparison. All 203,492 input rows were read back from BGZF and Tabix, accounting for the rename. Of these, 192,281 rows matched the service across 2,190 regional queries covering every configured chromosome and scaffold, with one additional check for a conflicting `chrM` entry. All 12 fields and duplicate counts were checked. The other 11,211 rows are on scaffolds outside the chromosome lists. They remain in the data and coordinate indexes and are excluded from autocomplete and the service comparison.
 
+## Dog, rat and fly
+
+Open **Regions** and select the indicated file tab. Search for the symbol, then choose a transcript to jump to its interval. To return to the service, use **Reference genes** for search or **Tracks → Annotation Tracks → Genes** for display. Older sessions retain their tracks.
+
+| Assembly | File tab | Search | Transcript | Displayed interval | Searchable rows |
+| --- | --- | --- | --- | --- | ---: |
+| [canFam6](../source/assemblies/canFam6) | NCBI | `EGFR` | `XM_038453716.1` | `chr18:5693578-5890886` | 93,771 |
+| [rn7](../source/assemblies/rn7) | RefSeq | `Tp53` | `NM_030989` | `chr10:54300096-54311525` | 18,553 |
+| rn7 | NCBI | `Tp53` | `NM_030989.3` | `chr10:54300096-54311525` | 98,865 |
+| [dm6](../source/assemblies/dm6) | RefSeq | `Adh` | `NM_001032098` | `chr2L:14615552-14618902` | 36,153 |
+
+On rn7 both tracks open. RefSeq is the first tab and shows one `Tp53` isoform. Selecting **NCBI (file)** loads its name index and shows five. The two transcripts above share coordinates, so use their IDs to tell them apart.
+
+### Coverage and provenance
+
+The dog and rat files are snapshots of the v3 gene service on the chromosomes listed for each assembly. These inputs cover 40 dog and 23 rat chromosomes. To reproduce the snapshot, query each listed chromosome in 40 Mb windows and keep each transcript in the window containing its start. Preserve duplicates and all 12 refBed fields. We repeated the queries using windows based on transcript counts and matched all 211,189 rows. Scaffolds outside the two chromosome lists were outside the export.
+
+The fly file preserves the original `refGene_load` data. Of 36,294 rows, 141 are on unlisted scaffolds and remain in the data and Tabix index only. Two transcripts, `NM_140439` and `NM_001274904`, use the original [FlyBase symbol `nan`](https://flybase.org/reports/FBgn0036414.html) for nanchung. The service returns the string `NaN` for both. Only those two symbol spellings differed. Search for `nan` or `NaN` in **RefSeq (file)** to find both at `chr3L:14186249-14189648`.
+
+The [verification report](refbed-dog-rat-fly-r1.json) includes the input and output hashes, service read times, exact match counts and the two case differences. Its `serviceRowsSha256` uses the service spelling, while `catalogRowsSha256` uses the file spelling.
+
 ## Publishing another release
 
 1. Follow the [refBed release guide](https://epgg.github.io/tracks/searchable-refbed#release) or use the [versioned tools](https://github.com/twlab/eg3/tree/662e1f253e20823ea4bf54926eb494021e375775/scripts). For example, run this with the scripts, source and matching assembly's `chromosomes.json` in your working directory.
