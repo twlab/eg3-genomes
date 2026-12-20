@@ -73,9 +73,38 @@ Review `unmatchedContigs` before publishing. This option uses exact names. If an
 
 See [primate and livestock annotations](refbed-primates-livestock.md) for all 22 collections across 16 assemblies. The tables include search terms and transcript IDs for every file, plus examples of comparing the same locus across releases.
 
+## Frog and zebrafish
+
+Fresh views use RefSeq as the first gene search tab. On xenTro10 and danRer10 a second gene track also opens. Its name index loads when you select its tab. The original service tracks are still available in **Tracks → Annotation Tracks → Genes** and in older sessions. Choose **Reference genes** to search the service.
+
+| Assembly | Collection | File rows | Searchable rows | Search | Select this transcript | Displayed interval |
+| --- | --- | ---: | ---: | --- | --- | --- |
+| [xenTro10](../source/assemblies/xenTro10) | RefSeq | 8,952 | 8,937 | `pax6` | `NM_001006762` | `chr4:19055577-19079143` |
+| xenTro10 | NCBI | 50,570 | 50,487 | `pax6` | `XM_031900005.1` | `chr4:19055212-19079444` |
+| [danRer11](../source/assemblies/danRer11) | RefSeq | 65,219 | 54,106 | `tp53` | `NM_001271820.1` | `chr5:24086227-24097805` |
+| [danRer10](../source/assemblies/danRer10) | RefSeq | 16,788 | 16,788 | `tp53` | `NM_001271820` | `chr5:23582427-23593999` |
+| danRer10 | Ensembl 91 | 61,963 | 61,963 | `tp53` | `ENSDART00000051549` | `chr5:23582427-23593997` |
+
+### Mitochondrial genes on danRer10
+
+In **Regions**, select **Ensembl 91 (file)**, search for `mt-co1` and choose `ENSDART00000093606`. Click the transcript in the track. Its detail panel should show `chrM:6425-7975` and a length of 1,551 bp. The original RefSeq collection has no records on this chromosome.
+
+The Ensembl 91 refBed input and service use `chrMT` for 37 records. EG3 uses `chrM`. All 16,596 bases in the [Ensembl 91 mitochondrial FASTA](https://ftp.ensembl.org/pub/release-91/fasta/danio_rerio/dna/Danio_rerio.GRCz10.dna.chromosome.MT.fa.gz) matched the sequence for `chrM` in the [danRer10 browser reference](https://vizhub.wustl.edu/public/danRer10/danRer10.2bit) after uppercasing. The service returned no Ensembl records under `chrM`.
+
+Only the first column of those 37 records changed. The coordinate index, name index and data file all use `chrM`. To reproduce the change with the [release tools](https://github.com/twlab/eg3/tree/662e1f253e20823ea4bf54926eb494021e375775/scripts), use the original input and the [danRer10 chromosome list](../source/assemblies/danRer10/chromosomes.json).
+
+```sh
+python prepare_refbed_release.py Danio_rerio.GRCz10.91.chr_Gene.bed release/Ensembl_GRCz10_91.refbed.gz \
+  --chromosomes chromosomes.json --rename-contig chrMT=chrM --catalog-search-only
+```
+
+### Coverage
+
+The [verification report](refbed-frog-zebrafish-r1.json) records file hashes, search examples, the chromosome mapping and sequence comparison. All 203,492 input rows were read back from BGZF and Tabix, accounting for the rename. Of these, 192,281 rows matched the service across 2,190 regional queries covering every configured chromosome and scaffold, with one additional check for a conflicting `chrM` entry. All 12 fields and duplicate counts were checked. The other 11,211 rows are on scaffolds outside the chromosome lists. They remain in the data and coordinate indexes and are excluded from autocomplete and the service comparison.
+
 ## Publishing another release
 
-1. Follow the [refBed release guide](https://epgg.github.io/tracks/searchable-refbed#release) or use the [versioned tools](https://github.com/twlab/eg3/tree/df371950e325a4201c70eac80ff238a1cb4f814b/scripts). For example, run this with the scripts, source and matching assembly's `chromosomes.json` in your working directory.
+1. Follow the [refBed release guide](https://epgg.github.io/tracks/searchable-refbed#release) or use the [versioned tools](https://github.com/twlab/eg3/tree/662e1f253e20823ea4bf54926eb494021e375775/scripts). For example, run this with the scripts, source and matching assembly's `chromosomes.json` in your working directory.
 
    ```sh
    python prepare_refbed_release.py sgdGene_load release/sgdGene.refbed.gz \

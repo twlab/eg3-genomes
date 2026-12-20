@@ -1,0 +1,294 @@
+{
+  "builder": "https://github.com/twlab/eg3/tree/662e1f253e20823ea4bf54926eb494021e375775/scripts",
+  "option": "--catalog-search-only",
+  "endpoint": "https://lambda.epigenomegateway.org/v3/{assembly}/genes/{collection}/queryRegion",
+  "fields": [
+    "chrom",
+    "txStart",
+    "txEnd",
+    "cdsStart",
+    "cdsEnd",
+    "strand",
+    "name",
+    "id",
+    "transcriptionClass",
+    "exonStarts",
+    "exonEnds",
+    "description"
+  ],
+  "method": "Compare all 12 fields with duplicate counts preserved. Windows partition each listed chromosome at every 3,000th sorted transcript start. Count spanning records once in totals by their start. A row hash covers sorted tuples encoded as UTF-8 tab-separated rows with LF endings. Ignore the service _id.",
+  "scope": "Source rows matched BGZF and Tabix after the single documented chromosome rename. The same mapping was applied to the service comparison. The source file hash uses the unmodified input. Only exact chromosome names in chromosomes.json entered name search and service comparison. Rows on other contigs remain available by coordinate. Search checks used exact symbols and transcript IDs. Service search ranking was outside the comparison.",
+  "assemblies": 3,
+  "fileCount": 15,
+  "rows": 203492,
+  "searchRows": 192281,
+  "extraRows": 11211,
+  "windows": 2190,
+  "matchingRecords": 192281,
+  "exampleFields": [
+    "search term",
+    "transcript ID",
+    "displayed interval (1-based, inclusive)"
+  ],
+  "serviceQueries": 2191,
+  "collections": [
+    {
+      "assembly": "xenTro10",
+      "collection": "refGene",
+      "default": true,
+      "input": {
+        "bytes": 2480829,
+        "file": "refGene_load",
+        "sha256": "fa417e658e78e8076d547bc4d6c7dcb3ea8f88bc18c6106c8c223451b134a719"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/xenTro10/genes/r1/refGene.refbed.gz",
+      "example": [
+        "pax6",
+        "NM_001006762",
+        "chr4:19055577-19079143"
+      ],
+      "chromosomes": 11,
+      "chromosomesSha256": "8541bc99cbc4f1b23429c9dfe28d759b8b746173c42e3486ee4838a97471bd32",
+      "windows": 11,
+      "firstRead": "2026-12-20T04:42:22+00:00",
+      "lastRead": "2026-12-20T04:42:26+00:00",
+      "rows": 8952,
+      "searchRows": 8937,
+      "extraContigs": 15,
+      "extraRows": 15,
+      "loci": 8823,
+      "matchingRecords": 8937,
+      "symbolHits": 8937,
+      "transcriptHits": 8937,
+      "allRowsSha256": "265cc50669a52b690f64c690cb2983efba7fadf512b871e5713803171917bec6",
+      "catalogRowsSha256": "47856d35fb26807293cbd7ad6561c3b1cde6a8181abe106126c5e9948ad82a7f",
+      "files": [
+        {
+          "bytes": 1010878,
+          "file": "refGene.refbed.gz",
+          "sha256": "578686245d2faf5ec3df81587f06a2d9fb0af31fe5ff5c49da3b014cabf669b7"
+        },
+        {
+          "bytes": 48288,
+          "file": "refGene.refbed.gz.tbi",
+          "sha256": "bb53c86e480b8729e78e8e4962c233239bf6e8a4b8fe5df30ef377f0ac7cd764"
+        },
+        {
+          "bytes": 156146,
+          "file": "refGene.refbed.gz.names.tsv.gz",
+          "sha256": "b44040b60267b5a9e712235749780fbe6827974a3af33f219d8cffd628881c3d"
+        }
+      ]
+    },
+    {
+      "assembly": "xenTro10",
+      "collection": "ncbiGene",
+      "default": true,
+      "input": {
+        "bytes": 17857368,
+        "file": "ncbiRefSeq_load",
+        "sha256": "d10475f0fa4e1c5dde2ea658a756c5a6ee0e0764561044be94c50d9995e2937f"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/xenTro10/genes/r1/ncbiGene.refbed.gz",
+      "example": [
+        "pax6",
+        "XM_031900005.1",
+        "chr4:19055212-19079444"
+      ],
+      "chromosomes": 11,
+      "chromosomesSha256": "8541bc99cbc4f1b23429c9dfe28d759b8b746173c42e3486ee4838a97471bd32",
+      "windows": 24,
+      "firstRead": "2026-12-20T04:42:28+00:00",
+      "lastRead": "2026-12-20T04:42:46+00:00",
+      "rows": 50570,
+      "searchRows": 50487,
+      "extraContigs": 54,
+      "extraRows": 83,
+      "loci": 25801,
+      "matchingRecords": 50487,
+      "symbolHits": 50487,
+      "transcriptHits": 50487,
+      "allRowsSha256": "3d0aae7e130a760ac554a9b2ad38d1cc568aa04c03c665e4d1f827e511f4e513",
+      "catalogRowsSha256": "f13b43f8614ae426be7074494fc71b1a1c1ee6d76f34067befbce59a333f6524",
+      "files": [
+        {
+          "bytes": 3560783,
+          "file": "ncbiGene.refbed.gz",
+          "sha256": "337ed9248f599aeedc6d0560c8d8505dec5ca968c85cb90963ca1a425e4e374b"
+        },
+        {
+          "bytes": 85162,
+          "file": "ncbiGene.refbed.gz.tbi",
+          "sha256": "f5ef21d0a935837f1d190baabbc9957838e1e44f7276cfc8e0def0bc5bb75bb9"
+        },
+        {
+          "bytes": 551606,
+          "file": "ncbiGene.refbed.gz.names.tsv.gz",
+          "sha256": "4a59f2f8b33b5aacaaf4353af84b0d2ce05b9391d839a92b260f2578cb49ee5d"
+        }
+      ]
+    },
+    {
+      "assembly": "danRer11",
+      "collection": "refGene",
+      "default": true,
+      "input": {
+        "bytes": 20823378,
+        "file": "ncbiRefSeq_load",
+        "sha256": "59b6b70a7aa0dbc0f58df0e0392288a9cd5dca9e0b62065507de6a7e04267bc6"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/danRer11/genes/r1/refGene.refbed.gz",
+      "example": [
+        "tp53",
+        "NM_001271820.1",
+        "chr5:24086227-24097805"
+      ],
+      "chromosomes": 26,
+      "chromosomesSha256": "38390aac9f63fe48c72319a1556d4cd051a01ab924d1c65937e1ba58c07d6733",
+      "windows": 28,
+      "firstRead": "2026-12-20T04:42:47+00:00",
+      "lastRead": "2026-12-20T04:43:04+00:00",
+      "rows": 65219,
+      "searchRows": 54106,
+      "extraContigs": 1416,
+      "extraRows": 11113,
+      "loci": 29072,
+      "matchingRecords": 54106,
+      "symbolHits": 54106,
+      "transcriptHits": 54106,
+      "allRowsSha256": "00c88162c61b975ec290ee348e2dbf3cac84460c816af727a68f1fee656b4767",
+      "catalogRowsSha256": "ca5972ec71d3418168ea9dd629eae51ece37643eb5ade355e942203bdf52557e",
+      "files": [
+        {
+          "bytes": 4906123,
+          "file": "refGene.refbed.gz",
+          "sha256": "6bfcb5fb4fc9842c4bf306529a68e7a3cdf47be03c907fab75b4eec041ebdbda"
+        },
+        {
+          "bytes": 138639,
+          "file": "refGene.refbed.gz.tbi",
+          "sha256": "b40f148a182831901b94d83c23c8859402c26bbcb6bf1163ff47737a2e5a6ae3"
+        },
+        {
+          "bytes": 635503,
+          "file": "refGene.refbed.gz.names.tsv.gz",
+          "sha256": "2e0c19f496bfd2967891e446f2ed226c64ed2c783ffc0221e19f8665817364b3"
+        }
+      ]
+    },
+    {
+      "assembly": "danRer10",
+      "collection": "refGene",
+      "default": true,
+      "input": {
+        "bytes": 4589546,
+        "file": "DANRER10_RefSeq_Gene.bed",
+        "sha256": "5e58122a70c6d324317ffb4760eac0848716b091db2e0e9c641084985ddf04a6"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/danRer10/genes/r1/refGene.refbed.gz",
+      "example": [
+        "tp53",
+        "NM_001271820",
+        "chr5:23582427-23593999"
+      ],
+      "chromosomes": 1061,
+      "chromosomesSha256": "b210a7b4d5e3b40918028d380eb82745f7bfea99a280d23a7414fec03aa2feef",
+      "windows": 1061,
+      "firstRead": "2026-12-20T04:43:04+00:00",
+      "lastRead": "2026-12-20T04:46:47+00:00",
+      "rows": 16788,
+      "searchRows": 16788,
+      "extraContigs": 0,
+      "extraRows": 0,
+      "loci": 15917,
+      "matchingRecords": 16788,
+      "symbolHits": 16788,
+      "transcriptHits": 16788,
+      "allRowsSha256": "b616d78425362465cc103b2fa75149fa99dfa6ab9802cd42503e731a46d04ff5",
+      "catalogRowsSha256": "b616d78425362465cc103b2fa75149fa99dfa6ab9802cd42503e731a46d04ff5",
+      "files": [
+        {
+          "bytes": 1744584,
+          "file": "refGene.refbed.gz",
+          "sha256": "b4af00c6a3a4a2ecb5d0edcd120320feb391c65a0f1c2e917046ce7c4dd11a74"
+        },
+        {
+          "bytes": 63877,
+          "file": "refGene.refbed.gz.tbi",
+          "sha256": "bc1fc2ead10d2e72b31c0e590d21adfa2552148ec7a54f570962b49e68273ebb"
+        },
+        {
+          "bytes": 280593,
+          "file": "refGene.refbed.gz.names.tsv.gz",
+          "sha256": "42c5a90319a6e884e939351e6be9a22b614b366b04ed34b18db85a54f996d4f4"
+        }
+      ]
+    },
+    {
+      "assembly": "danRer10",
+      "collection": "Ensembl_GRCz10_91",
+      "default": true,
+      "input": {
+        "bytes": 23191602,
+        "file": "Danio_rerio.GRCz10.91.chr_Gene.bed",
+        "sha256": "b4e7bad543f7607c52d9394acc9e12324146008fbc4e69c10330b832750d2327"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/danRer10/genes/r1/Ensembl_GRCz10_91.refbed.gz",
+      "example": [
+        "tp53",
+        "ENSDART00000051549",
+        "chr5:23582427-23593997"
+      ],
+      "chromosomes": 1061,
+      "chromosomesSha256": "b210a7b4d5e3b40918028d380eb82745f7bfea99a280d23a7414fec03aa2feef",
+      "windows": 1066,
+      "firstRead": "2026-12-20T04:40:42+00:00",
+      "lastRead": "2026-12-20T04:50:41+00:00",
+      "rows": 61963,
+      "searchRows": 61963,
+      "extraContigs": 0,
+      "extraRows": 0,
+      "loci": 34448,
+      "matchingRecords": 61963,
+      "symbolHits": 61963,
+      "transcriptHits": 61963,
+      "allRowsSha256": "399508789897f20a8843529ea8e987ed7d7e9d48fe5dba6856e84fd8612e5dbd",
+      "catalogRowsSha256": "399508789897f20a8843529ea8e987ed7d7e9d48fe5dba6856e84fd8612e5dbd",
+      "files": [
+        {
+          "bytes": 4718393,
+          "file": "Ensembl_GRCz10_91.refbed.gz",
+          "sha256": "bc9e19083b21fd58c485267e746a796f3b0c8f994d17ef553c648a8355dab9d4"
+        },
+        {
+          "bytes": 99794,
+          "file": "Ensembl_GRCz10_91.refbed.gz.tbi",
+          "sha256": "8740c56253577ed695a608ed92285e14ea8555890bb4b1c4efcdd60f99538db9"
+        },
+        {
+          "bytes": 858265,
+          "file": "Ensembl_GRCz10_91.refbed.gz.names.tsv.gz",
+          "sha256": "3b9075296527b91d371e786bdc45198d8181fc0520922f70513ace9dbfe82467"
+        }
+      ],
+      "contigRename": {
+        "from": "chrMT",
+        "rows": 37,
+        "to": "chrM"
+      },
+      "referenceCheck": {
+        "ensembl": "https://ftp.ensembl.org/pub/release-91/fasta/danio_rerio/dna/Danio_rerio.GRCz10.dna.chromosome.MT.fa.gz",
+        "browser": "https://vizhub.wustl.edu/public/danRer10/danRer10.2bit",
+        "bases": 16596,
+        "uppercaseSequenceSha256": "2c964a8176d913570e466187c9620b20742c3c8898e8a0a9edd7a8b28afcd4f9"
+      },
+      "mitochondrialExample": [
+        "mt-co1",
+        "ENSDART00000093606",
+        "chrM:6425-7975"
+      ],
+      "extraEmptyServiceQuery": "chrM",
+      "unmodifiedRowsSha256": "a3aaa3e70688621ca118be3b8d55f3e355c5adfe497bd490d99950cad64347e9"
+    }
+  ]
+}
