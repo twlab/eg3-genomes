@@ -14,7 +14,7 @@ This repository is the editable source for the [WashU Epigenome Browser](https:/
 | [source/index.json](source/index.json) | Hub order and the initially selected hub |
 | [source/hubs/](source/hubs) | Species, assembly IDs, display names and logos in each hub |
 | `source/assemblies/<ID>/genome.json` | Initial position, default tracks, sequence URL and SNP search |
-| `annotationTracks.json` | Annotation menus, gene search and track options |
+| `annotationTracks.json` | Annotation menus, gene search and track options. See the [verified yeast and human refBed releases](docs/refbed-releases.md). |
 | `publicHubs.json` | Searchable public data hub listings for this assembly |
 | [`hubs/<slug>.json`](docs/public-track-hubs.md) | Track definitions for each new public data hub |
 | [`collections/encode-*.json.gz`](docs/encode.md) | Generated metadata for the ENCODE track picker |
