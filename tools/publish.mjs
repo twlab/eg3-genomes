@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 // Compare a validated build to the public catalog. Only the main job can apply it.
-import { checkHubFiles, hubReferences } from './track-hubs.mjs';
+import { checkCollection, checkHubFiles, hubReferences, isCollection } from './track-hubs.mjs';
 import { execFile } from 'node:child_process';
-import { appendFileSync, readFileSync, readdirSync } from 'node:fs';
+import { appendFileSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { gzipSync } from 'node:zlib';
 import { isDeepStrictEqual, promisify } from 'node:util';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -35,8 +37,8 @@ async function readPublic(name, allowMissing) {
       response = await fetch(url, {
         headers: { Origin: origin }, redirect: 'error', signal: AbortSignal.timeout(20000),
       });
-      // Without ListBucket, S3 can return 403 for a missing key. Only new IDs
-      // qualify, and their writes must still use If-None-Match.
+      // Without ListBucket, S3 can return 403 for a missing key. New objects
+      // must still use If-None-Match.
       if (allowMissing && [403, 404].includes(response.status)) return null;
       if (response.status !== 200) throw new Error('HTTP ' + response.status);
       const etag = response.headers.get('etag');
@@ -46,6 +48,11 @@ async function readPublic(name, allowMissing) {
           response.headers.get('cache-control') !== 'no-cache') {
         throw new Error('Check ETag, CORS, Content-Type and Cache-Control');
       }
+      if (isCollection(name) && response.headers.get('content-encoding') !== 'gzip') {
+        throw new Error('Expected gzip Content-Encoding');
+      }
+      // Fetch decodes the HTTP content encoding. Compare the portable JSON
+      // bytes even if compression levels or zlib versions differ.
       return { body: Buffer.from(await response.arrayBuffer()), etag };
     } catch (error) {
       if (attempt >= 2 || (response && response.status < 500 && ![200, 429].includes(response.status))) {
@@ -61,6 +68,7 @@ export function putArguments(name, path, etag) {
     's3api', 'put-object', '--bucket', bucket, '--key', prefix + name,
     '--region', 'us-east-1', '--body', path,
     '--content-type', 'application/json', '--cache-control', 'no-cache',
+    ...(isCollection(name) ? ['--content-encoding', 'gzip'] : []),
     ...(etag === null ? ['--if-none-match', '*'] : ['--if-match', etag]),
   ];
 }
@@ -91,9 +99,9 @@ export async function publish(directory, { read = readPublic, put, checkHead } =
     }
     for (const [key, count] of hubReferences(assembly)) refs.set(key, count);
   }
-  checkHubFiles(dir, ids, refs);
+  const collections = checkHubFiles(dir, ids, refs);
   const hubs = [...refs.keys()].sort();
-  const expected = new Set([...hubs, ...names, index]);
+  const expected = new Set([...hubs, ...collections, ...names, index]);
 
   const previous = await read(index, false);
   const existing = assemblies(previous.body);
@@ -137,6 +145,17 @@ export async function publish(directory, { read = readPublic, put, checkHead } =
       changes.set(key, current.etag);
     }
   }
+  // Collections have a fixed allowlist rather than entries in index.json.
+  // Never replace an unrelated object that happens to occupy an allowed key.
+  for (const key of collections) {
+    const current = await read(key, true);
+    if (!current) {
+      changes.set(key, null);
+    } else if (!local(key).equals(current.body)) {
+      checkCollection(key, current.body);
+      changes.set(key, current.etag);
+    }
+  }
   if (!desired.equals(previous.body)) changes.set(index, previous.etag);
   const changed = [...expected].filter(name => changes.has(name));
 
@@ -146,7 +165,19 @@ export async function publish(directory, { read = readPublic, put, checkHead } =
     for (const name of changed) {
       if (name === index) await checkHead();
       console.log('Publishing ' + name);
-      await put(name, join(dir, name), changes.get(name));
+      if (isCollection(name)) {
+        // The downloadable artifact stays plain JSON for static mirrors.
+        const temp = mkdtempSync(join(tmpdir(), 'eg3-encode-'));
+        try {
+          const compressed = join(temp, 'body.gz');
+          writeFileSync(compressed, gzipSync(local(name), { level: 9 }));
+          await put(name, compressed, changes.get(name));
+        } finally {
+          rmSync(temp, { recursive: true, force: true });
+        }
+      } else {
+        await put(name, join(dir, name), changes.get(name));
+      }
       if (!local(name).equals((await read(name, false)).body)) {
         throw new Error('Public verification failed for ' + name);
       }

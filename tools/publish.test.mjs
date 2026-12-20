@@ -3,7 +3,9 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSyn
 import { tmpdir } from 'node:os';
 import { isAbsolute, join } from 'node:path';
 import test from 'node:test';
+import { gunzipSync, gzipSync } from 'node:zlib';
 import { publish, putArguments } from './publish.mjs';
+import { buildHubFiles } from './track-hubs.mjs';
 
 const index = (...assemblies) => ({
   schemaVersion: 2,
@@ -23,7 +25,9 @@ function catalog(t) {
   let version = 0;
   function install(name, path) {
     const etag = '"' + (++version) + '"';
-    live.set(name, { body: readFileSync(path), etag });
+    const bytes = readFileSync(path);
+    // Mock the transparent decoding performed by fetch on public reads.
+    live.set(name, { body: name.includes('/collections/') ? gunzipSync(bytes) : bytes, etag });
   }
   for (const [name, data] of [
     ['index.json', index('a1', 'b1')], ['a1.json', assembly('a1')], ['b1.json', assembly('b1')],
@@ -250,4 +254,115 @@ test('AWS commands use the catalog prefix, metadata and a single write condition
   const args = etag => putArguments('hg38.json', '/build/hg38.json', etag);
   assert.deepEqual(args(null), [...base, '--if-none-match', '*']);
   assert.deepEqual(args('"opaque"'), [...base, '--if-match', '"opaque"']);
+});
+
+const signals = 'mm9/collections/encode-signals.json';
+const hic = 'mm9/collections/encode-hic.json';
+const collection = (category, sample = 'Liver') => ({
+  genome: 'mm9', category,
+  rows: [[category === 'hic' ? 'ENCFF123ABC' : 'ENCFF456DEF', sample, 'Test', '', '1', '', 'Signal',
+    category === 'hic' ? 'hic' : 'bigWig', 'Lab', 'ENCSR123ABC', '2020/12/31/12345678-abcd-1234-5678-abcdefabcdef']],
+});
+
+function encodeCatalog(t) {
+  const fixture = catalog(t);
+  const { dir, save, live } = fixture;
+  const ids = new Set(['a1', 'b1', 'mm9']);
+  save('index.json', index(...ids));
+  save('mm9.json', assembly('mm9'));
+  for (const key of ['index.json', 'mm9.json']) {
+    live.set(key, { body: readFileSync(join(dir, key)), etag: '"initial"' });
+  }
+  const source = mkdtempSync(join(tmpdir(), 'eg3-source-'));
+  t.after(() => rmSync(source, { recursive: true, force: true }));
+  for (const id of ids) mkdirSync(join(source, id));
+  mkdirSync(join(source, 'mm9', 'collections'));
+  const input = (key, data) => writeFileSync(join(source, key + '.gz'), gzipSync(JSON.stringify(data)));
+  input(hic, collection('hic'));
+  input(signals, collection('signals'));
+  return { ...fixture, source, input, build: () => buildHubFiles(source, dir, ids) };
+}
+
+test('collections stay portable in the build and use conditional gzip uploads without index edits', async t => {
+  const { dir, io, input, build, writes } = encodeCatalog(t);
+  assert.deepEqual(build(), { hubs: 0, collections: 2 });
+  assert.deepEqual(JSON.parse(readFileSync(join(dir, signals))), collection('signals'));
+  const args = putArguments(signals, '/tmp/body.gz', null);
+  assert.equal(args[args.indexOf('--key') + 1], 'public/eg3/genomes/' + signals);
+  assert.deepEqual(args.slice(-4), ['--content-encoding', 'gzip', '--if-none-match', '*']);
+  assert.ok(!putArguments('hg38/hubs/atlas.json', 'atlas.json', null).includes('--content-encoding'));
+  const expected = { changed: [signals, hic], total: 6 };
+  assert.deepEqual(await publish(dir, { read: io.read }), expected);
+  assert.deepEqual(writes(), []);
+  assert.deepEqual(await publish(dir, io), expected);
+  assert.deepEqual((await publish(dir, io)).changed, []);
+  input(signals, collection('signals', 'Kidney'));
+  build();
+  assert.deepEqual((await publish(dir, io)).changed, [signals]);
+  assert.deepEqual(writes(), ['put ' + signals, 'put ' + hic, 'put ' + signals]);
+});
+
+test('a conflicting collection prevents all writes, including earlier pending changes', async t => {
+  const { dir, io, live, build, writes } = encodeCatalog(t);
+  build();
+  live.set(hic, { body: Buffer.from('{}'), etag: '"other"' });
+  await assert.rejects(publish(dir, io), /Invalid collection/);
+  assert.deepEqual(writes(), []);
+});
+
+test('a collection readback mismatch stops publication and a retry reuses verified bytes', async t => {
+  const { dir, io, live, build, writes } = encodeCatalog(t);
+  build();
+  const read = async (key, missing) => key === signals && live.has(key) ?
+    { body: Buffer.from('{}') } : io.read(key, missing);
+  await assert.rejects(publish(dir, { ...io, read }), /Public verification failed/);
+  assert.deepEqual(writes(), ['put ' + signals]);
+  assert.deepEqual((await publish(dir, io)).changed, [hic]);
+});
+
+for (const [reason, alter] of [
+  ['wrong assembly', data => { data.genome = 'mm10'; }],
+  ['wrong category', data => { data.category = 'chip'; }],
+  ['empty rows', data => { data.rows = []; }],
+  ['extra column', data => data.rows[0].push('unexpected')],
+  ['oversized field', data => { data.rows[0][1] = 'a'.repeat(1025); }],
+  ['invalid date', data => { data.rows[0][10] = '2021/02/29' + data.rows[0][10].slice(10); }],
+  ['untrimmed field', data => { data.rows[0][1] = ' Liver'; }],
+  ['invalid accession', data => { data.rows[0][0] = '../ENCFF123ABC'; }],
+  ['duplicate accession across files', data => { data.rows[0][0] = collection('hic').rows[0][0]; }],
+  ['incorrect format', data => { data.rows[0][7] = 'bigBed'; }],
+  ['path traversal', data => { data.rows[0][10] += '/../file'; }],
+]) {
+  test('rejects invalid ENCODE source and artifact before network access — ' + reason, async t => {
+    const { dir, input, build, io, events, save } = encodeCatalog(t);
+    const data = collection('signals');
+    alter(data);
+    input(signals, data);
+    assert.throws(build, /Invalid/);
+    input(signals, collection('signals'));
+    build();
+    save(signals, data);
+    await assert.rejects(publish(dir, io), /Invalid/);
+    assert.deepEqual(events, []);
+  });
+}
+
+test('collection folders accept only regular files for the specified assembly and category', async t => {
+  const { dir, input, build, io, source, events, save } = encodeCatalog(t);
+  const extra = 'mm9/collections/encode-chip.json';
+  input(extra, collection('chip'));
+  assert.throws(build, /Unexpected collection source/);
+  rmSync(join(source, extra + '.gz'));
+  build();
+  save(extra, collection('chip'));
+  await assert.rejects(publish(dir, io), /Unexpected catalog file/);
+  rmSync(join(dir, extra));
+  rmSync(join(dir, signals));
+  await assert.rejects(publish(dir, io), /Missing catalog file/);
+  symlinkSync(join(dir, hic), join(dir, signals));
+  await assert.rejects(publish(dir, io), /Unexpected catalog file/);
+  rmSync(join(source, signals + '.gz'));
+  symlinkSync(join(source, hic + '.gz'), join(source, signals + '.gz'));
+  assert.throws(build, /Unexpected collection source/);
+  assert.deepEqual(events, []);
 });

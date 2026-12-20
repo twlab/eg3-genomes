@@ -17,6 +17,7 @@ This repository is the editable source for the [WashU Epigenome Browser](https:/
 | `annotationTracks.json` | Annotation menus, gene search and track options |
 | `publicHubs.json` | Searchable public data hub listings for this assembly |
 | [`hubs/<slug>.json`](docs/public-track-hubs.md) | Track definitions for each new public data hub |
+| [`collections/encode-*.json.gz`](docs/encode.md) | Generated metadata for the ENCODE track picker |
 | `cytobands.json` | Ideogram bands |
 | `chromosomes.json` | Contig names, lengths and order |
 
@@ -52,6 +53,10 @@ node tools/build.mjs
 The [refresh script](tools/hprc-release2.py) checks the [HPRC Release 2 manifest](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/main/data_tables/assemblies_release2_v1.0.index.csv) against the UCSC hub and [portal samples](https://epigenome.humanpangenome.org/data/samples.tsv). It requires the complete R2 sets, unique accessions and both phases before writing. The release table takes precedence over parental labels in UCSC descriptions. See the [phase corrections](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/main/data_tables/README.md#known-issues) for HG01978, HG02257 and HG03516.
 
 Review membership and upstream schema changes before adapting the script to another release. Verify representative **Hap 1**, **Hap 2** and comparison views, then use the normal PR workflow. The build and publication jobs use the reviewed pairs in Git and never run the network refresh. Changes to available assays in the portal's track table are picked up on a fresh page when the browser supports their format.
+
+## ENCODE and 4DN
+
+**Tracks → ENCODE** searches the current assembly’s public signals, contact maps and annotations. The [refresh guide](docs/encode.md) covers the IGV and ENCODE sources, assembly coverage, reproducible builds and static hosting. The 4DN picker uses IGV’s public tables directly. The data files stay with their respective projects.
 
 ## Configure SNP search
 
