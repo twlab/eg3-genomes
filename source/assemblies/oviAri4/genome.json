@@ -9,16 +9,22 @@
       "type": "ruler"
     },
     {
-      "name": "refGene",
-      "genome": "oviAri4",
-      "type": "geneannotation",
-      "label": "RefSeq genes"
+      "type": "refbed",
+      "name": "refGene_refBed",
+      "label": "RefSeq (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/oviAri4/genes/r1/refGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/oviAri4/genes/r1/refGene.refbed.gz.names.tsv.gz"
+      }
     },
     {
-      "name": "ncbiGene",
-      "genome": "oviAri4",
-      "type": "geneannotation",
-      "label": "NCBI genes"
+      "type": "refbed",
+      "name": "ncbiGene_refBed",
+      "label": "NCBI (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/oviAri4/genes/r1/ncbiGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/oviAri4/genes/r1/ncbiGene.refbed.gz.names.tsv.gz"
+      }
     },
     {
       "name": "RepeatMasker",

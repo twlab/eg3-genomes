@@ -8,6 +8,15 @@
   ],
   "Genes": [
     {
+      "type": "refbed",
+      "name": "ensGene_refBed",
+      "label": "Ensembl (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/papAnu2/genes/r1/ensGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/papAnu2/genes/r1/ensGene.refbed.gz.names.tsv.gz"
+      }
+    },
+    {
       "name": "ensGene",
       "label": "Ensembl genes",
       "filetype": "geneAnnotation"

@@ -5,9 +5,13 @@
   "twoBitURL": "https://vizhub.wustl.edu/public/rheMac8/rheMac8.2bit",
   "defaultTracks": [
     {
-      "name": "refGene",
-      "genome": "rheMac8",
-      "type": "geneannotation"
+      "type": "refbed",
+      "name": "refGene_refBed",
+      "label": "RefSeq (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/rheMac8/genes/r1/refGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/rheMac8/genes/r1/refGene.refbed.gz.names.tsv.gz"
+      }
     },
     {
       "name": "Ruler",

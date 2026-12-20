@@ -69,6 +69,10 @@ python prepare_refbed_release.py MM10_RefSeq_Gene.bed release/refGene.refbed.gz 
 
 Review `unmatchedContigs` before publishing. This option uses exact names. If an assembly adds scaffolds, rebuild the search index and review the new loci before updating the URL.
 
+## Nonhuman primates and livestock
+
+See [primate and livestock annotations](refbed-primates-livestock.md) for all 22 collections across 16 assemblies. The tables include search terms and transcript IDs for every file, plus examples of comparing the same locus across releases.
+
 ## Publishing another release
 
 1. Follow the [refBed release guide](https://epgg.github.io/tracks/searchable-refbed#release) or use the [versioned tools](https://github.com/twlab/eg3/tree/df371950e325a4201c70eac80ff238a1cb4f814b/scripts). For example, run this with the scripts, source and matching assembly's `chromosomes.json` in your working directory.

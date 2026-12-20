@@ -9,10 +9,13 @@
       "type": "ruler"
     },
     {
-      "name": "ncbiGene",
-      "genome": "calJac4",
-      "type": "geneannotation",
-      "label": "NCBI genes"
+      "type": "refbed",
+      "name": "ncbiGene_refBed",
+      "label": "NCBI (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/calJac4/genes/r1/ncbiGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/calJac4/genes/r1/ncbiGene.refbed.gz.names.tsv.gz"
+      }
     },
     {
       "name": "RepeatMasker",
