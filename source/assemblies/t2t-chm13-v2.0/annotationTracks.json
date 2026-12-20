@@ -8,6 +8,16 @@
   ],
   "Genes": [
     {
+      "type": "refbed",
+      "name": "gencodeV35_refBed",
+      "label": "GENCODE v35 (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/t2t-chm13-v2.0/genes/r1/gencodeV35.refbed.gz",
+      "options": {
+        "maxRows": 10,
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/t2t-chm13-v2.0/genes/r1/gencodeV35.refbed.gz.names.tsv.gz"
+      }
+    },
+    {
       "name": "gencodeV35",
       "label": "gencodeV35",
       "filetype": "geneAnnotation"

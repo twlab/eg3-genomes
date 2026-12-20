@@ -10,7 +10,7 @@ The catalog adds file-backed copies of three existing service collections. In **
 | sacCer3 · RefSeq (file) | `ncbiRefSeq_load` | 6,125 | 6,125 | On selection |
 | [hg38](../source/assemblies/hg38/annotationTracks.json) · MANE v1.0 (file) | `mane_select_v1.0.hg38.refbed` | 19,120 | 19,062 | On selection |
 
-The original menu entries and **Reference genes** remain available. A saved yeast track named `sgdGene` still uses the original service. Fresh yeast views use `sgdGene_refBed` and keep the ruler. The hg38 defaults, including MANE v1.4, stay in place and GENCODE v50 stays first for search.
+The original menu entries and **Reference genes** remain available. A saved yeast track named `sgdGene` still uses the original service. Fresh yeast views use `sgdGene_refBed` and keep the ruler. This first release left hg38 defaults unchanged. The later [human release](#human-assemblies) moves the three visible tracks to files and keeps GENCODE v50 first for search.
 
 ### How to check the release
 
@@ -122,6 +122,38 @@ The dog and rat files are snapshots of the v3 gene service on the chromosomes li
 The fly file preserves the original `refGene_load` data. Of 36,294 rows, 141 are on unlisted scaffolds and remain in the data and Tabix index only. Two transcripts, `NM_140439` and `NM_001274904`, use the original [FlyBase symbol `nan`](https://flybase.org/reports/FBgn0036414.html) for nanchung. The service returns the string `NaN` for both. Only those two symbol spellings differed. Search for `nan` or `NaN` in **RefSeq (file)** to find both at `chr3L:14186249-14189648`.
 
 The [verification report](refbed-dog-rat-fly-r1.json) includes the input and output hashes, service read times, exact match counts and the two case differences. Its `serviceRowsSha256` uses the service spelling, while `catalogRowsSha256` uses the file spelling.
+
+## Human assemblies
+
+On hg38 the visible tracks are RefSeq, GENCODE v47 and MANE v1.4 in that order. **Regions** still starts on **GENCODE v50**. Choose a different tab to load that collection’s name index. The old MANE v1.0 file and the service entries remain available. On hg19 the first tab is RefSeq. On CHM13 v2.0 it is GENCODE v35.
+
+### Try TP53
+
+Open the assembly, select the indicated file tab in **Regions**, search for `TP53` and choose the transcript. Positions below use one-based inclusive coordinates. The same RefSeq accession leads to different intervals on hg19 and hg38.
+
+| Assembly | File tab | Transcript | Displayed interval | Searchable rows |
+| --- | --- | --- | --- | ---: |
+| [hg38](../source/assemblies/hg38) | RefSeq | `NM_000546` | `chr17:7668421-7687490` | 78,363 |
+| hg38 | GENCODE v47 | `ENST00000269305.9` | `chr17:7668421-7687490` | 370,451 |
+| hg38 | MANE v1.4 | `ENST00000269305.9` | `chr17:7668421-7687490` | 19,342 |
+| [hg19](../source/assemblies/hg19) | RefSeq | `NM_000546` | `chr17:7571720-7590868` | 68,957 |
+| hg19 | GENCODE v47 | `ENST00000269305.9_9` | `chr17:7571739-7590808` | 366,473 |
+| [CHM13 v2.0](../source/assemblies/t2t-chm13-v2.0) | GENCODE v35 | `TP53-201` | `chr17:7572544-7591594` | 234,903 |
+
+### MANE identifiers
+
+On hg38 choose **MANE v1.4 (file)**. Searching for the RefSeq transcript `NM_000546.6`, the RefSeq protein `NP_000537.3` or the Ensembl protein `ENSP00000269305.4` brings up `ENST00000269305.9`. The collection contains 19,276 MANE Select and 66 MANE Plus Clinical rows.
+
+The index uses structured identifiers from column 12. In 2,612 rows, the free-text description cites a different RefSeq accession or version from the structured NCBI ID. The original descriptions are preserved. Use the structured fields for transcript and protein links.
+
+### What the files cover
+
+- The historical hg19 RefSeq and CHM13 v2.0 inputs matched the service on all configured chromosomes. Another 3,193 hg19 RefSeq rows on unlisted scaffolds remain in the data and coordinate index only.
+- The archived hg38 RefSeq differed from the live track in both coordinates and content. We exported hg38 RefSeq, both GENCODE v47 collections and MANE v1.4 from the v3 service on the chromosomes in each assembly’s catalog. The export retained each transcript once at its start and checked records spanning adjacent windows.
+- The [verification report](refbed-human-r1.json) records the 774 export windows and 463 comparison windows, input hashes, public file hashes and example queries. All 1,138,489 searchable rows matched the service across all 12 fields, including descriptions and duplicate counts. All 1,141,682 rows passed data and Tabix readback.
+- CHM13 v1.1 stays on its existing service. In a sample on chromosome 17, 634 of 1,076 records contained overlapping intervals in the exon columns. This release makes no changes to those models.
+
+Older sessions keep their original tracks. To use the service in a fresh view, open **Tracks → Annotation Tracks → Genes** or choose **Reference genes** in **Regions**.
 
 ## Publishing another release
 
