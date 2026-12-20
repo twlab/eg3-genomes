@@ -1,0 +1,361 @@
+{
+  "builder": "https://github.com/twlab/eg3/tree/087e455994b8e259afbe9bb4b2ea865bb4d6e7dc/scripts",
+  "option": "--catalog-search-only",
+  "endpoint": "https://lambda.epigenomegateway.org/v3/{assembly}/genes/{collection}/queryRegion",
+  "fields": [
+    "chrom",
+    "txStart",
+    "txEnd",
+    "cdsStart",
+    "cdsEnd",
+    "strand",
+    "name",
+    "id",
+    "transcriptionClass",
+    "exonStarts",
+    "exonEnds",
+    "description"
+  ],
+  "method": "Compare all 12 fields with duplicate counts preserved. Windows partition each listed chromosome at every 3,000th sorted transcript start. Count spanning records once in totals by their start. A row hash covers sorted tuples encoded as UTF-8 tab-separated rows with LF endings. Ignore the service _id.",
+  "scope": "Compare source, BGZF, coordinate queries and public service exactly, including descriptions. Read the two archived inputs directly. For other inputs take a service snapshot in windows of up to 12 Mb for GENCODE v47 and 30 Mb for RefSeq and MANE. Check overlapping boundaries and keep each transcript once at its start before making a second pass. Service reads and name indexes cover only chromosomes listed in the catalog. Preserve unlisted scaffolds when present in an archive. Check exact symbols and transcript IDs independently of service search ranking.",
+  "assemblies": 3,
+  "fileCount": 18,
+  "rows": 1141682,
+  "searchRows": 1138489,
+  "extraRows": 3193,
+  "windows": 463,
+  "matchingRecords": 1138489,
+  "exampleFields": [
+    "search term",
+    "transcript ID",
+    "displayed interval (1-based, inclusive)"
+  ],
+  "snapshotWindows": 774,
+  "acceptedQueryWindows": 1237,
+  "exactMatches": 1138489,
+  "collections": [
+    {
+      "assembly": "hg19",
+      "collection": "refGene",
+      "default": true,
+      "input": {
+        "bytes": 21912057,
+        "file": "HG19_RefSeq_Gene.bed",
+        "sha256": "a94c081e793f1dc317815387adea6fbfadf6612e483b4b3a81625da47ba57de2"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/hg19/genes/r1/refGene.refbed.gz",
+      "example": [
+        "TP53",
+        "NM_000546",
+        "chr17:7571720-7590868"
+      ],
+      "chromosomes": 25,
+      "chromosomesSha256": "d846f39526725f8ed7a8cc3a197844343647922025c43f634e1a1f2343b400f0",
+      "windows": 37,
+      "firstRead": "2026-12-20T05:11:47+00:00",
+      "lastRead": "2026-12-20T05:12:32+00:00",
+      "rows": 72150,
+      "searchRows": 68957,
+      "extraContigs": 29,
+      "extraRows": 3193,
+      "loci": 29095,
+      "matchingRecords": 68957,
+      "symbolHits": 68957,
+      "transcriptHits": 68957,
+      "allRowsSha256": "441ff727769cdc37821ae50c0fc961538cab0b2ffc7966ccb6e7d53f2f1773f8",
+      "catalogRowsSha256": "41e3a9d62a818b8c828668766834116c7e9feb8461fcfe1d179fea2b7f91c87d",
+      "files": [
+        {
+          "bytes": 4060549,
+          "file": "refGene.refbed.gz",
+          "sha256": "34290f49006b1a7a1ae012efa3b951d65a37d10d70ce77482ea49122dda94486"
+        },
+        {
+          "bytes": 116581,
+          "file": "refGene.refbed.gz.tbi",
+          "sha256": "97457f3e4cb56ff44d94837cf305a9b7e31689ce31ce3098c43add85c400533f"
+        },
+        {
+          "bytes": 636365,
+          "file": "refGene.refbed.gz.names.tsv.gz",
+          "sha256": "cca485c12047ba329addcd8152159524070d89be84dc8efb9b4e6d9768cc52de"
+        }
+      ],
+      "serviceRowsSha256": "41e3a9d62a818b8c828668766834116c7e9feb8461fcfe1d179fea2b7f91c87d",
+      "exactMatches": 68957,
+      "inputKind": "Historical refBed file"
+    },
+    {
+      "assembly": "hg19",
+      "collection": "gencodeV47",
+      "default": true,
+      "input": {
+        "bytes": 95054993,
+        "file": "hg19-gencodeV47.refbed",
+        "sha256": "e0223904e907388862b2231e1b5886b9a2f7822f75304e6f1d6a00aa165d2b0a"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/hg19/genes/r1/gencodeV47.refbed.gz",
+      "example": [
+        "TP53",
+        "ENST00000269305.9_9",
+        "chr17:7571739-7590808"
+      ],
+      "chromosomes": 25,
+      "chromosomesSha256": "d846f39526725f8ed7a8cc3a197844343647922025c43f634e1a1f2343b400f0",
+      "windows": 135,
+      "firstRead": "2026-12-20T05:12:28+00:00",
+      "lastRead": "2026-12-20T05:14:38+00:00",
+      "rows": 366473,
+      "searchRows": 366473,
+      "extraContigs": 0,
+      "extraRows": 0,
+      "loci": 64945,
+      "matchingRecords": 366473,
+      "symbolHits": 366473,
+      "transcriptHits": 366473,
+      "allRowsSha256": "e6e2b9f8facd725241c65107e723c0643500e3d76b5826878d1e8db7282d1cba",
+      "catalogRowsSha256": "e6e2b9f8facd725241c65107e723c0643500e3d76b5826878d1e8db7282d1cba",
+      "files": [
+        {
+          "bytes": 14603656,
+          "file": "gencodeV47.refbed.gz",
+          "sha256": "5eaee41b847e16f96a5c5470198551a91b7fe823919e60f9073b4cf6a4899f8a"
+        },
+        {
+          "bytes": 182560,
+          "file": "gencodeV47.refbed.gz.tbi",
+          "sha256": "c1c2e0564ca59ccc424759e2c2729d782eb4aaf4f20f18ed25ff8bda4e743cf4"
+        },
+        {
+          "bytes": 2520518,
+          "file": "gencodeV47.refbed.gz.names.tsv.gz",
+          "sha256": "606f58803075ec41ebb1cafa77496e8b14ff3df7f7d8706c1586347558efdf2b"
+        }
+      ],
+      "serviceRowsSha256": "e6e2b9f8facd725241c65107e723c0643500e3d76b5826878d1e8db7282d1cba",
+      "exactMatches": 366473,
+      "inputKind": "Public service snapshot on configured chromosomes",
+      "snapshotWindows": 271,
+      "snapshotFirstRead": "2026-12-20T05:08:57+00:00",
+      "snapshotLastRead": "2026-12-20T05:12:26+00:00"
+    },
+    {
+      "assembly": "t2t-chm13-v2.0",
+      "collection": "gencodeV35",
+      "default": true,
+      "input": {
+        "bytes": 45226768,
+        "file": "catLiftOffGenesV1.refbed",
+        "sha256": "3d3a9148b990265ca31a194077fae1533e6a9fb6b2ed13308b999f98391f557a"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/t2t-chm13-v2.0/genes/r1/gencodeV35.refbed.gz",
+      "example": [
+        "TP53",
+        "TP53-201",
+        "chr17:7572544-7591594"
+      ],
+      "chromosomes": 25,
+      "chromosomesSha256": "19c8b615aee694ce3e8b548bd6fc25fea85ef20d3452998afd56a710514a6ce8",
+      "windows": 89,
+      "firstRead": "2026-12-20T05:12:34+00:00",
+      "lastRead": "2026-12-20T05:13:53+00:00",
+      "rows": 234903,
+      "searchRows": 234903,
+      "extraContigs": 0,
+      "extraRows": 0,
+      "loci": 65566,
+      "matchingRecords": 234903,
+      "symbolHits": 234903,
+      "transcriptHits": 234903,
+      "allRowsSha256": "ecd064756864e1a7748a6818cdcba3d1f30bfb50e9404188719e4c52eb714c36",
+      "catalogRowsSha256": "ecd064756864e1a7748a6818cdcba3d1f30bfb50e9404188719e4c52eb714c36",
+      "files": [
+        {
+          "bytes": 8368411,
+          "file": "gencodeV35.refbed.gz",
+          "sha256": "e2634140ee6df679f21b0920b3bca15b2368143abd6504a94287e7184fc4bdd4"
+        },
+        {
+          "bytes": 195559,
+          "file": "gencodeV35.refbed.gz.tbi",
+          "sha256": "a9fdaf303ba7afee0830bf16f9755f6a6d68e12dbbef627f27040934cc6fff2a"
+        },
+        {
+          "bytes": 1512299,
+          "file": "gencodeV35.refbed.gz.names.tsv.gz",
+          "sha256": "8a3bac228738e31b51cc2922864c9d3c9c42ffef50bc19d568977519c1008e8b"
+        }
+      ],
+      "serviceRowsSha256": "ecd064756864e1a7748a6818cdcba3d1f30bfb50e9404188719e4c52eb714c36",
+      "exactMatches": 234903,
+      "inputKind": "Historical refBed file"
+    },
+    {
+      "assembly": "hg38",
+      "collection": "refGene",
+      "default": true,
+      "input": {
+        "bytes": 24114097,
+        "file": "hg38-refGene.refbed",
+        "sha256": "1d96c952298ad8cf193842dc75fa6826e627a4e2d69faacac90c4f792bc522f5"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/hg38/genes/r1/refGene.refbed.gz",
+      "example": [
+        "TP53",
+        "NM_000546",
+        "chr17:7668421-7687490"
+      ],
+      "chromosomes": 25,
+      "chromosomesSha256": "ad0225bb3b32d7110ffa32a1053e06797774472454f046d7a9b4cfc443f380d7",
+      "windows": 39,
+      "firstRead": "2026-12-20T05:11:57+00:00",
+      "lastRead": "2026-12-20T05:12:43+00:00",
+      "rows": 78363,
+      "searchRows": 78363,
+      "extraContigs": 0,
+      "extraRows": 0,
+      "loci": 29835,
+      "matchingRecords": 78363,
+      "symbolHits": 78363,
+      "transcriptHits": 78363,
+      "allRowsSha256": "62b36111623f565413232f573a065e520301c3dd0ba1a4f47ff43543fb7a180c",
+      "catalogRowsSha256": "62b36111623f565413232f573a065e520301c3dd0ba1a4f47ff43543fb7a180c",
+      "files": [
+        {
+          "bytes": 4374041,
+          "file": "refGene.refbed.gz",
+          "sha256": "922be920967f700ad7f8403b139fb14655f2864e613ff1ce98115a93c004294d"
+        },
+        {
+          "bytes": 114190,
+          "file": "refGene.refbed.gz.tbi",
+          "sha256": "78cafac91b0f59dd0360350af02a0c947e93a10ea6393425002c9617e9776234"
+        },
+        {
+          "bytes": 670970,
+          "file": "refGene.refbed.gz.names.tsv.gz",
+          "sha256": "85fe10f5c224e7b3d22e4ee8a1e6dbc54f11ef6a756611f5b13b6e25efc9f2c5"
+        }
+      ],
+      "serviceRowsSha256": "62b36111623f565413232f573a065e520301c3dd0ba1a4f47ff43543fb7a180c",
+      "exactMatches": 78363,
+      "inputKind": "Public service snapshot on configured chromosomes",
+      "snapshotWindows": 116,
+      "snapshotFirstRead": "2026-12-20T05:10:26+00:00",
+      "snapshotLastRead": "2026-12-20T05:11:56+00:00"
+    },
+    {
+      "assembly": "hg38",
+      "collection": "gencodeV47",
+      "default": true,
+      "input": {
+        "bytes": 95209451,
+        "file": "hg38-gencodeV47.refbed",
+        "sha256": "b8fc4985649b2072ddb2bf2c0bf41b92052e1b8096743c85d660a9e4648f93f3"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/hg38/genes/r1/gencodeV47.refbed.gz",
+      "example": [
+        "TP53",
+        "ENST00000269305.9",
+        "chr17:7668421-7687490"
+      ],
+      "chromosomes": 25,
+      "chromosomesSha256": "ad0225bb3b32d7110ffa32a1053e06797774472454f046d7a9b4cfc443f380d7",
+      "windows": 138,
+      "firstRead": "2026-12-20T05:13:59+00:00",
+      "lastRead": "2026-12-20T05:16:42+00:00",
+      "rows": 370451,
+      "searchRows": 370451,
+      "extraContigs": 0,
+      "extraRows": 0,
+      "loci": 63496,
+      "matchingRecords": 370451,
+      "symbolHits": 370451,
+      "transcriptHits": 370451,
+      "allRowsSha256": "53944f71f0dfb6c1e78d7b14dc37377b03faae93f961ce94b5ba2075d2fcab07",
+      "catalogRowsSha256": "53944f71f0dfb6c1e78d7b14dc37377b03faae93f961ce94b5ba2075d2fcab07",
+      "files": [
+        {
+          "bytes": 14433639,
+          "file": "gencodeV47.refbed.gz",
+          "sha256": "8de1f1c79da7eb081fc5ab0fc47fd7381fb0ba7b517ff9bf29a91a4fb01a16ba"
+        },
+        {
+          "bytes": 179332,
+          "file": "gencodeV47.refbed.gz.tbi",
+          "sha256": "d5d4826925c2416848fc6c8a5ee3ca7b2d9a07999934f418dcb5676a54a77004"
+        },
+        {
+          "bytes": 2297262,
+          "file": "gencodeV47.refbed.gz.names.tsv.gz",
+          "sha256": "d4863fc89f86c739cc9612b71f73277d276fef09a1e87f28fc88fa55f2aa2013"
+        }
+      ],
+      "serviceRowsSha256": "53944f71f0dfb6c1e78d7b14dc37377b03faae93f961ce94b5ba2075d2fcab07",
+      "exactMatches": 370451,
+      "inputKind": "Public service snapshot on configured chromosomes",
+      "snapshotWindows": 271,
+      "snapshotFirstRead": "2026-12-20T05:08:59+00:00",
+      "snapshotLastRead": "2026-12-20T05:13:57+00:00"
+    },
+    {
+      "assembly": "hg38",
+      "collection": "MANE_select_1.4",
+      "default": true,
+      "input": {
+        "bytes": 11561205,
+        "file": "hg38-MANE_select_1.4.refbed",
+        "sha256": "b0ee05578cc640b526d64cd1615b54fa350e27623702aa3e373b260b3d7a1709"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/hg38/genes/r1/MANE_select_1.4.refbed.gz",
+      "example": [
+        "TP53",
+        "ENST00000269305.9",
+        "chr17:7668421-7687490"
+      ],
+      "chromosomes": 25,
+      "chromosomesSha256": "ad0225bb3b32d7110ffa32a1053e06797774472454f046d7a9b4cfc443f380d7",
+      "windows": 25,
+      "firstRead": "2026-12-20T05:11:22+00:00",
+      "lastRead": "2026-12-20T05:11:45+00:00",
+      "rows": 19342,
+      "searchRows": 19342,
+      "extraContigs": 0,
+      "extraRows": 0,
+      "loci": 19276,
+      "matchingRecords": 19342,
+      "symbolHits": 19342,
+      "transcriptHits": 19342,
+      "allRowsSha256": "2b94ebadc94a8e085ede16b9d066c5bc7172154f33ffe70ea0c1290375cf5c42",
+      "catalogRowsSha256": "2b94ebadc94a8e085ede16b9d066c5bc7172154f33ffe70ea0c1290375cf5c42",
+      "files": [
+        {
+          "bytes": 3276907,
+          "file": "MANE_select_1.4.refbed.gz",
+          "sha256": "f66ff94cf89f8bd21aceb5c03f30347219a67e0b0722c3a270bd375174193a89"
+        },
+        {
+          "bytes": 82724,
+          "file": "MANE_select_1.4.refbed.gz.tbi",
+          "sha256": "a7ae6bda95bf60ed86b422ab17fd73d45cd04d5d72aad5a31cfe1659baf78c69"
+        },
+        {
+          "bytes": 871508,
+          "file": "MANE_select_1.4.refbed.gz.names.tsv.gz",
+          "sha256": "777c4010783050d259871190830f75631c1b5ae0c2498eb98c66f84250fda9ac"
+        }
+      ],
+      "serviceRowsSha256": "2b94ebadc94a8e085ede16b9d066c5bc7172154f33ffe70ea0c1290375cf5c42",
+      "exactMatches": 19342,
+      "inputKind": "Public service snapshot on configured chromosomes",
+      "snapshotWindows": 116,
+      "snapshotFirstRead": "2026-12-20T05:08:56+00:00",
+      "snapshotLastRead": "2026-12-20T05:11:21+00:00",
+      "transcriptAndProteinAliasChecks": 57926,
+      "maneStatus": {
+        "MANE Select": 19276,
+        "MANE Plus Clinical": 66
+      }
+    }
+  ]
+}
