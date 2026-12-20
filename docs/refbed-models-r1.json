@@ -1,0 +1,235 @@
+{
+  "builder": "https://github.com/twlab/eg3/tree/2d19304c4060459a7686549b2b25e9304349f16f/scripts",
+  "endpoint": "https://lambda.epigenomegateway.org/v3/{serviceAssembly}/genes/{collection}/queryRegion",
+  "fields": [
+    "chrom",
+    "txStart",
+    "txEnd",
+    "cdsStart",
+    "cdsEnd",
+    "strand",
+    "name",
+    "id",
+    "transcriptionClass",
+    "exonStarts",
+    "exonEnds",
+    "description"
+  ],
+  "method": "Compare each zero-based half-open interval as a multiset of all 12 fields, with duplicate counts retained. Windows partition every catalog chromosome at every 3,000th sorted transcript start. Count spanning records once in totals, in the window containing their start. Input, decompressed data, Tabix and service records match. Hash sorted tuples as UTF-8 tab-separated rows with LF endings. Ignore the service _id.",
+  "scope": "Configured chromosomes at the recorded times. Excludes unlisted contigs and service search ranking. File search checks cover each row by exact symbol and transcript ID.",
+  "records": 159949,
+  "windows": 101,
+  "chromosomes": 73,
+  "collections": [
+    {
+      "assembly": "ce11",
+      "collection": "refGene",
+      "serviceAssembly": "ce11",
+      "input": {
+        "bytes": 7949442,
+        "file": "refGene_load",
+        "sha256": "fbeac05161919db5ad516aae4af83f239e189bd432aa863353cbe7ef70adc92f"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/ce11/genes/r1/refGene.refbed.gz",
+      "chromosomes": 7,
+      "chromosomesSha256": "5a40216e83b9c74e4759b44c26fcd7f3682bda9a08f6f1ccec3bb18bc6305853",
+      "windows": 22,
+      "firstRead": "2026-12-20T03:50:40+00:00",
+      "lastRead": "2026-12-20T03:51:03+00:00",
+      "records": 54041,
+      "distinctTranscriptIDs": 51513,
+      "loci": 45050,
+      "multiLocusSymbols": 862,
+      "descendingExonRows": 0,
+      "matchingRecords": 54041,
+      "symbolHits": 54041,
+      "transcriptHits": 54041,
+      "recordSha256": "d71cc8d1ffab74682e55095ce774daeee9277a92dbb7c358197b54e2ea5b373c",
+      "files": [
+        {
+          "bytes": 2097056,
+          "file": "refGene.refbed.gz",
+          "sha256": "7b04e63f61615cc5af0dc5dc0e99c8c9147acb3afeb4c8003089c09b2463abe7"
+        },
+        {
+          "bytes": 16378,
+          "file": "refGene.refbed.gz.tbi",
+          "sha256": "420c823b6d889b6fd6cca821ac57aa4aab4665dee07a7639c573e9a7cd0f59ce"
+        },
+        {
+          "bytes": 677690,
+          "file": "refGene.refbed.gz.names.tsv.gz",
+          "sha256": "3ab7937eb655fe5bb563e45567fd967449bdda49640e8b40afa48b1862a2c2c6"
+        }
+      ]
+    },
+    {
+      "assembly": "b_chiifu_v3",
+      "collection": "gene",
+      "serviceAssembly": "b_chiifu_v3",
+      "input": {
+        "bytes": 8179126,
+        "file": "Brapa_genome_v3.0_genes.gff3.refbed",
+        "sha256": "bc5b721fa8ed8d9c762271676760e863b5d3b04e46691272701c8e1bab416938"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/b_chiifu_v3/genes/r1/gene.refbed.gz",
+      "chromosomes": 10,
+      "chromosomesSha256": "0ae7bbfc01218877c202cd68819ef096d2b80180378693dbfc3d76c26781eb03",
+      "windows": 22,
+      "firstRead": "2026-12-20T03:51:04+00:00",
+      "lastRead": "2026-12-20T03:51:24+00:00",
+      "records": 45595,
+      "distinctTranscriptIDs": 45595,
+      "loci": 45595,
+      "multiLocusSymbols": 0,
+      "descendingExonRows": 0,
+      "matchingRecords": 45595,
+      "symbolHits": 45595,
+      "transcriptHits": 45595,
+      "recordSha256": "5888df36f734ad38e8f3dfabd78d1a963089304f2d755030c1f75cfbdc9e4ca6",
+      "files": [
+        {
+          "bytes": 2352289,
+          "file": "gene.refbed.gz",
+          "sha256": "d84dcbd887481fa95833c5324b7b5afbd3db5c80296c885dd58db722044217a2"
+        },
+        {
+          "bytes": 61491,
+          "file": "gene.refbed.gz.tbi",
+          "sha256": "b0be9a66b0256a973a0e3ff4ad4b43f81bdefae3385b616ead284b4b5405fb07"
+        },
+        {
+          "bytes": 636327,
+          "file": "gene.refbed.gz.names.tsv.gz",
+          "sha256": "55e10ff7f8af3283e72ddf09e3bb80e54d83fa5110ef8c6a8404247c6cf901ea"
+        }
+      ]
+    },
+    {
+      "assembly": "gorGor3",
+      "collection": "ensGene",
+      "serviceAssembly": "gorGor3",
+      "input": {
+        "bytes": 8579861,
+        "file": "ensGene_load",
+        "sha256": "765bc582d2443aecfafcf7207f4e5998b5bdcd8c919f31ab4725382c92eb46eb"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/gorGor3/genes/r1/ensGene.refbed.gz",
+      "chromosomes": 25,
+      "chromosomesSha256": "9cc9366b64f3dc422133fb76133d9f222263502736110a5fcb22c242b40d99da",
+      "windows": 26,
+      "firstRead": "2026-12-20T03:51:25+00:00",
+      "lastRead": "2026-12-20T03:51:46+00:00",
+      "records": 35410,
+      "distinctTranscriptIDs": 35410,
+      "loci": 28902,
+      "multiLocusSymbols": 0,
+      "descendingExonRows": 0,
+      "matchingRecords": 35410,
+      "symbolHits": 35410,
+      "transcriptHits": 35410,
+      "recordSha256": "e8933aa376e1bfc67530a6ee79fdfd3145c7210d1ed05549070494dab206ab75",
+      "files": [
+        {
+          "bytes": 2489588,
+          "file": "ensGene.refbed.gz",
+          "sha256": "a9b15b3c9c5e489e8a39aa6f80cf951d213b46f8ad4e64919c13858d608962f8"
+        },
+        {
+          "bytes": 137501,
+          "file": "ensGene.refbed.gz.tbi",
+          "sha256": "f26237bc561030b801462919df16e5907134ce97e5546a91343c06635c93ca0e"
+        },
+        {
+          "bytes": 520449,
+          "file": "ensGene.refbed.gz.names.tsv.gz",
+          "sha256": "496dca903ac7f1b454452ae36836a6dd074eb84d3ba83ad37b8a2d1588e51f6b"
+        }
+      ]
+    },
+    {
+      "assembly": "Creinhardtii5.6",
+      "collection": "PhytozomeGene",
+      "serviceAssembly": "Creinhardtii506",
+      "input": {
+        "bytes": 4818808,
+        "file": "Creinhardtii506_load",
+        "sha256": "344a6975a6582e227f2974839c88e4bd6914d055d6bb9d4876fd01daa250d336"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/Creinhardtii5.6/genes/r1/PhytozomeGene.refbed.gz",
+      "chromosomes": 17,
+      "chromosomesSha256": "399c4cd319e9e957568556232a210b32b94754fce215fdab41e9f0ae5899ac2f",
+      "windows": 17,
+      "firstRead": "2026-12-20T03:51:47+00:00",
+      "lastRead": "2026-12-20T03:52:10+00:00",
+      "records": 19228,
+      "distinctTranscriptIDs": 19228,
+      "loci": 18794,
+      "multiLocusSymbols": 23,
+      "descendingExonRows": 9201,
+      "matchingRecords": 19228,
+      "symbolHits": 19228,
+      "transcriptHits": 19228,
+      "recordSha256": "0a14009e1e438ba3e886b5c579b488c00de034d07457ae6b51dc1a6867133019",
+      "files": [
+        {
+          "bytes": 1793480,
+          "file": "PhytozomeGene.refbed.gz",
+          "sha256": "53c26092bcc483ad4cb1f5ed0203995eb416f47373d2a5006dfd9acf8d6b6a25"
+        },
+        {
+          "bytes": 18283,
+          "file": "PhytozomeGene.refbed.gz.tbi",
+          "sha256": "073af90396dd24fc47aafb25f7e8e65bda8ab7a16036cfb437741a2807c6c04e"
+        },
+        {
+          "bytes": 279239,
+          "file": "PhytozomeGene.refbed.gz.names.tsv.gz",
+          "sha256": "33040685e187c4a0f90a21aae588cf0e4607940ff8fbd0835d2dc9d938b95cf2"
+        }
+      ]
+    },
+    {
+      "assembly": "Pfal3D7",
+      "collection": "PlasmoDBGene",
+      "serviceAssembly": "Pfal3D7",
+      "input": {
+        "bytes": 672977,
+        "file": "PlasmoDB9Gene_load",
+        "sha256": "c9d10667bd74c6460624a6179c30d162de71311b235dc6089af0478066745daa"
+      },
+      "dataUrl": "https://washu-track-host.s3.amazonaws.com/public/Pfal3D7/genes/r1/PlasmoDBGene.refbed.gz",
+      "chromosomes": 14,
+      "chromosomesSha256": "3a66c7394380cb7dbe94dd6066183fc660bc7d9dbf8d89d23e1a3cd38de254ab",
+      "windows": 14,
+      "firstRead": "2026-12-20T03:52:10+00:00",
+      "lastRead": "2026-12-20T03:52:22+00:00",
+      "records": 5675,
+      "distinctTranscriptIDs": 5675,
+      "loci": 5675,
+      "multiLocusSymbols": 91,
+      "descendingExonRows": 0,
+      "matchingRecords": 5675,
+      "symbolHits": 5675,
+      "transcriptHits": 5675,
+      "recordSha256": "a9ec6633067137fa700be588b1de3edf7ea2ccb638f3f51f8a8c0bb0e56b99b2",
+      "files": [
+        {
+          "bytes": 160999,
+          "file": "PlasmoDBGene.refbed.gz",
+          "sha256": "7c37ff3cf8b620852225b1226ebd62b59c28993a972cc583ff53953acca47318"
+        },
+        {
+          "bytes": 4552,
+          "file": "PlasmoDBGene.refbed.gz.tbi",
+          "sha256": "8584411fef08dda459d3c205b7cedee227d5863df767a0d9a78cc4b22ec3a336"
+        },
+        {
+          "bytes": 87454,
+          "file": "PlasmoDBGene.refbed.gz.names.tsv.gz",
+          "sha256": "875de42ff6ad4a9a13ae65bb336e3972c7428d37a320cd60c91968a86c94e8fc"
+        }
+      ]
+    }
+  ]
+}

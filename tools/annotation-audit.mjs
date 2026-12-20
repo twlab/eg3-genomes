@@ -45,7 +45,9 @@ export function auditAssembly({ id, annotationTracks, defaultTracks, chromosomes
       if (menu) menuGenes++;
       const genome = track.metadata?.genome || track.genome;
       const target = type === 'geneannotation' && track.apiConfig?.genome;
-      const matches = (!genome || genome === id) && (!target || target === id);
+      // Chlamydomonas has a historical service ID distinct from its catalog ID.
+      const serviceAlias = id === 'Creinhardtii5.6' && target === 'Creinhardtii506';
+      const matches = (!genome || genome === id) && (!target || target === id || serviceAlias);
       if (!matches) notes.add(name + ' names another assembly (' + (target || genome) + ')');
       if (type === 'geneannotation') {
         references.add(name);

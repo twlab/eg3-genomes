@@ -5,10 +5,13 @@
   "twoBitURL": "https://vizhub.wustl.edu/public/Pfal3D7/Pfal3D7.2bit",
   "defaultTracks": [
     {
-      "name": "PlasmoDBGene",
-      "genome": "Pfal3D7",
-      "type": "geneannotation",
-      "label": "PlasmoDB 9.0 genes",
+      "type": "refbed",
+      "name": "PlasmoDBGene_refBed",
+      "label": "PlasmoDB 9.0 (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/Pfal3D7/genes/r1/PlasmoDBGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/Pfal3D7/genes/r1/PlasmoDBGene.refbed.gz.names.tsv.gz"
+      },
       "queryEndpoint": {
         "name": "PlasmoDB",
         "endpoint": "https://plasmodb.org/plasmo/app/record/gene/"
