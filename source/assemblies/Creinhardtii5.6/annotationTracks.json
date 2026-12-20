@@ -8,12 +8,28 @@
   ],
   "Genes": [
     {
+      "type": "refbed",
+      "name": "PhytozomeGene_refBed",
+      "label": "Phytozome (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/Creinhardtii5.6/genes/r1/PhytozomeGene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/Creinhardtii5.6/genes/r1/PhytozomeGene.refbed.gz.names.tsv.gz"
+      },
+      "queryEndpoint": {
+        "name": "Phytozome",
+        "endpoint": "https://phytozome.jgi.doe.gov/phytomine/portal.do?class=Protein&externalids="
+      }
+    },
+    {
       "name": "PhytozomeGene",
       "label": "Phytozome genes",
       "filetype": "geneAnnotation",
       "queryEndpoint": {
         "name": "Phytozome",
         "endpoint": "https://phytozome.jgi.doe.gov/phytomine/portal.do?class=Protein&externalids="
+      },
+      "apiConfig": {
+        "genome": "Creinhardtii506"
       }
     }
   ]

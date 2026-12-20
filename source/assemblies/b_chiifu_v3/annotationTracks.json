@@ -8,6 +8,15 @@
   ],
   "Genes": [
     {
+      "type": "refbed",
+      "name": "gene_refBed",
+      "label": "Brapa (file)",
+      "url": "https://washu-track-host.s3.amazonaws.com/public/b_chiifu_v3/genes/r1/gene.refbed.gz",
+      "options": {
+        "searchIndex": "https://washu-track-host.s3.amazonaws.com/public/b_chiifu_v3/genes/r1/gene.refbed.gz.names.tsv.gz"
+      }
+    },
+    {
       "name": "gene",
       "label": "Brapa genes",
       "filetype": "geneAnnotation"

@@ -47,8 +47,8 @@ Across 48 assemblies, 67 distinct assembly and collection pairs use the referenc
 6. Add a new entry in `annotationTracks.json` under a distinct name. Menu order determines the first indexed source. The first indexed menu entry takes search priority over **Reference genes** even if the displayed defaults stay the same. Confirm that choice before publication. A default-only file can lose its search tab when the user hides it.
 7. Verify existing sessions, track selection and comparison assemblies before separately changing `genome.json` defaults. Preserve the order of curated tracks. Keep prior files and service routes available for older links, mirrors and sessions. To roll back a catalog change, revert the specific menu and default entries and check the published assembly again.
 
-### First pilot
+### Published collections and compatibility
 
-Start with [sacCer3](../source/assemblies/sacCer3), which has two service collections and one default. Compare SGD and RefSeq independently and check that both choices remain accessible. A second useful test is the non-default MANE Select v1.0 collection on [hg38](../source/assemblies/hg38), alongside the current defaults. A newer GENCODE track cannot stand in for a saved MANE or RefSeq track.
+See the [release notes and search examples](refbed-releases.md) for the sacCer3 and hg38 pilot and the five subsequent file-backed defaults. The latter move the number of assemblies opening service tracks from 46 to 41. The audit recognizes the historical service target `Creinhardtii506` only for `Creinhardtii5.6`. A file pointing to a different assembly is still flagged.
 
 Before retiring any API, test older sessions and hub imports, bulk symbol lookups in Region Sets, and the 3D viewer. These can still use the service even when a file supplies the main search tab. Review [EG3 search sources](https://github.com/twlab/eg3/blob/main/eg-tracks/src/geneSearch/sources.ts), [reference rendering](https://github.com/twlab/eg3/blob/main/eg-tracks/src/getRemoteData/fetchTypeMap.tsx) and [bulk lookup](https://github.com/twlab/eg3/blob/main/eg-tracks/src/models/util.ts) when changing these rules.

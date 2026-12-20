@@ -45,6 +45,17 @@ test('keeps foreign targets out of search and never treats nested track metadata
   assert.equal(auditAssembly(assembly([], [api])).search, 'Reference only');
 });
 
+test('accepts the historical service ID only for the Chlamydomonas reference track', () => {
+  const legacy = { ...api, apiConfig: { genome: 'Creinhardtii506' } };
+  const model = assembly([indexed, legacy], [indexed]);
+  const row = auditAssembly({ ...model, id: 'Creinhardtii5.6' });
+  assert.equal(row.search, 'Mixed');
+  assert.deepEqual(row.notes, []);
+  assert.equal(auditAssembly(model).search, 'File only');
+  const foreign = { ...indexed, genome: 'Creinhardtii506' };
+  assert.equal(auditAssembly({ ...assembly([foreign, legacy]), id: 'Creinhardtii5.6' }).search, 'Reference only');
+});
+
 test('detects mismatched names and URLs, counts repeated memberships only once', () => {
   const index = { hubs: ['first', 'second'].map(id => ({ id, species: [{ assemblies: ['a1'] }] })) };
   const rows = auditCatalog(index, () => assembly([ref], [
