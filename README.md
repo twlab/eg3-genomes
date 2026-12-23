@@ -23,6 +23,10 @@ This repository is the editable source for the [WashU Epigenome Browser](https:/
 
 Keep assembly IDs stable for existing links and saved sessions. Give a new coordinate system its own ID. A single assembly can appear in multiple hubs. Add a species to a hub and its assembly directory in the same change. Keep credentials, signed URLs and private datasets out of this public repository.
 
+## Check public data availability
+
+Open [Public catalog health](https://github.com/twlab/eg3-genomes/actions/workflows/catalog-health.yml) and select a run to see which files failed, where they appear in EG3 and how much of each collection was checked. The [monitoring guide](docs/catalog-health.md) explains the weekly sample, browser access checks and how to run the check again. The monitor has read-only access and runs independently of publication.
+
 ## Review gene annotations
 
 The build summary counts assemblies with reference search, file search, or both. The [gene annotation audit](docs/gene-annotations.md) shows how to list each assembly’s default tracks and search sources, check for mismatches, and pilot a new release while keeping saved views usable.
