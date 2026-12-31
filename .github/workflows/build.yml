@@ -47,6 +47,11 @@ jobs:
           node --test tools/annotation-audit.test.mjs
           node tools/annotation-audit.mjs >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Test the weekly monitor offline
+        run: |
+          node --test tools/health-*.test.mjs
+          node tools/catalog-health.mjs --plan
+
       - name: Test the S3 publisher offline
         run: node --test tools/publish.test.mjs
 
