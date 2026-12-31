@@ -48,17 +48,30 @@ The `hprcRelease2` field in the [GenArk hub](source/hubs/genark.json) pairs 232 
 - **Compare epigenomes** reads the [HPRC portal](https://epigenome.humanpangenome.org/?tab=sample) [track table](https://epigenome.humanpangenome.org/data/tracks.tsv) on demand. It uses the portal's own paired alignments on hg38 or CHM13 v2.0. The browser selects compatible gene and epigenome tracks by sample, reference and query ID. Each data provider hosts its own tracks.
 - To disable the paired picker only, remove `hprcRelease2` and rebuild. Disabling `ucscGenArk` also disables the paired picker.
 
+### HPRC Release 2 assembly identity
+
+The [HPRC correction notice](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/main/data_tables/README.md#known-issues) describes a phase correction in v1.1.0. For three samples, the `genbank_accession` fields in the [Release 2 manifest we checked](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/2a7e3a5b1ca10454762699176b1a0a1027ccbf21/data_tables/assemblies_release2_v1.0.index.csv) still point to the other assembly in the pair. See [HPRC issue 22](https://github.com/human-pangenomics/hprc_intermediate_assembly/issues/22).
+
+| Sample | Hap 1 accession | Hap 1 contigs | Hap 2 accession | Hap 2 contigs |
+| --- | --- | ---: | --- | ---: |
+| HG01978 | GCA_018472865.2 | 97 | GCA_018472845.2 | 83 |
+| HG02257 | GCA_018466845.2 | 113 | GCA_018466835.2 | 79 |
+| HG03516 | GCA_018469425.2 | 74 | GCA_018469415.2 | 72 |
+
+All 518 versioned contig names and lengths in these six FASTA indexes match the corresponding GenArk chromosome sizes above. None match the accessions listed in those manifest rows. This identifies the assembly for each file. It does not establish parental origin. Graph path names, track files and accession-based URLs stay unchanged.
+
 ### Refresh the sample list
 
 From the repository root, run the optional refresh with Python 3 and rebuild with Node.js 22.
 
 ```sh
 python3 tools/hprc-release2.py
+python3 -B tools/test_hprc_release2.py
 git diff -- source/hubs/genark.json
 node tools/build.mjs
 ```
 
-The [refresh script](tools/hprc-release2.py) checks the [HPRC Release 2 manifest](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/main/data_tables/assemblies_release2_v1.0.index.csv) against the UCSC hub and [portal samples](https://epigenome.humanpangenome.org/data/samples.tsv). It requires the complete R2 sets, unique accessions and both phases before writing. The release table takes precedence over parental labels in UCSC descriptions. See the [phase corrections](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/main/data_tables/README.md#known-issues) for HG01978, HG02257 and HG03516.
+The [refresh script](tools/hprc-release2.py) checks the [current release table](https://github.com/human-pangenomics/hprc_intermediate_assembly/blob/main/data_tables/assemblies_release2_v1.0.index.csv) against the UCSC hub and [portal samples](https://epigenome.humanpangenome.org/data/samples.tsv). It requires the complete R2 sets, unique accessions and both phases. For the three samples above it checks both v1.1.0 FASTA indexes against the full GenArk chromosome size lists, removing only the expected `sample#phase#` prefix. It accepts either the original or corrected accession order for these exact versions. It stops before writing if the files disagree or any resulting assignment differs from the reviewed catalog. Investigate changes against the source files before revising the pinned pairs.
 
 Review membership and upstream schema changes before adapting the script to another release. Verify representative **Hap 1**, **Hap 2** and comparison views, then use the normal PR workflow. The build and publication jobs use the reviewed pairs in Git and never run the network refresh. Changes to available assays in the portal's track table are picked up on a fresh page when the browser supports their format.
 

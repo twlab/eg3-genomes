@@ -42,6 +42,9 @@ jobs:
             node tools/build.mjs
           fi
 
+      - name: Test HPRC assembly assignments offline
+        run: python3 -B tools/test_hprc_release2.py
+
       - name: Audit gene annotations offline
         run: |
           node --test tools/annotation-audit.test.mjs
